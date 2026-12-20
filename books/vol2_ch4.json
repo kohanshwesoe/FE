@@ -1,0 +1,252 @@
+{
+  "ROOT": {
+    "title": "Chapter 4: Development Technology",
+    "text": "",
+    "children": [
+      "4.1",
+      "4.2",
+      "4.3",
+      "4.4"
+    ]
+  },
+  "4.1": {
+    "title": "1 System Development Process",
+    "text": "",
+    "children": [
+      "4.1.1",
+      "4.1.2",
+      "4.1.3"
+    ]
+  },
+  "4.1.1": {
+    "title": "1-1 System Development Methodology",
+    "text": "",
+    "children": [
+      "4.1.1.1",
+      "4.1.1.2",
+      "4.1.1.3",
+      "4.1.1.4",
+      "4.1.1.5",
+      "4.1.1.6",
+      "4.1.1.7"
+    ]
+  },
+  "4.1.1.1": {
+    "title": "1-1-1 Waterfall Model",
+    "text": "<strong>Sequential Stages & Scope Control</strong><br>စနစ်ဖွံ့ဖြိုးတိုးတက်မှု လုပ်ငန်းစဉ်ကို ရေးဆွဲခြင်း၊ ဒီဇိုင်းထုတ်ခြင်း၊ ရေးသားခြင်း၊ စမ်းသပ်ခြင်း ဟူသော အဆင့်များကို အစဉ်လိုက် (Sequential) ဆောင်ရွက်သည့် အခြေခံ model ဖြစ်ပါတယ်။ အဆင့်တစ်ခုချင်းစီ ပြီးစီးမှ နောက်အဆင့်သို့ ကူးပြောင်းသဖြင့် စီမံခန့်ခွဲရ လွယ်ကူပြီး အကြီးစား စနစ်များအတွက် သင့်လျော်ပါတယ်။<br><br><strong>Backtracking Risk & Documentation</strong><br>အဆင့်တစ်ခုစီတွင် တိကျသော အစီရင်ခံစာများ ထွက်ရှိရမည် ဖြစ်သော်လည်း၊ နောက်ဆုံး အဆင့်ရောက်မှ လိုအပ်ချက် အပြောင်းအလဲ သို့မဟုတ် အမှားအယွင်းများ တွေ့ရှိပါက ရှေ့အဆင့်သို့ ပြန်လည် ပြင်ဆင်ရသည့် ပြန်လှည့်မှု (Backtracking) ကုန်ကျစရိတ် မြင့်မားသည့် အားနည်းချက် ရှိပါတယ်။",
+    "children": []
+  },
+  "4.1.1.2": {
+    "title": "1-1-2 Prototype Model",
+    "text": "<strong>Early Visual Prototype & Feedback</strong><br>စနစ် မတည်ဆောက်မီ အသုံးပြုသူများ နားလည်လွယ်စေရန် စနစ်၏ ပုံစံငယ် (Prototype) ကို စောစီးစွာ ဖန်တီးပြသ၍ လိုအပ်ချက်များ (Requirements) ကို အတည်ပြုယူသည့် နည်းလမ်းဖြစ်ပါတယ်။<br><br><strong>Requirement Misunderstanding Reduction</strong><br>အသုံးပြုသူနှင့် သဘောထား ကွဲလွဲမှုများကို လျှော့ချပေးနိုင်သော်လည်း၊ ပုံစံငယ် ပြုလုပ်ရန် အချိန်နှင့် ကုန်ကျစရိတ် ပိုမို ကုန်ကျနိုင်ပြီး စနစ်၏ ဖွဲ့စည်းပုံ မခိုင်မာမီ မလိုလားအပ်သော အပြောင်းအလဲများ ဆက်တိုက် ဖြစ်ပေါ်နိုင်ပါတယ်။",
+    "children": []
+  },
+  "4.1.1.3": {
+    "title": "1-1-3 Spiral Model",
+    "text": "<strong>Risk Analysis & Iterative Loops</strong><br>စနစ်ကို အစိတ်အပိုင်း အသေးများအဖြစ် ခွဲခြား၍ အဆင့်တိုင်းတွင် Risk analysis (စွန့်စားရမှု အကဲဖြတ်ခြင်း) ပြုလုပ်ကာ သေချာစွာ ထပ်ခါတလဲလဲ (Iterative) တည်ဆောက်သွားသည့် နည်းလမ်းဖြစ်ပါတယ်။<br><br><strong>Large & Complex System Management</strong><br>အကြီးစား စနစ်များတွင် နည်းပညာဆိုင်ရာ မရေရာမှုများကို ကြိုတင် စိစစ်နိုင်သော်လည်း၊ စွန့်စားရမှု သုံးသပ်ခြင်း ကျွမ်းကျင်မှု လိုအပ်ပြီး စီမံခန့်ခွဲမှု အဆင့်ဆင့် ရှုပ်ထွေးနိုင်ပါတယ်။",
+    "children": []
+  },
+  "4.1.1.4": {
+    "title": "1-1-4 Evolutionary Model",
+    "text": "<strong>Incremental System Evolution</strong><br>စနစ်၏ ပထမဆုံး အခြေခံ ဗားရှင်းကို အမြန်ဆုံး ဖြန့်ချိပြီးနောက်၊ အသုံးပြုသူ၏ တုံ့ပြန်ချက်များနှင့် အသစ်လိုအပ်ချက်များအပေါ် မူတည်၍ စနစ်ကို အဆင့်ဆင့် တိုးမြှင့် (Evolution) တည်ဆောက်သည့် နည်းလမ်းဖြစ်ပါတယ်။<br><br><strong>Flexibility & Gradual Expansion</strong><br>ပြောင်းလဲလာသော စီးပွားရေး ပတ်ဝန်းကျင်နှင့် ကိုက်ညီအောင် လျှင်မြန်စွာ ပြင်ဆင်နိုင်သော်လည်း၊ ရေရှည်တွင် စနစ်၏ Architecture ပျက်စီးနိုင်သဖြင့် အမြဲတမ်း ပြန်လည် ပြုပြင်မှုများ ပြုလုပ်ရန် လိုအပ်ပါတယ်။",
+    "children": []
+  },
+  "4.1.1.5": {
+    "title": "1-1-5 Agile Development Methodology",
+    "text": "<strong>Short Iterations & Adaptive Planning</strong><br>အချိန်တို (၁ ပတ်မှ ၄ ပတ်) အပိုင်းအခြား (Iteration / Sprint) များဖြင့် စနစ်ကို အမြန်ဆုံး အကောင်အထည်ဖော်ပြီး၊ ပြောင်းလဲမှုများကို ပျော့ပျောင်းစွာ လက်ခံဆောင်ရွက်သည့် Agile နည်းလမ်းဖြစ်ပါတယ်။<br><br><strong>Frameworks (Scrum, Kanban, XP)</strong><br>အဓိက Framework များတွင် Product owner၊ Scrum master၊ Daily stand-up တို့ပါဝင်သော <strong>Scrum</strong>၊ လုပ်ငန်းစဉ် မြင်သာအောင် ဘုတ်ပေါ်တွင် စီမံသည့် <strong>Kanban</strong> နှင့် Pair programming၊ TDD (Test-Driven Development) တို့ကို သုံးသည့် <strong>XP (Extreme Programming)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "4.1.1.6": {
+    "title": "1-1-6 DevOps & CI/CD",
+    "text": "<strong>Development & Operations Integration</strong><br>ဖွံ့ဖြိုးတိုးတက်ရေး အဖွဲ့ (Development) နှင့် လည်ပတ်ရေး အဖွဲ့ (Operations) တို့ ပူးပေါင်းဆောင်ရွက်မှုကို မြှင့်တင်၍ စနစ်တိုးတက်မှုများကို လျှင်မြန် စိတ်ချစွာ ထုတ်လုပ်ပေးသည့် ယှဉ်ကျေးမှုနှင့် နည်းပညာဆိုင်ရာ ချဉ်းကပ်မှု ဖြစ်ပါတယ်။<br><br><strong>CI/CD Pipeline Automation</strong><br>Source code ပြင်ဆင်မှုများကို အလိုအလျောက် ပေါင်းစပ် စမ်းသပ်သည့် <strong>CI (Continuous Integration)</strong> နှင့် အဆင့်မြှင့်တင်မှုများကို အလိုအလျောက် ဖြန့်ချိပေးသည့် <strong>CD (Continuous Delivery / Deployment)</strong> Pipeline များ သုံးစွဲပါတယ်။",
+    "children": []
+  },
+  "4.1.1.7": {
+    "title": "1-1-7 Software Reuse Techniques & Component-Based Development",
+    "text": "<strong>Software Reuse & Efficiency</strong><br>ရှိပြီးသား Software အစိတ်အပိုင်းများ၊ Module များ၊ Design patterns များကို ပြန်လည် အသုံးပြုခြင်းဖြင့် တည်ဆောက်ချိန် ကုန်ကျစရိတ်ကို လျှော့ချပြီး အရည်အသွေး ထိန်းသိမ်းသည့် နည်းလမ်းဖြစ်ပါတယ်။<br><br><strong>CBD (Component-Based Development)</strong><br>သီးခြား လွတ်လပ်သော အစိတ်အပိုင်း (Component) များကို ပေါင်းစပ်၍ စနစ်သစ် တည်ဆောက်သည့် <strong>CBD</strong> အပြင်၊ Framework များ သုံးစွဲခြင်း၊ Design reuse နှင့် COTS (Commercial Off-The-Shelf) ထုတ်ကုန်များ ပြန်လည် အသုံးပြုခြင်းတို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "4.1.2": {
+    "title": "1-2 Software Development Process",
+    "text": "",
+    "children": [
+      "4.1.2.1",
+      "4.1.2.2",
+      "4.1.2.3",
+      "4.1.2.4",
+      "4.1.2.5",
+      "4.1.2.6",
+      "4.1.2.7"
+    ]
+  },
+  "4.1.2.1": {
+    "title": "1-2-1 Software Requirements Analysis",
+    "text": "<strong>Requirements Elicitation & Specification</strong><br>အသုံးပြုသူနှင့် Stakeholders များ လိုလားသော စနစ်၏ လုပ်ဆောင်ချက်များ၊ အကန့်အသတ်များကို စုံစမ်း ဖော်ထုတ်၍ ရှင်းလင်း တိကျစွာ သတ်မှတ်ပေးသည့် အဆင့်ဖြစ်ပါတယ်။<br><br><strong>Functional & Non-Functional Requirements</strong><br>စနစ်က ဆောင်ရွက်ရမည့် လုပ်ဆောင်ချက် <strong>Functional requirements</strong> နှင့် စွမ်းဆောင်ရည်၊ လုံခြုံရေး၊ ယုံကြည်စိတ်ချရမှု၊ ထိန်းသိမ်းရလွယ်ကူမှု စသည့် <strong>Non-functional requirements</strong> ဟူ၍ ခွဲခြား ဖော်ပြပါတယ်။",
+    "children": []
+  },
+  "4.1.2.2": {
+    "title": "1-2-2 Software Architectural Design",
+    "text": "<strong>System Architecture & Structural Layout</strong><br>Software စနစ်တစ်ခုလုံး၏ အဆင့်မြင့် တည်ဆောက်ပုံ (High-level architecture) နှင့် Subsystem များအကြား ဆက်နွယ်မှုကို သတ်မှတ်ပေးသည့် ဒီဇိုင်း အဆင့်ဖြစ်ပါတယ်။<br><br><strong>Data & Interface Architectural Decisions</strong><br>Software ၏ Component များကို ခွဲခြားခြင်း၊ Data structure များနှင့် Component အချင်းချင်း ဆက်သွယ်ရမည့် Interface များကို သတ်မှတ်၍ အဆင့်အလိုက် ခွဲခြား ဒီဇိုင်းထုတ်ပါတယ်။",
+    "children": []
+  },
+  "4.1.2.3": {
+    "title": "1-2-3 Software Detailed Design",
+    "text": "<strong>Module Design & Algorithm Specification</strong><br>Architectural design မှ သတ်မှတ်ထားသော Component များကို ပိုမို သေးငယ်သော Module များအဖြစ် ခွဲခြား၍ Module တစ်ခုချင်းစီ၏ Logic နှင့် Algorithm များကို အသေးစိတ် ဒီဇိုင်းထုတ်သည့် အဆင့်ဖြစ်ပါတယ်။<br><br><strong>Data Structure & Interface Design</strong><br>Module အတွင်းသုံး Data structure များ၊ Parameter များ၊ Control structure များကို သတ်မှတ်ပြီး၊ Structure charts၊ HIPO diagrams၊ Pseudo-code တို့ဖြင့် ရေးသား ဖော်ပြပါတယ်။",
+    "children": []
+  },
+  "4.1.2.4": {
+    "title": "1-2-4 Software Implementation",
+    "text": "<strong>Coding Standards & Source Code Generation</strong><br>Detailed design သတ်မှတ်ချက်များနှင့်အညီ သတ်မှတ်ထားသော Programming language ကို သုံး၍ Source code ရေးသား အကောင်အထည်ဖော်သည့် အဆင့်ဖြစ်ပါတယ်။<br><br><strong>Code Review & Unit Self-Testing</strong><br>Coding standard များကို လိုက်နာ၍ ဖတ်ရှုရလွယ်ကူ စေရေး၊ အမှားအယွင်း ကင်းစင်ရေး အတွက် Peer review နှင့် Unit တွဲဖက် စမ်းသပ်မှုများ ပြုလုပ်ပါတယ်။",
+    "children": []
+  },
+  "4.1.2.5": {
+    "title": "1-2-5 Software Integration & Testing",
+    "text": "<strong>Module Integration & Interface Verification</strong><br>ရေးသားပြီးသော သီးခြား Module များကို အဆင့်ဆင့် ပေါင်းစပ် (Integration) ၍ Module အချင်းချင်း ချိတ်ဆက်မှု Interface များ မှန်ကန်ကြောင်း စမ်းသပ်သည့် အဆင့်ဖြစ်ပါတယ်။<br><br><strong>Top-Down & Bottom-Up Approaches</strong><br>ပေါင်းစပ် စမ်းသပ်ရာတွင် အထက်မှ အောက်သို့ <strong>Top-down testing (Stub သုံးသည်)</strong> နှင့် အောက်မှ အထက်သို့ <strong>Bottom-up testing (Driver သုံးသည်)</strong> ဟူသော နည်းလမ်းများကို သုံးပါတယ်။",
+    "children": []
+  },
+  "4.1.2.6": {
+    "title": "1-2-6 System Integration, Testing & Installation",
+    "text": "<strong>System-Level Evaluation & Acceptance</strong><br>Software နှင့် Hardware၊ Network တို့ကို တစ်ခုတည်းအဖြစ် ပေါင်းစပ်၍ Requirements definition နှင့် ကိုက်ညီမှု ရှိမရှိ စနစ်တစ်ခုလုံး (System testing) စမ်းသပ်သည့် အဆင့်ဖြစ်ပါတယ်။<br><br><strong>Performance, Load & Operational Testing</strong><br>စွမ်းဆောင်ရည်၊ ဝန်ခံနိုင်စွမ်း (Load test)၊ လုံခြုံရေး စသည်တို့ကို စမ်းသပ်ပြီးနောက် အသုံးပြုသူ ပတ်ဝန်းကျင်တွင် တပ်ဆင်ခြင်း (Installation) နှင့် လက်ခံ စမ်းသပ်ခြင်း (Acceptance test) ပြုလုပ်ပါတယ်။",
+    "children": []
+  },
+  "4.1.2.7": {
+    "title": "1-2-7 Software Maintenance & Disposal",
+    "text": "<strong>Post-Deployment Maintenance Categories</strong><br>စနစ် တပ်ဆင်ပြီးနောက် ပေါ်ပေါက်လာသော အမှားများ ပြင်ဆင်ခြင်း၊ ပတ်ဝန်းကျင် အပြောင်းအလဲနှင့် ညှိယူခြင်း၊ စွမ်းဆောင်ရည် မြှင့်တင်ခြင်းတို့ကို ဆောင်ရွက်သည့် အဆင့်ဖြစ်ပါတယ်။<br><br><strong>Maintenance Types & System Retirement</strong><br>အမှားပြင်သည့် <strong>Corrective</strong>၊ ပတ်ဝန်းကျင် ပြောင်းလဲ၍ ပြင်သည့် <strong>Adaptive</strong>၊ စွမ်းဆောင်ရည် တိုးမြှင့်သည့် <strong>Perfective</strong> နှင့် ပြဿနာ ကြိုတင် ကာကွယ်သည့် <strong>Preventive maintenance</strong> တို့ ရှိပြီး၊ စနစ် သက်တမ်းကုန်ချိန်တွင် ဘေးကင်းစွာ စွန့်ပစ်ခြင်း (Disposal) ပြုလုပ်ပါတယ်။",
+    "children": []
+  },
+  "4.1.3": {
+    "title": "1-3 Development Environments and Tools",
+    "text": "",
+    "children": [
+      "4.1.3.1",
+      "4.1.3.2"
+    ]
+  },
+  "4.1.3.1": {
+    "title": "1-3-1 Development Environment & Tools",
+    "text": "<strong>IDE & CASE Tools Automation</strong><br>Software စနစ်များ မြန်ဆန် တိကျစွာ တည်ဆောက်နိုင်ရန် အသုံးပြုသော IDE (Integrated Development Environment) နှင့် CASE (Computer-Aided Software Engineering) Tools များကို သုံးစွဲခြင်း ဖြစ်ပါတယ်။<br><br><strong>Upper, Lower & Integrated CASE</strong><br>အစီအစဉ် ရေးဆွဲမှုနှင့် ဒီဇိုင်းအတွက် <strong>Upper CASE</strong>၊ Coding နှင့် Testing အတွက် <strong>Lower CASE</strong> နှင့် စနစ် တစ်ခုလုံး သက်တမ်းအတွက် <strong>Integrated CASE</strong> ဟူ၍ ခွဲခြား အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "4.1.3.2": {
+    "title": "1-3-2 Software Reuse & Package Application",
+    "text": "<strong>Package Integration & Software Reuse</strong><br>စနစ် သစ်ကို ပုဂ္ဂလိက သီးသန့် ရေးသားခြင်းထက် အသင့်သုံး စီးပွားရေး Package များ (ERP, CRM) နှင့် Open source libraries များကို ရွေးချယ် စီမံ ပေါင်းစပ်သည့် နည်းလမ်းဖြစ်ပါတယ်။<br><br><strong>Fit-Gap Analysis & Customization</strong><br>Package ပါ လုပ်ဆောင်ချက်နှင့် ကုမ္ပဏီ လိုအပ်ချက်ကြား ကွာခြားချက်ကို <strong>Fit-Gap analysis</strong> ဖြင့် စိစစ်၍ နည်းပါးသော Customization ဖြင့် ထိရောက်စွာ အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "4.2": {
+    "title": "2 Software Design Techniques",
+    "text": "",
+    "children": [
+      "4.2.1",
+      "4.2.2",
+      "4.2.3"
+    ]
+  },
+  "4.2.1": {
+    "title": "2-1 Structured Design",
+    "text": "",
+    "children": [
+      "4.2.1.1",
+      "4.2.1.2",
+      "4.2.1.3"
+    ]
+  },
+  "4.2.1.1": {
+    "title": "2-1-1 Structured Analysis & Data Flow Diagram (DFD)",
+    "text": "<strong>Data Flow & Process Modeling</strong><br>စနစ် အတွင်း Data စီးဆင်းပုံနှင့် Process များကို သက်ဆိုင်ရာ သင်္ကေတများဖြင့် ပုံဖော်ပေးသည့် <strong>Structured Analysis</strong> နည်းလမ်း ဖြစ်ပါတယ်။<br><br><strong>DFD Notation Symbols</strong><br>Data စီးဆင်းမှုကို <strong>Data Flow (မြှား)</strong>၊ လုပ်ဆောင်ချက်ကို <strong>Process (စက်ဝိုင်း)</strong>၊ သိမ်းဆည်းမှုကို <strong>Data Store (မျဉ်းပြိုင်)</strong> နှင့် ပြင်ပ အဖွဲ့အစည်းကို <strong>External Entity (လေးထောင့်)</strong> တို့ဖြင့် ပုံဖော်ပါတယ်။",
+    "children": []
+  },
+  "4.2.1.2": {
+    "title": "2-1-2 Module Structure Chart",
+    "text": "<strong>Hierarchical Module Architecture</strong><br>Software ၏ Module များ၏ အဆင့်လိုက် ဖွဲ့စည်းပုံနှင့် Control structure ကို သစ်ပင် ပုံစံ (Structure Chart) ဖြင့် ပုံဖော်သည့် ဒီဇိုင်း နည်းလမ်းဖြစ်ပါတယ်။<br><br><strong>Control & Data Coupling Lines</strong><br>Module အချင်းချင်း ဆက်သွယ်မှုကို <strong>Data parameter (မြှားအဖြူ)</strong> နှင့် <strong>Control signal (မြှားအမည်း)</strong> တို့ဖြင့် အထက်မှ အောက်သို့ စနစ်တကျ ပြသပါတယ်။",
+    "children": []
+  },
+  "4.2.1.3": {
+    "title": "2-1-3 Module Partitioning & Evaluation Metrics",
+    "text": "<strong>Module Cohesion & Coupling Evaluation</strong><br>Software ကို Module များအဖြစ် ခွဲခြားရာတွင် အရည်အသွေး ကောင်းမွန်စေရန် Module တွင်း စည်းလုံးမှုနှင့် Module အချင်းချင်း မှီခိုမှုကို တိုင်းတာသည့် နည်းလမ်းဖြစ်ပါတယ်။<br><br><strong>High Cohesion & Low Coupling</strong><br>Module အတွင်း လုပ်ဆောင်ချက်များ စည်းလုံးမှုကို <strong>Cohesion (Functional cohesion အကောင်းဆုံး)</strong> ဟု ခေါ်ပြီး၊ Module အချင်းချင်း မှီခိုမှုကို <strong>Coupling (Data coupling အကောင်းဆုံး)</strong> ဟု ခေါ်ကာ၊ High Cohesion နှင့် Low Coupling ရရှိအောင် ဒီဇိုင်းထုတ်ရပါတယ်။",
+    "children": []
+  },
+  "4.2.2": {
+    "title": "2-2 Object-Oriented Design",
+    "text": "",
+    "children": [
+      "4.2.2.1",
+      "4.2.2.2",
+      "4.2.2.3"
+    ]
+  },
+  "4.2.2.1": {
+    "title": "2-2-1 Object-Oriented Concepts",
+    "text": "<strong>Core Object-Oriented Fundamentals</strong><br>Data (Attribute) နှင့် Function (Method) များကို Object တစ်ခုတည်းအဖြစ် ပေါင်းစည်း စီမံသည့် Software ဒီဇိုင်း အယူအဆ ဖြစ်ပါတယ်။<br><br><strong>Encapsulation, Inheritance & Polymorphism</strong><br>အချက်အလက် ကာကွယ်သည့် <strong>Encapsulation</strong>၊ Class အဟောင်းမှ ဂုဏ်သတ္တိ ရယူသည့် <strong>Inheritance</strong> နှင့် Message တစ်ခုတည်းကို မတူညီသော Object များက သီးခြား တုံ့ပြန်သည့် <strong>Polymorphism</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "4.2.2.2": {
+    "title": "2-2-2 Object-Oriented Analysis & UML Diagrams",
+    "text": "<strong>Unified Modeling Language (UML) Standards</strong><br>Object-oriented စနစ်များကို ပုံဖော်ရန် စံပြု သတ်မှတ်ထားသော Diagram များ ပါဝင်သည့် <strong>UML</strong> ကို အသုံးပြုပါတယ်။<br><br><strong>Structural & Behavioral Diagrams</strong><br>စနစ်၏ တည်ဆောက်ပုံကို ပြသော <strong>Class Diagram</strong>၊ သုံးစွဲသူ ရှုထောင့်ကို ပြသော <strong>Use Case Diagram</strong>၊ အချိန်အလိုက် သတင်းအချက်အလက် စီးဆင်းမှုကို ပြသော <strong>Sequence Diagram</strong> နှင့် လုပ်ဆောင်ချက် စီးဆင်းမှုကို ပြသော <strong>Activity Diagram</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "4.2.2.3": {
+    "title": "2-2-3 Design Patterns",
+    "text": "<strong>Reusable Design Solutions (GoF)</strong><br>Software ဒီဇိုင်း ရေးဆွဲရာတွင် မကြာခဏ ပေါ်ပေါက်တတ်သော ပြဿနာများအတွက် အသင့်သုံး စံပြု အဖြေများ ဖြစ်သည့် GoF (Gang of Four) Design Patterns ဖြစ်ပါတယ်။<br><br><strong>Pattern Categories (Creational, Structural, Behavioral)</strong><br>Object ဖန်တီးမှုကို စီမံသည့် <strong>Creational (Singleton, Factory)</strong>၊ Class/Object ပေါင်းစပ်မှုကို စီမံသည့် <strong>Structural (Adapter, Composite)</strong> နှင့် Object အချင်းချင်း ဆက်သွယ်မှုကို စီမံသည့် <strong>Behavioral (Observer, Strategy)</strong> Patterns ဟု ခွဲခြားပါတယ်။",
+    "children": []
+  },
+  "4.2.3": {
+    "title": "2-3 Formal Methods",
+    "text": "<strong>Mathematical Specification & Formal Verification</strong><br>Software လိုအပ်ချက်နှင့် ဒီဇိုင်းများကို သင်္ချာနည်းကျ သတ်မှတ်ချက်များ (Mathematical Logic / Formal Specification) ဖြင့် တိကျစွာ ရေးသားသည့် နည်းလမ်းဖြစ်ပါတယ်။<br><br><strong>Z Notation & Model Checking</strong><br>သင်္ချာ သင်္ကေတများ သုံးသည့် <strong>Z Notation</strong> နှင့် စနစ်၏ အခြေအနေ အားလုံးကို အလိုအလျောက် စိစစ်ပေးသည့် <strong>Model checking</strong> တို့ဖြင့် အရေးကြီး စနစ်များ၏ မတော်တဆ အမှားအယွင်းများ ကင်းစင်အောင် ပြုလုပ်ပါတယ်။",
+    "children": []
+  },
+  "4.3": {
+    "title": "3 Software Testing",
+    "text": "",
+    "children": [
+      "4.3.1",
+      "4.3.2",
+      "4.3.3"
+    ]
+  },
+  "4.3.1": {
+    "title": "3-1 Testing Methods & Levels",
+    "text": "<strong>Software Testing Hierarchy</strong><br>Software ၏ အရည်အသွေးကို အာမခံနိုင်ရန် Module အဆင့်မှ စနစ်တစ်ခုလုံး အဆင့်အထိ အစဉ်လိုက် စမ်းသပ်သည့် နည်းလမ်းများ ဖြစ်ပါတယ်။<br><br><strong>White-Box vs. Black-Box Testing</strong><br>Program ၏ အတွင်းပိုင်း Logic နှင့် Structure ကို စမ်းသပ်သည့် <strong>White-box testing (Statement/Decision coverage)</strong> နှင့် အတွင်းပိုင်းကို မကြည့်ဘဲ Input/Output မူတည်၍ စမ်းသပ်သည့် <strong>Black-box testing (Equivalence partitioning, Boundary value analysis)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "4.3.2": {
+    "title": "3-2 Test Execution & Management",
+    "text": "<strong>Test Case Execution & Automation</strong><br>စမ်းသပ်မှု အစီအစဉ်များနှင့်အညီ Test case များကို Execute လုပ်၍ တွေ့ရှိသော အမှားများ (Defects) ကို မှတ်တမ်းတင် စီမံသည့် အဆင့်ဖြစ်ပါတယ်။<br><br><strong>Test Coverage & Defect Tracking</strong><br>Source code စမ်းသပ်မှု အတိုင်းအတာ <strong>Test coverage</strong> ကို တိုင်းတာပြီး၊ Test management tools များ ဖြင့် Defect density နှင့် Bug convergence curves များကို စောင့်ကြည့် သုံးသပ်ပါတယ်။",
+    "children": []
+  },
+  "4.3.3": {
+    "title": "3-3 Quality Evaluation",
+    "text": "",
+    "children": [
+      "4.3.3.1",
+      "4.3.3.2"
+    ]
+  },
+  "4.3.3.1": {
+    "title": "3-3-1 Quality Metrics & Standards",
+    "text": "<strong>ISO/IEC 25010 Quality Model</strong><br>Software အရည်အသွေးကို စံပြု တိုင်းတာရန် ISO/IEC 25010 (SQuaRE) စံနှုန်းပါ အရည်အသွေး ဂုဏ်သတ္တိ ၈ ခုကို အသုံးပြုပါတယ်။<br><br><strong>Core Quality Characteristics & Metrics</strong><br><strong>Functional suitability</strong>၊ <strong>Performance efficiency</strong>၊ <strong>Compatibility</strong>၊ <strong>Usability</strong>၊ <strong>Reliability</strong>၊ <strong>Security</strong>၊ <strong>Maintainability</strong>၊ <strong>Portability</strong> တို့ ပါဝင်ပြီး၊ Reliability growth curve နှင့် McCabe's Cyclomatic complexity တို့ဖြင့် တိုင်းတာပါတယ်။",
+    "children": []
+  },
+  "4.3.3.2": {
+    "title": "3-3-2 Software Review Methods",
+    "text": "<strong>Static Review Approaches</strong><br>Code စတင် မစမ်းသပ်မီ လိုအပ်ချက်၊ ဒီဇိုင်းနှင့် Source code များကို စာရွက်ပေါ်တွင် လူအများ စိစစ် စမ်းသပ်သည့် Static review နည်းလမ်းများ ဖြစ်ပါတယ်။<br><br><strong>Inspection, Walkthrough & Peer Review</strong><br>Moderator ဦးဆောင်၍ တင်းကျပ်စွာ စိစစ်သည့် <strong>Inspection</strong>၊ ရေးသားသူက ဦးဆောင် ရှင်းပြသည့် <strong>Walkthrough</strong> နှင့် လုပ်ဖော်ကိုင်ဖက်များ စိစစ်သည့် <strong>Peer review</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "4.4": {
+    "title": "4 Software Configuration & Maintenance",
+    "text": "",
+    "children": [
+      "4.4.1",
+      "4.4.2"
+    ]
+  },
+  "4.4.1": {
+    "title": "4-1 Configuration Management",
+    "text": "<strong>Software Configuration Management (SCM)</strong><br>Software သက်တမ်း တစ်လျှောက် ထွက်ရှိလာသော Document များ၊ Source code များ၊ Test case များ၏ ဗားရှင်းနှင့် အပြောင်းအလဲများကို စနစ်တကျ စီမံခြင်း ဖြစ်ပါတယ်။<br><br><strong>Version Control & Baseline Management</strong><br>Git၊ SVN စသည့် Version control tools များကို သုံး၍ <strong>Baseline</strong> သတ်မှတ်ပြီး၊ အပြောင်းအလဲများကို Change Control Board (CCB) ခွင့်ပြုချက်ဖြင့် စိစစ် ဆောင်ရွက်ပါတယ်။",
+    "children": []
+  },
+  "4.4.2": {
+    "title": "4-2 Software Maintenance & Reengineering",
+    "text": "<strong>System Preservation & Reengineering</strong><br>ရှိပြီးသား Software စနစ်များ၏ သက်တမ်းကို ရှည်ကြာစေရန်နှင့် အရည်အသွေး မြှင့်တင်ရန် ပြုပြင် ထိန်းသိမ်းသည့် နည်းလမ်းများ ဖြစ်ပါတယ်။<br><br><strong>Reverse Engineering & Refactoring</strong><br>Source code မှ စနစ်၏ ဒီဇိုင်းနှင့် လိုအပ်ချက်များကို ပြန်လည် ထုတ်ယူသည့် <strong>Reverse engineering</strong> နှင့် External behavior ကို မပြောင်းလဲဘဲ အတွင်းပိုင်း Code structure ကို သန့်ရှင်းစေသည့် <strong>Refactoring</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "ROOT": {
+    "title": "Chapter 1: Corporate and Legal Affairs",
+    "text": "<p><b>Chapter 1: Corporate and Legal Affairs</b> covers corporate activities, corporate organizational structures, corporate accounting, management science, and legal affairs and standardization.</p>",
+    "children": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4"
+    ]
+  },
+  "1.1": {
+    "title": "1 Corporate Activities",
+    "text": "",
+    "children": [
+      "1.1.1",
+      "1.1.2",
+      "1.1.3"
+    ]
+  },
+  "1.1.1": {
+    "title": "1-1 Purpose of Corporate Activities",
+    "text": "<strong>Management Philosophy & Corporate Goals</strong><br>ကုမ္ပဏီတစ်ခု၏ လုပ်ငန်းဆောင်ရွက်မှုဆိုင်ရာ အဓိက လမ်းညွှန်ချက်ဖြစ်သည့် <strong>corporate philosophy (management philosophy)</strong> ဖြင့် လုပ်ငန်းများကို ဆောင်ရွက်ပြီး အဓိက ရည်ရွယ်ချက်မှာ အမြတ်အစွန်း တိုးတက်စေရန်နှင့် ကျန်းမာသော စီမံခန့်ခွဲမှုအောက်တွင် ရေရှည်တည်တံ့ခိုင်မြဲစေရန် (<strong>going concern</strong>) ဖြစ်ပါတယ်။<br><br><strong>CSR, Green IT, CI & Governance</strong><br>လူမှုအဖွဲ့အစည်းနှင့် ပတ်ဝန်းကျင်အပေါ် တာဝန်ယူသည့် <strong>CSR (Corporate Social Responsibility)</strong>၊ IT စက်ပစ္စည်းများ၏ စွမ်းအင်သုံးစွဲမှုကို လျှော့ချသည့် <strong>Green IT</strong>၊ အဖွဲ့အစည်း၏ အမှတ်တံဆိပ် တန်ဖိုးကို ဖော်ထုတ်သည့် <strong>CI (Corporate Identity)</strong>၊ ပွင့်လင်းမြင်သာစွာ သတင်းအချက်အလက် ထုတ်ပြန်သည့် <strong>Disclosure / IR (Investor Relations)</strong> နှင့် ဈေးကွက်၏ ယုံကြည်မှု ရရှိစေရန် ထိန်းချုပ်စောင့်ကြည့်သည့် <strong>Corporate governance</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.1.2": {
+    "title": "1-2 Corporate Organizational Structure",
+    "text": "",
+    "children": [
+      "1.1.2.1",
+      "1.1.2.2",
+      "1.1.2.3"
+    ]
+  },
+  "1.1.2.1": {
+    "title": "1-2-1 Corporation Forms",
+    "text": "<strong>Public, Private & Mixed Enterprises</strong><br>ရင်းနှီးမြှုပ်နှံသူ ပါဝင်မှုအပေါ် မူတည်၍ နိုင်ငံတော် သို့မဟုတ် အများပိုင် အဖွဲ့အစည်းမှ ရင်းနှီးမြှုပ်နှံသော <strong>Public enterprise (1st sector)</strong>၊ ပုဂ္ဂလိက သို့မဟုတ် တစ်ဦးတည်း/စတိုးအဖွဲ့အစည်းမှ ရင်းနှီးမြှုပ်နှံသော <strong>Private enterprise (2nd sector)</strong> နှင့် နှစ်မျိုးလုံး ပူးတွဲ ရင်းနှီးမြှုပ်နှံသော <strong>Mixed enterprise (3rd sector)</strong> ဟူ၍ ခွဲခြားပါတယ်။<br><br><strong>Stock Company & Governing Organs</strong><br>ပိုင်ဆိုင်မှုနှင့် စီမံခန့်ခွဲမှုကို ခွဲခြားထားသော <strong>Stock company</strong> တွင် အစုရှယ်ယာရှင်များသည် limited liability ရှိပြီး၊ အဓိက ဆုံးဖြတ်ချက်ချသည့် <strong>Stockholders' meeting</strong>၊ စီမံခန့်ခွဲမှု ဦးဆောင်သည့် <strong>Board of directors</strong> နှင့် စာရင်းစစ်ဆေးသည့် <strong>Auditor</strong> တို့ ဖွဲ့စည်းပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.1.2.2": {
+    "title": "1-2-2 Corporate Hierarchy Structure",
+    "text": "<strong>Corporate Hierarchy & Management Tiers</strong><br>ကုမ္ပဏီတစ်ခုအတွင်း ဝန်ထမ်းများအကြား ဆက်နွယ်မှုကို အဆင့်ဆင့် ဖော်ပြသည့် ဖွဲ့စည်းပုံဖြစ်ပြီး၊ စနစ်တစ်ခုလုံး၏ ဦးတည်ချက်နှင့် အရေးကြီး ဆုံးဖြတ်ချက်များ ချမှတ်သည့် <strong>Executive tier (Top management)</strong>၊ စမတ်ကျသော လုပ်ဆောင်ချက် အစီအစဉ်များ ရေးဆွဲသည့် <strong>Management tier (Middle management)</strong> နှင့် လုပ်ငန်းခွင် တိုက်ရိုက် ကြီးကြပ်သည့် <strong>Supervisor tier (Lower management)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.1.2.3": {
+    "title": "1-2-3 Management Organization",
+    "text": "<strong>Vertical & Horizontal Structures</strong><br>အထက်အောက် စီမံခန့်ခွဲမှု အစီရင်ခံစနစ်ဖြစ်သည့် <strong>Hierarchical organization (vertical structure)</strong> (တစ်ဦးလျှင် span of control ၅-၆ ဦး ကြီးကြပ်နိုင်) နှင့် ဌာနအလိုက် အထူးပြု ခွဲခြားထားသော <strong>Functional organization (horizontal structure)</strong> တို့ ပါဝင်ပြီး Middle management နည်းပါးသော <strong>Flat organization</strong> လည်း ရှိပါတယ်။<br><br><strong>Divisional, Project & Venture Structures</strong><br>ထုတ်ကုန်/ဒေသအလိုက် သီးခြားစစ်ဆေး စီမံသည့် <strong>Divisional organization</strong>၊ သီးခြား ရည်ရွယ်ချက်အတွက် ယာယီ ဖွဲ့စည်းသည့် <strong>Project organization</strong>၊ စာရင်းစစ်နှင့် ဌာနနှစ်မျိုးလုံးကို ဂျိန်းချိတ်သည့် <strong>Matrix organization</strong>၊ သီးခြား ကုမ္ပဏီအဖြစ် ကိုယ်ပိုင် စီမံခန့်ခွဲသည့် <strong>In-house company</strong> နှင့် <strong>In-house venture organization</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.1.3": {
+    "title": "1-3 Business Management",
+    "text": "<strong>Managerial Resources & Business Process</strong><br>ကုမ္ပဏီ၏ ရည်မှန်းချက်များ အကောင်အထည်ဖော်ရန် စီမံခန့်ခွဲမှု အရင်းအမြစ် ၄ ခုဖြစ်သည့် <strong>People (Human resources)</strong>၊ <strong>Things (Materials/Facilities)</strong>၊ <strong>Money (Funds)</strong> နှင့် <strong>Information</strong> တို့ကို ထိရောက်စွာ ခွဲဝေ စီမံခန့်ခွဲခြင်း ဖြစ်ပါတယ်။<br><br><strong>PDCA, TQM & Business Continuity</strong><br>လုပ်ငန်းစဉ်များ စဉ်ဆက်မပြတ် တိုးတက်စေရန် <strong>PDCA cycle (Plan-Do-Check-Act)</strong>၊ အရည်အသွေး ထိန်းသိမ်းသည့် <strong>TQM (Total Quality Management)</strong>၊ ဘေးအန္တရာယ်ကြောင့် အလုပ်အကိုင် မပြတ်တောက်စေရန် ရေးဆွဲသည့် <strong>BCP (Business Continuity Plan)</strong> နှင့် စီမံခန့်ခွဲသည့် <strong>BCMS (ISO 22301)</strong> တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "1.2": {
+    "title": "2 Corporate Accounting",
+    "text": "",
+    "children": [
+      "1.2.1",
+      "1.2.2"
+    ]
+  },
+  "1.2.1": {
+    "title": "2-1 Financial Accounting",
+    "text": "",
+    "children": [
+      "1.2.1.1",
+      "1.2.1.2"
+    ]
+  },
+  "1.2.1.1": {
+    "title": "2-1-1 Financial Statements",
+    "text": "<strong>Core Financial Statements</strong><br>ကုမ္ပဏီ၏ ဘဏ္ဍာရေး အခြေအနေနှင့် လုပ်ဆောင်ချက်များကို ပြင်ပ ပိုင်ရှင်များ၊ ရင်းနှီးမြှုပ်နှံသူများနှင့် စာရင်းစစ်များသို့ အစီရင်ခံသည့် စနစ်ဖြစ်ပြီး <strong>Balance Sheet (BS)</strong> (assets, liabilities, net assets အခြေအနေ)၊ <strong>Profit and Loss Statement (PL)</strong> (sales, costs, operating/current profit ရလဒ်) နှင့် <strong>Cash Flow Statement</strong> (ငွေသား စီးဆင်းမှု) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.2.1.2": {
+    "title": "2-1-2 Closing Account Documents & Goodwill",
+    "text": "<strong>Closing Accounts & Asset Valuation</strong><br>ဘဏ္ဍာရေးနှစ် ကုန်ဆုံးချိန်တွင် ဘဏ္ဍာရေး ရှင်းတမ်းများ ပြုစုခြင်းဖြစ်ပြီး၊ စာချုပ်အခြေခံ သာမက တန်ဖိုးရှိသော အမှတ်တံဆိပ်/ဒရိုင်ဘာများ၏ ရုပ်ပိုင်းဆိုင်ရာ မဟုတ်သော တန်ဖိုးကို <strong>Goodwill</strong> အဖြစ် ဘဏ္ဍာရေး တန်ဖိုး သတ်မှတ် စာရင်းသွင်းပါတယ်။<br><br><strong>Depreciation Methods</strong><br>Fixed assets များ၏ တန်ဖိုး လျှော့တွက်ရာတွင် နှစ်စဉ် တူညီသော တန်ဖိုး လျှော့တွက်သည့် <strong>Straight-line method</strong> နှင့် အစပိုင်းတွင် ပိုမို လျှော့တွက်သည့် <strong>Declining-balance method</strong> တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "1.2.2": {
+    "title": "2-2 Management Accounting",
+    "text": "",
+    "children": [
+      "1.2.2.1",
+      "1.2.2.2"
+    ]
+  },
+  "1.2.2.1": {
+    "title": "2-2-1 Business Analysis",
+    "text": "<strong>Profitability & Financial Ratios</strong><br>ကုမ္ပဏီ စီမံခန့်ခွဲမှု ဆုံးဖြတ်ချက်များအတွက် ဘဏ္ဍာရေး အချက်အလက်များကို ခွဲခြမ်းစိတ်ဖြာခြင်းဖြစ်ပြီး၊ ပိုင်ရှင်များ ရင်းနှီးမြှုပ်နှံမှု အပေါ် အမြတ်ရာခိုင်နှုန်း <strong>ROE (Return On Equity)</strong>၊ ရင်းနှီးမြှုပ်နှံထားသော အရင်းအနှီး စုစုပေါင်းအပေါ် အမြတ် <strong>ROA (Return On Assets)</strong>၊ <strong>Gross profit ratio</strong> နှင့် လည်ပတ်နိုင်စွမ်း ပြသသည့် <strong>Current ratio</strong> တို့ကို အသုံးပြုပါတယ်။<br><br><strong>Break-Even Point (BEP) Analysis</strong><br>အမြတ်နှင့် အရှုံး ညီမျှသော ရောင်းရငွေ ပမာဏဖြစ်သည့် <strong>Break-even point sales = Fixed Cost / (1 - Variable Cost / Sales)</strong> တွက်ချက်၍ အမြတ်အရှုံး စီမံခန့်ခွဲမှုကို ဆောင်ရွက်ပါတယ်။",
+    "children": []
+  },
+  "1.2.2.2": {
+    "title": "2-2-2 Economic Evaluation Methods",
+    "text": "<strong>Investment Evaluation Techniques</strong><br>ရင်းနှီးမြှုပ်နှံမှု စီမံကိန်းများ၏ စီးပွားရေး ထိရောက်မှုကို အကဲဖြတ်ရန် တွက်ချက်သည့် နည်းလမ်းများဖြစ်ပြီး၊ ရင်းနှီးမြှုပ်နှံမှု ပြန်လည်ရရှိရေး ရာခိုင်နှုန်း <strong>ROI (Return On Investment)</strong>၊ အရင်းအနှီး ပြန်ရမည့် ကာလ <strong>PBP (Payback Period)</strong>၊ အနာဂတ် Cash flow ကို လက်ရှိတန်ဖိုး တွက်ချက်သည့် <strong>NPV (Net Present Value)</strong> နှင့် NPV 0 ဖြစ်စေသည့် Discount rate <strong>IRR (Internal Rate of Return)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.3": {
+    "title": "3 Management Science",
+    "text": "",
+    "children": [
+      "1.3.1",
+      "1.3.2",
+      "1.3.3",
+      "1.3.4",
+      "1.3.5"
+    ]
+  },
+  "1.3.1": {
+    "title": "3-1 Applied Mathematics",
+    "text": "",
+    "children": [
+      "1.3.1.1",
+      "1.3.1.2",
+      "1.3.1.3",
+      "1.3.1.4",
+      "1.3.1.5",
+      "1.3.1.6"
+    ]
+  },
+  "1.3.1.1": {
+    "title": "3-1-1 Set",
+    "text": "<strong>Set Concepts & Set Operations</strong><br>အတိအကျ ခွဲခြားနိုင်သော element များ၏ အစုအဝေးကို <strong>set</strong> ဟု ခေါ်ပြီး၊ အစုအဝေး အားလုံး ပါဝင်သော <strong>universal set</strong>၊ အားလုံး ပေါင်းစပ်သည့် <strong>union ( \\cup B$)</strong>၊ တူညီသည်များ သီးခြားထုတ်ယူသည့် <strong>intersection ( \\cap B$)</strong>၊ မပါဝင်သည်များကို ဖော်ပြသည့် <strong>complement set ($\\overline{A}$)</strong> နှင့် <strong>De Morgan's laws</strong> တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "1.3.1.2": {
+    "title": "3-1-2 Permutations, Combinations & Probability",
+    "text": "<strong>Permutation, Combination & Probability</strong><br>အစီအစဉ် ပါဝင်သော ရွေးချယ်မှု <strong>Permutation  = \frac{n!}{(n-r)!}$</strong>၊ အစီအစဉ် မပါဝင်သော ရွေးချယ်မှု <strong>Combination  = \frac{n!}{r!(n-r)!}$</strong> နှင့် ဖြစ်နိုင်ခြေ ပမာဏ တိုင်းတာသည့် <strong>Probability</strong> (ဖြစ်ပွားနိုင်ခြေ (A)$၊ ဖြည့်စွက် ဖြစ်ပွားနိုင်ခြေ  - P(A)$) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.1.3": {
+    "title": "3-1-3 Truth Tables & Logic",
+    "text": "<strong>Truth Tables & Boolean Algebra</strong><br>True (1) နှင့် False (0) တန်ဖိုးများ၏ logical operation ရလဒ်များကို ဇယားဖြင့် ဖော်ပြသည့် <strong>truth table</strong> ဖြစ်ပြီး၊ <strong>AND</strong> (နှစ်ခုလုံး မှန်မှ 1)၊ <strong>OR</strong> (တစ်ခုခု မှန်လျှင် 1)၊ <strong>NOT</strong> (ပြောင်းပြန်) နှင့် <strong>XOR</strong> (မတူညီပါက 1) ဟူသော Boolean logic များကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "1.3.1.4": {
+    "title": "3-1-4 Matrix & Vector",
+    "text": "<strong>Matrices & Vectors</strong><br>ကိန်းဂဏန်းများကို တန်းနှင့် ကော်လံများဖြင့် ဖွဲ့စည်းထားသော <strong>matrix</strong> နှင့် ဦးတည်ရာနှင့် ပမာဏ ပါဝင်သော <strong>vector</strong> တို့ဖြစ်ပြီး၊ multi-dimensional data များ ခွဲခြမ်းစိတ်ဖြာခြင်းနှင့် linear conversion များတွင် အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "1.3.1.5": {
+    "title": "3-1-5 Numerical Calculations & Errors",
+    "text": "<strong>Numerical Processing & Errors</strong><br>ကွန်ပျူတာတွက်ချက်မှုများတွင် ကိန်းဂဏန်း ကန့်သတ်ချက်များကြောင့် ဖြစ်ပေါ်သည့် <strong>rounding error</strong>၊ <strong>truncation error</strong>၊ <strong>overflow/underflow</strong> နှင့် <strong>cancellation of significant digits</strong> တို့ကို စိစစ်တွက်ချက်သည့် နည်းလမ်းများ ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "1.3.1.6": {
+    "title": "3-1-6 Queueing Theory",
+    "text": "<strong>M/M/1 Queueing Model</strong><br>တန်းစီ စောင့်ဆိုင်းရသော စနစ်များတွင် စောင့်ဆိုင်းချိန်နှင့် စွမ်းဆောင်ရည်ကို တိုင်းတာသည့် သီအိုရီဖြစ်ပြီး၊ Poisson distribution အလိုက် ရောက်ရှိပြီး Exponential distribution အလိုက် ဝန်ဆောင်မှုပေးသော <strong>M/M/1 model</strong> တွင် <strong>traffic intensity (utilization rate $\rho = \\lambda / \\mu$)</strong>၊ <strong>average waiting time</strong> နှင့် <strong>average number of customers</strong> တို့ကို တွက်ချက်ပါတယ်။",
+    "children": []
+  },
+  "1.3.2": {
+    "title": "3-2 OR (Operations Research)",
+    "text": "",
+    "children": [
+      "1.3.2.1",
+      "1.3.2.2",
+      "1.3.2.3",
+      "1.3.2.4",
+      "1.3.2.5",
+      "1.3.2.6"
+    ]
+  },
+  "1.3.2.1": {
+    "title": "3-2-1 Linear Programming",
+    "text": "<strong>Optimization & Simplex Method</strong><br>ကန့်သတ်ချက်များ (linear inequalities) အောက်တွင် အများဆုံး အမြတ် သို့မဟုတ် အနည်းဆုံး ကုန်ကျစရိတ် ရရှိစေမည့် အဖြေရှာသည့် နည်းလမ်း <strong>LP (Linear Programming)</strong> ဖြစ်ပြီး၊ အဓိက <strong>objective function</strong> ကို သတ်မှတ်၍ ရေးဆွဲကာ ပြဿနာ ရှုပ်ထွေးပါက <strong>simplex method</strong> ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "1.3.2.2": {
+    "title": "3-2-2 Scheduling (PERT / CPM)",
+    "text": "<strong>Arrow Diagram & Critical Path</strong><br>စီမံကိန်းများ၏ ကြာမြင့်ချိန်ကို စီမံခန့်ခွဲရန် <strong>PERT (Program Evaluation and Review Technique)</strong> နှင့် <strong>CPM (Critical Path Method)</strong> တို့ကို သုံးပြီး၊ လုပ်ငန်းများ၏ ဆက်နွယ်မှုကို <strong>arrow diagram (PERT chart)</strong> ဖြင့် ပြသကာ စီမံကိန်း ကြာမြင့်ချိန်ကို ဆုံးဖြတ်ပေးသည့် အရှည်ဆုံး လမ်းကြောင်း <strong>critical path</strong> ကို ရှာဖွေပါတယ်။",
+    "children": []
+  },
+  "1.3.2.3": {
+    "title": "3-2-3 Inventory Control & EOQ",
+    "text": "<strong>Inventory Control & EOQ Formula</strong><br>ကုန်ပစ္စည်း သိုလှောင်မှု ကုန်ကျစရိတ်နှင့် မှာယူမှု ကုန်ကျစရိတ် စုစုပေါင်း အနည်းဆုံး ဖြစ်စေမည့် မှာယူမှု ပမာဏကို တွက်ချက်သည့် <strong>EOQ (Economic Order Quantity)</strong> ဖြစ်ပြီး၊ သတ်မှတ် အချိန်အလိုက် မှာယူသည့် <strong>periodic ordering system</strong> နှင့် သတ်မှတ် ကုန်ပစ္စည်း ပမာဏ ရောက်ပါက မှာယူသည့် <strong>fixed-quantity ordering system (reorder point)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.2.4": {
+    "title": "3-2-4 Demand Forecasting",
+    "text": "<strong>Quantitative & Qualitative Forecasting</strong><br>အနာဂတ် ဝယ်လိုအားကို ခန့်မှန်းသည့် နည်းလမ်းများဖြစ်ပြီး၊ အတိတ် အချက်အလက်များအပေါ် အခြေခံသည့် <strong>moving average method</strong>၊ <strong>exponential smoothing method</strong>၊ <strong>regression analysis</strong> နှင့် ကျွမ်းကျင်သူများ၏ သဘောထား စုစည်းသည့် <strong>Delphi method</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.2.5": {
+    "title": "3-2-5 Game Theory & Payoff Table",
+    "text": "<strong>Game Theory, Payoff Table & Dominant Strategy</strong><br>ပြိုင်ဘက်များအကြား ဆုံးဖြတ်ချက်များ၏ ရလဒ်ကို ခွဲခြမ်းစိတ်ဖြာသည့် နည်းလမ်းဖြစ်ပြီး၊ ရလဒ်များကို <strong>payoff table</strong> ဖြင့် ပြသကာ ပြိုင်ဘက် မည်သို့ ရွေးချယ်သည်ဖြစ်စေ အမြဲ သာလွန်သော ရွေးချယ်မှု <strong>dominant strategy</strong>၊ အဆိုးဆုံးထဲမှ အကောင်းဆုံး ရွေးသည့် <strong>maximin strategy</strong> နှင့် အကောင်းဆုံးထဲမှ အကောင်းဆုံး ရွေးသည့် <strong>maximax strategy</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.2.6": {
+    "title": "3-2-6 Optimization Problems",
+    "text": "<strong>Shortest Path & Dynamic Programming</strong><br>သတ်မှတ် အခြေအနေများအောက်တွင် အကောင်းဆုံး အဖြေရှာသည့် ပြဿနာများဖြစ်ပြီး၊ ပြဿနာကို ခွဲခြား ဖြေရှင်းသည့် <strong>divide-and-conquer approach</strong>၊ အတိုဆုံး လမ်းကြောင်း ရှာသည့် <strong>shortest path problem</strong> နှင့် အဆင့်ဆင့် အဖြေရှာသည့် <strong>dynamic programming</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.3": {
+    "title": "3-3 IE Analysis Techniques",
+    "text": "<strong>Work Analysis & Process Motion</strong><br>လုပ်ငန်းစဉ်များတွင် မလိုအပ်သော အဟန့်အတား၊ အလေအလွင့်များကို ဖယ်ရှားရန် အင်ဂျင်နီယာ နည်းလမ်းဖြင့် ခွဲခြမ်းစိတ်ဖြာခြင်း <strong>IE (Industrial Engineering)</strong> ဖြစ်ပြီး၊ လုပ်ငန်းစဉ် မျဉ်းကြည့်သည့် <strong>process analysis</strong>၊ လူ၏ လှုပ်ရှားမှုကို ခွဲခြားသည့် <strong>motion analysis</strong> နှင့် အခြေခံ လှုပ်ရှားမှု ၁၈ ခုပါ <strong>Therbligs</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.4": {
+    "title": "3-4 QC Techniques",
+    "text": "<strong>7 QC Tools & New 7 QC Tools</strong><br>အရည်အသွေး ထိန်းသိမ်းရန် အသုံးပြုသည့် <strong>7 QC tools</strong> (Check sheet, Pareto chart, Histogram, Control chart, Cause-and-effect diagram/Fishbone diagram, Scatter diagram, Stratification) နှင့် ဖွဲ့စည်းပုံ မဟုတ်သော အချက်အလက်များအတွက် <strong>New 7 QC tools</strong> (Affinity diagram, Relations diagram, Tree diagram, Matrix diagram, Arrow diagram, PDPC, Matrix data analysis) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.5": {
+    "title": "3-5 Business Analysis",
+    "text": "",
+    "children": [
+      "1.3.5.1",
+      "1.3.5.2",
+      "1.3.5.3",
+      "1.3.5.4"
+    ]
+  },
+  "1.3.5.1": {
+    "title": "3-5-1 Data Collection Techniques",
+    "text": "<strong>Brainstorming & Survey Methods</strong><br>သတင်းအချက်အလက်များ စုဆောင်းသည့် နည်းလမ်းများဖြစ်ပြီး၊ စည်းမျဉ်း ၄ ခု (Prohibition of criticism, Freewheeling, Quantity over quality, Free piggybacking) ဖြင့် အကြံဉာဏ် စုဆောင်းသည့် <strong>Brainstorming</strong>၊ <strong>Questionnaire survey</strong>၊ <strong>Interview method</strong> နှင့် <strong>Observation method</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.5.2": {
+    "title": "3-5-2 Data Diagramming Techniques",
+    "text": "<strong>Data Visualization Charts</strong><br>အချက်အလက်များကို မျက်မြင် လွယ်ကူစေရန် ပုံဖော်သည့် နည်းလမ်းများဖြစ်ပြီး၊ အဆင့်များ ခွဲပြသည့် <strong>Radar chart</strong>၊ ခေတ်ကာလအလိုက် တိုးတက်မှု ပြသသည့် <strong>Z-chart</strong>၊ သဘောထား စစ်ဆေးသည့် <strong>SD chart</strong> နှင့် အစုအဝေး အပြန်အလှန် ပြသသည့် <strong>Venn diagram / Pie intersection chart</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.5.3": {
+    "title": "3-5-3 Data Classification & Pareto Analysis",
+    "text": "<strong>ABC Analysis & Pareto Chart</strong><br>ပစ္စည်းများ သို့မဟုတ် အရောင်းရလဒ်များကို အရေးပါမှုအလိုက် အဆင့် ၃ ဆင့် ခွဲခြားသည့် <strong>ABC analysis (Pareto analysis)</strong> ဖြစ်ပြီး၊ cumulative percentage 70% အထိကို <strong>Rank A</strong> (အရေးကြီးဆုံး)၊ 90% အထိကို <strong>Rank B</strong> နှင့် ကျန်ရှိသည်များကို <strong>Rank C</strong> ဟု <strong>Pareto chart</strong> ဖြင့် ခွဲခြား ထိန်းချုပ်ပါတယ်။",
+    "children": []
+  },
+  "1.3.5.4": {
+    "title": "3-5-4 Data Analysis Techniques",
+    "text": "<strong>Data Mining & Big Data Analysis</strong><br>ဒေတာများအတွင်းမှ ပုန်းကွယ်နေသော ပုံစံများနှင့် ဆက်နွယ်မှုများကို ရှာဖွေသည့် <strong>Data mining</strong>၊ Data warehouse များမှ အချက်အလက် ထုတ်ယူခြင်းနှင့် massive scale ပမာဏရှိသော (Petabytes/Exabytes) <strong>Big Data</strong> ခွဲခြမ်းစိတ်ဖြာမှု နည်းလမ်းများ ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "1.4": {
+    "title": "4 Legal Affairs and Standardization",
+    "text": "",
+    "children": [
+      "1.4.1",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4",
+      "1.4.5",
+      "1.4.6"
+    ]
+  },
+  "1.4.1": {
+    "title": "4-1 Intellectual Property Rights",
+    "text": "<strong>Copyright, Industrial Property & Trade Secrets</strong><br>ဉာဏ်ပညာ ဖန်တီးမှုများကို ကာကွယ်သည့် <strong>Intellectual Property Basic Act</strong> ဖြစ်ပြီး၊ ဖန်တီးသူ၏ <strong>Copyright Act</strong> (Moral rights မလွှဲပြောင်းနိုင်၊ Property rights လွှဲပြောင်းနိုင်)၊ စက်မှုဆိုင်ရာ <strong>Industrial Property Law</strong> (<strong>Patent Act 20 နှစ်</strong>၊ <strong>Utility Model Act 10 နှစ်</strong>၊ <strong>Design Act 25 နှစ်</strong>၊ <strong>Trademark Act 10 နှစ်</strong>)၊ ကုမ္ပဏီ လျှို့ဝှက်ချက် ကာကွယ်သည့် <strong>Unfair Competition Prevention Act</strong> (Trade secrets) နှင့် <strong>Semiconductor Chip Act (10 နှစ်)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.4.2": {
+    "title": "4-2 Security-related Laws and Regulations",
+    "text": "<strong>Privacy Protection & Cybersecurity Laws</strong><br>ကိုယ်ရေးအချက်အလက် ကာကွယ်သည့် <strong>Personal Information Protection Act</strong> (OECD 8 principles ပါဝင်)၊ ကွန်ရက် လုံခြုံရေးဆိုင်ရာ <strong>Cybersecurity Basic Act</strong>၊ ခွင့်ပြုချက်မဲ့ ဝင်ရောက်မှုကို တားဆီးသည့် <strong>Unauthorized Computer Access Act</strong> နှင့် နိုင်ငံသား ကိုယ်ပိုင် အမှတ်အသား <strong>My Number System</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.4.3": {
+    "title": "4-3 Laws on Labor and Transactions",
+    "text": "",
+    "children": [
+      "1.4.3.1",
+      "1.4.3.2",
+      "1.4.3.3"
+    ]
+  },
+  "1.4.3.1": {
+    "title": "4-3-1 Laws on Labor",
+    "text": "<strong>Labor Standards Act & Working Systems</strong><br>အလုပ်သမားများ၏ အနည်းဆုံး လုပ်ငန်းခွင် အခြေအနေများကို သတ်မှတ်သည့် <strong>Labor Standards Act</strong> ဖြစ်ပြီး၊ အချိန်ပို/ရုံးပိတ်ရက် အလုပ်လုပ်ရန် <strong>Article 36 agreement</strong>၊ အမှန်တကယ် အလုပ်ချိန်ကို သီးခြား သတ်မှတ်သည့် <strong>Discretionary labor system</strong> နှင့် စတင်/အဆုံးအချိန် ရွေးချယ်နိုင်သော <strong>Flex-time system</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.4.3.2": {
+    "title": "4-3-2 Laws on Transactions",
+    "text": "<strong>Subcontract Act & Consumer Protection</strong><br>ငွေပေးချေမှု ကြန့်ကြာခြင်းမှ ကာကွယ်ပေးသည့် <strong>Subcontract Act</strong>၊ Whistleblower များအား အကာအကွယ်ပေးသည့် <strong>Whistleblower Protection Act</strong> နှင့် စားသုံးသူများ ကာကွယ်သည့် <strong>Specified Commercial Transactions Act (Cooling-off system)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.4.3.3": {
+    "title": "4-3-3 Contracts Concerning Transactions Between Companies",
+    "text": "<strong>Outsourcing Contracts & Governance Laws</strong><br>လုပ်ငန်းများ အပ်နှံရာတွင် <strong>Service contract (contract for work)</strong>၊ <strong>Quasi-mandate contract</strong> နှင့် <strong>Worker dispatching contract</strong> တို့ ရေးထိုးပြီး၊ လျှို့ဝှက်ချက် ထိန်းသိမ်းရန် <strong>NDA (Non-Disclosure Agreement)</strong>၊ <strong>Commercial Code</strong>၊ <strong>Financial Instruments and Exchange Act (J-SOX)</strong> နှင့် <strong>Companies Act (Article 438, Article 362)</strong> တို့ကို လိုက်နာရပါတယ်။",
+    "children": []
+  },
+  "1.4.4": {
+    "title": "4-4 Environmental Laws & Standardization",
+    "text": "<strong>Recycling Laws & Standards (ISO/JIS)</strong><br>သဘာဝပတ်ဝန်းကျင် ထိန်းသိမ်းရန် <strong>Home Appliance, PC, and Packaging Recycling Laws</strong> များ ရှိပြီး၊ နိုင်ငံတကာ စံနှုန်းများဖြစ်သော <strong>ISO</strong> (International Organization for Standardization)၊ <strong>IEC</strong>၊ <strong>IEEE</strong> နှင့် ဂျပန် စံနှုန်း <strong>JIS (Japanese Industrial Standards)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.4.5": {
+    "title": "4-5 Compliance",
+    "text": "<strong>Corporate Compliance & Internal Control</strong><br>ကုမ္ပဏီများသည် ဥပဒေ၊ လူမှုအဖွဲ့အစည်း စံနှုန်းများနှင့် ကျင့်ဝတ်များကို လိုက်နာသည့် <strong>Compliance</strong> ဖြစ်ပြီး၊ <strong>CSR</strong>၊ <strong>Corporate governance</strong>၊ <strong>Internal control</strong>၊ <strong>Respect for human rights</strong> နှင့် <strong>Work-life balance</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.4.6": {
+    "title": "4-6 Information Ethics & Engineer Ethics",
+    "text": "",
+    "children": [
+      "1.4.6.1",
+      "1.4.6.2",
+      "1.4.6.3"
+    ]
+  },
+  "1.4.6.1": {
+    "title": "4-6-1 Information Ethics & Morals",
+    "text": "<strong>Information Ethics & IT Morals</strong><br>IT စနစ်များနှင့် သတင်းအချက်အလက်များကို အသုံးပြုရာတွင် မူပိုင်ခွင့်၊ ကိုယ်ရေးအချက်အလက်များ ကာကွယ်ရေး ဥပဒေများကို လိုက်နာပြီး အချက်အလက်များကို မှန်ကန်စွာ ကိုင်တွယ် အသုံးပြုရေးဆိုင်ရာ <strong>Information ethics</strong> ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "1.4.6.2": {
+    "title": "4-6-2 Netiquette",
+    "text": "<strong>Netiquette & Online Manners</strong><br>Internet နှင့် ကွန်ရက် ဝန်ဆောင်မှုများကို အသုံးပြုရာတွင် အခြားသူများအား လေးစားစွာ ဆက်ဆံရေး၊ မဖွယ်မရာ ပြောဆိုမှုများ မှ ရှောင်ကြဉ်ရေးဆိုင်ရာ ကွန်ရက် ကျင့်ဝတ် <strong>Netiquette</strong> ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "1.4.6.3": {
+    "title": "4-6-3 Engineer Ethics",
+    "text": "<strong>Professional & Engineer Ethics</strong><br>IT အင်ဂျင်နီယာများ အနေဖြင့် လူမှုအဖွဲ့အစည်း၊ အသုံးပြုသူများနှင့် စနစ်များ၏ လုံခြုံရေး၊ ယုံကြည်စိတ်ချရမှုကို ထိန်းသိမ်းရန် လိုက်နာရမည့် <strong>Engineer ethics</strong> ဖြစ်ပါတယ်။",
+    "children": []
+  }
+}

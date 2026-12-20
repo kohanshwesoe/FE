@@ -1,0 +1,165 @@
+{
+  "ROOT": {
+    "title": "Chapter 6: Security",
+    "text": "",
+    "children": [
+      "6.1",
+      "6.2"
+    ]
+  },
+  "6.1": {
+    "title": "1 Overview of Information Security",
+    "text": "",
+    "children": [
+      "6.1.1",
+      "6.1.2",
+      "6.1.3",
+      "6.1.4"
+    ]
+  },
+  "6.1.1": {
+    "title": "1-1 Concept of Information Security",
+    "text": "<strong>CIA Triad, Properties &amp; Management Objects</strong><br>ISO/IEC 27000:2014 အရ <strong>information security</strong> တွင် <strong>confidentiality</strong>၊ <strong>integrity</strong>၊ <strong>availability</strong> နှင့်အတူ <strong>authenticity</strong>၊ <strong>accountability</strong>၊ <strong>non-repudiation</strong>၊ <strong>reliability</strong> တို့ ပါဝင်ပြီး <strong>asset</strong>၊ <strong>threat</strong>၊ <strong>vulnerability</strong> တို့ကို <strong>prevention</strong>၊ <strong>detection</strong>၊ <strong>minimization</strong> နှင့် <strong>restoration</strong> လုပ်ဆောင်ချက်များဖြင့် ထိန်းသိမ်းပါတယ်။<br><br><strong>OECD 9 Principles</strong><br>OECD လမ်းညွှန်အရ <strong>awareness</strong>၊ <strong>responsibility</strong>၊ <strong>response</strong>၊ <strong>ethics</strong>၊ <strong>democracy</strong>၊ <strong>risk assessment</strong>၊ <strong>security design and implementation</strong>၊ <strong>security management</strong> နှင့် <strong>reassessment</strong> တို့ကို လိုက်နာရပါတယ်။",
+    "children": [
+      "6.1.1.1",
+      "6.1.1.2",
+      "6.1.1.3"
+    ]
+  },
+  "6.1.1.1": {
+    "title": "1-1-1 Assets",
+    "text": "<strong>Assets &amp; Information Assets</strong><br>အဖွဲ့အစည်းမှ ကာကွယ်ရန် တန်ဖိုးရှိသော အရာအားလုံးကို <strong>asset</strong> ဟုခေါ်ပြီး အရေးကြီးသည့် သတင်းအချက်အလက်များ ပါဝင်ပါက <strong>information asset</strong> ဟု သတ်မှတ်ပါတယ်။<br><br><strong>Tangible vs. Intangible Assets</strong><br>Hardware၊ communication equipment၊ business/system software နှင့် documents ကဲ့သို့ ရုပ်ဝတ္ထုပုံစံရှိသော <strong>tangible information assets</strong> နှင့် customer/sales/personnel/IP information၊ reputation နှင့် image ကဲ့သို့ ရုပ်ဝတ္ထုပုံစံမရှိသော <strong>intangible information assets</strong> ဟူ၍ ခွဲခြားပါတယ်။",
+    "children": []
+  },
+  "6.1.1.2": {
+    "title": "1-1-2 Threats (or Perils)",
+    "text": "<strong>Network Threats &amp; Personal Threats</strong><br>Network တွင် <strong>tapping</strong>၊ <strong>falsification</strong>၊ <strong>spoofing</strong>၊ <strong>theft</strong> နှင့် <strong>destruction</strong> တို့ ဖြစ်ပွားနိုင်ပြီး <strong>personal threat</strong> များတွင် <strong>information leakage</strong>၊ <strong>loss/theft/damage</strong>၊ <strong>error/incorrect operation</strong>၊ <strong>social engineering</strong>၊ <strong>trashing</strong> (scavenging/dumpster diving)၊ <strong>spoofing</strong>၊ <strong>peeping</strong> (shoulder hacking)၊ <strong>cracking</strong> (<strong>rootkit</strong>၊ <strong>back door</strong>) နှင့် <strong>targeted attack</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Technological Threats, Malware, Crimes &amp; Physical Threats</strong><br><strong>Technological threat</strong> များတွင် <strong>DoS/DDoS</strong>၊ <strong>key logger</strong>၊ <strong>clickjacking</strong>၊ <strong>phishing</strong>၊ <strong>cache poisoning</strong>၊ <strong>IP spoofing</strong>၊ <strong>XSS</strong>၊ <strong>CSRF</strong>၊ <strong>session hijacking</strong>၊ <strong>directory traversal</strong>၊ <strong>drive-by download</strong>၊ <strong>SQL injection</strong>၊ <strong>side channel attack</strong>၊ <strong>zero-day attack</strong>၊ <strong>password cracking</strong> (<strong>dictionary</strong>၊ <strong>brute force</strong>)၊ <strong>third-party relay</strong>၊ <strong>Gumblar</strong>၊ <strong>buffer overflow</strong>၊ <strong>malware</strong> (<strong>computer virus</strong> - boot sector/program file/interpreter၊ <strong>worm</strong>၊ <strong>bot</strong>၊ <strong>spyware</strong>၊ <strong>trojan horse</strong>) နှင့် <strong>salami technique</strong>၊ <strong>one-click fraud</strong>၊ <strong>phishing fraud</strong> တို့ ပါဝင်ပြီး <strong>physical threat</strong> များတွင် <strong>disaster</strong>၊ <strong>destruction</strong>၊ <strong>accident/failure</strong> နှင့် <strong>unauthorized intrusion</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "6.1.1.3": {
+    "title": "1-1-3 Vulnerabilities (or Hazards)",
+    "text": "<strong>Vulnerabilities, Security Holes &amp; Man-Made Vulnerabilities</strong><br>Threat များက အသုံးချနိုင်သည့် အားနည်းချက်များကို <strong>vulnerability</strong> (or hazard) ဟုခေါ်ပြီး software design flaws၊ bugs တို့ကြောင့် ဖြစ်ပေါ်သော <strong>security hole</strong> နှင့် စည်းမျဉ်းစည်းကမ်း/ကျင့်ဝတ် အားနည်းခြင်းနှင့် လူသားတို့၏ အပြုအမူကြောင့် ဖြစ်ပေါ်သော <strong>man-made vulnerability</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "6.1.2": {
+    "title": "1-2 Information Security Technology",
+    "text": "",
+    "children": [
+      "6.1.2.1",
+      "6.1.2.2",
+      "6.1.2.3"
+    ]
+  },
+  "6.1.2.1": {
+    "title": "1-2-1 Cryptography",
+    "text": "<strong>Core Terms, Common Key &amp; Public Key Cryptography</strong><br><strong>Plain text</strong>/<strong>cipher text</strong>၊ <strong>encryption</strong>/<strong>decryption</strong>၊ <strong>key length</strong>၊ <strong>decoding</strong>၊ <strong>encryption algorithm</strong> နှင့် <strong>encryption strength</strong> တို့ ပါဝင်ပြီး၊ <strong>common key cryptography</strong> (symmetric/secret key - <strong>AES</strong>/Rijndael၊ <strong>TripleDES</strong>၊ <strong>IDEA</strong>၊ key $n(n-1)/2$) သည် မြန်ဆန်ပြီး strength မြင့်သော်လည်း key စီမံရန်ခက်ကာ၊ <strong>public key cryptography</strong> (<strong>RSA</strong>၊ <strong>ElGamal</strong>၊ <strong>Elliptic Curve Cryptography</strong>၊ key $2n$) သည် key စီမံရလွယ်သော်လည်း နှေးကွေးပြီး spoofing ဖြစ်နိုင်ပါတယ်။<br><br><strong>Session Key (Hybrid) &amp; Block Cipher Modes</strong><br><strong>Session key cryptography</strong> (hybrid) သည် key ဖလှယ်ရန် public key နှင့် data ပို့ရန် common key (hash/random) ကို ပေါင်းစပ်အသုံးပြုပြီး၊ <strong>block cipher mode of operation</strong> တွင် message ကို တူညီနေလျှင်ပင် cipher text ကွဲပြားစေသော <strong>CBC mode</strong> ကို <strong>ECB mode</strong> ထက် ပိုမိုအကြံပြုပါတယ်။",
+    "children": []
+  },
+  "6.1.2.2": {
+    "title": "1-2-2 Authentication Technique",
+    "text": "<strong>User Authentication Methods</strong><br><strong>User ID/password</strong> (ရှည်လျားမှု၊ ပုံမှန်ပြောင်းလဲမှု၊ မထပ်စေမှု၊ hash/encrypt သိမ်းဆည်းမှု)၊ <strong>IC card</strong> (PIN၊ tamper resistance)၊ <strong>OTP</strong> (<strong>challenge-response</strong>၊ <strong>time synchronous</strong>)၊ <strong>biometric authentication</strong> (face၊ iris၊ voice၊ palm/vein၊ fingerprint; <strong>FRR</strong>/<strong>FAR</strong>) နှင့် <strong>public key cryptography</strong> (sender ၏ private key ဖြင့် encrypt၊ public key ဖြင့် decrypt) တို့ ပါဝင်ပါတယ်။<br><br><strong>Message Authentication, Digital Signatures &amp; Certifications</strong><br><strong>Message authentication</strong> တွင် <strong>hash function</strong> (<strong>SHA-1</strong> 160-bit၊ <strong>SHA-256</strong>/<strong>SHA-512</strong>၊ <strong>MD5</strong> 128-bit) နှင့် <strong>MAC</strong> တို့ဖြင့် falsification စစ်ဆေးပြီး၊ <strong>digital signature</strong> (<strong>DSA</strong>၊ XML signature) တွင် <strong>CA</strong>/<strong>RA</strong>/<strong>VA</strong>၊ <strong>X.509</strong> digital certificate၊ <strong>CRL</strong> နှင့် <strong>OCSP</strong> (RFC 2560) တို့ဖြင့် အတည်ပြုကာ <strong>timestamp authentication</strong> (<strong>TS authority</strong>)၊ <strong>IEEE 802.1X</strong> (RADIUS/supplicant) နှင့် <strong>CAPTCHA</strong> တို့လည်း ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "6.1.2.3": {
+    "title": "1-2-3 PKI (Public Key Infrastructure)",
+    "text": "<strong>PKI Architecture &amp; Use Cases</strong><br><strong>PKI</strong> သည် <strong>public key cryptography</strong>၊ certification bodies နှင့် <strong>digital signatures</strong> တို့ကို အသုံးပြုသည့် လုံခြုံရေးအခြေခံစနစ်ဖြစ်ပြီး <strong>EC</strong> (Electronic Commerce) နှင့် <strong>SSL</strong> protocol တို့တွင် အသုံးပြုပါတယ်။<br><br><strong>GPKI &amp; Bridge Certification Authority</strong><br>အစိုးရအဖွဲ့အစည်းများသို့ လျှောက်လွှာတင်ခြင်းနှင့် အကြောင်းကြားခြင်းများအတွက် အသုံးပြုသော <strong>GPKI</strong> တွင် အစိုးရ CA များနှင့် ပုဂ္ဂလိက CA များအကြား အပြန်အလှန် အတည်ပြုနိုင်ရန် <strong>BCA</strong> (Bridge Certification Authority) က ကြားခံဆောင်ရွက်ပေးရပါတယ်။",
+    "children": []
+  },
+  "6.1.3": {
+    "title": "1-3 Information Security Management",
+    "text": "",
+    "children": [
+      "6.1.3.1",
+      "6.1.3.2"
+    ]
+  },
+  "6.1.3.1": {
+    "title": "1-3-1 Information Security Management",
+    "text": "<strong>Information Security Policy &amp; Contingency Plan</strong><br>အဖွဲ့အစည်း၏ လုံခြုံရေးအမြင်ကို <strong>fundamental information security policy</strong>၊ <strong>information security measures criteria</strong> နှင့် <strong>information security measures procedures</strong> တို့ဖြင့် စနစ်တကျ သတ်မှတ်ပြီး၊ အရေးပေါ်အခြေအနေအတွက် <strong>contingency plan</strong> (disaster recovery)၊ employment/office/security rules နှင့် <strong>privacy policies</strong> တို့ကို အကောင်အထည်ဖော်ပါတယ်။<br><br><strong>ISMS, ISO/IEC 27000 Family &amp; PDCA Cycle</strong><br><strong>ISMS</strong> (BS7799 အခြေခံ၊ <strong>ISO/IEC 27000</strong>/<strong>27001</strong>/<strong>27002</strong>) ကို <strong>PDCA cycle</strong> (Plan: risk assessment &amp; <strong>Statement of Applicability</strong>၊ Do: controls &amp; training၊ Check: audits &amp; reviews၊ Act: corrective/preventive actions) ဖြင့် လည်ပတ်စီမံပြီး <strong>JIPDEC</strong> အသိအမှတ်ပြု စံ 11 ချက်ဖြင့် အကဲဖြတ်ပါတယ်။",
+    "children": []
+  },
+  "6.1.3.2": {
+    "title": "1-3-2 Risk Management",
+    "text": "<strong>ISO 31000, Risk Types &amp; Procedure</strong><br>ISO 31000:2009 အရ <strong>risk management</strong> သည် ရည်မှန်းချက်များအပေါ် မရေရာမှုများ၏ သက်ရောက်မှုကို စီမံခန့်ခွဲခြင်းဖြစ်ပြီး၊ အမြတ်/အရှုံး နှစ်မျိုးလုံးဖြစ်နိုင်သော <strong>speculative risk</strong> နှင့် အရှုံးသာဖြစ်စေသော <strong>pure risk</strong> (peril/hazard၊ <strong>moral hazard</strong> သတိပြုရန်) တို့ကို <strong>confirmation</strong> → <strong>risk assessment</strong> (identification၊ analysis၊ evaluation) → <strong>treatment</strong> အဆင့်များဖြင့် ဆောင်ရွက်ကာ <strong>property</strong>၊ <strong>responsibility</strong>၊ <strong>net operating income</strong> နှင့် <strong>human cost</strong> ဆုံးရှုံးမှုများကို ခွဲခြားပါတယ်။<br><br><strong>Risk Treatment Measures &amp; Residual Risk</strong><br><strong>Risk control</strong> (<strong>avoidance</strong>၊ <strong>prevention</strong>၊ <strong>isolation</strong>၊ <strong>concentration</strong>၊ <strong>transfer</strong>၊ <strong>optimization</strong>) နှင့် <strong>risk finance</strong> (<strong>retention</strong>၊ <strong>transfer</strong>/insurance) တို့ကို ကုန်ကျစရိတ်-အကျိုးသက်ရောက်မှု (cost-effectiveness) နှင့် ဦးစားပေးအလိုက် ရွေးချယ်အကောင်အထည်ဖော်ပြီးနောက် ကျန်ရှိနိုင်သော <strong>residual risk</strong> ကို စစ်ဆေးအတည်ပြုရပါတယ်။",
+    "children": []
+  },
+  "6.1.4": {
+    "title": "1-4 Information Security Agencies and Evaluation Criteria",
+    "text": "",
+    "children": [
+      "6.1.4.1",
+      "6.1.4.2"
+    ]
+  },
+  "6.1.4.1": {
+    "title": "1-4-1 Information Security Agencies",
+    "text": "<strong>Incident Response &amp; Policy Agencies</strong><br>လုံခြုံရေးဖြစ်ရပ်များကို စောင့်ကြည့်စုံစမ်းသည့် <strong>CSIRT</strong>၊ ဂျပန်နိုင်ငံ၏ လုံခြုံရေးမူဝါဒများကို စုစည်းအကောင်အထည်ဖော်သည့် <strong>NISC</strong> နှင့် <strong>IPA Security Center</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Cipher Evaluation &amp; Early Warning</strong><br>ဒစ်ဂျစ်တယ်အစိုးရအတွက် cipher များကို အကဲဖြတ်သည့် <strong>CRYPTREC</strong> နှင့် သတင်းအချက်အလက်စုဆောင်း ညှိနှိုင်းဆောင်ရွက်သည့် <strong>JPCERT/CC</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "6.1.4.2": {
+    "title": "1-4-2 Information Security Evaluation Criteria",
+    "text": "<strong>Common Criteria &amp; Cryptographic Validation</strong><br>IPA/JISEC ၏ <strong>Common Criteria</strong> (<strong>ISO/IEC 15408</strong>၊ <strong>EAL</strong> အဆင့်များအတွက် security functional/assurance requirements) နှင့် cryptographic module များကို အကဲဖြတ်အတည်ပြုသည့် <strong>JCMVP</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Payment Card Security</strong><br>Credit card နှင့် transaction အချက်အလက်များကို ကာကွယ်ရန် penetration testing နှင့် card tamper resistance တို့ပါဝင်သော <strong>PCIDSS</strong> အကဲဖြတ်စံနှုန်း ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "6.2": {
+    "title": "2 Information Security Measures",
+    "text": "",
+    "children": [
+      "6.2.1",
+      "6.2.2",
+      "6.2.3",
+      "6.2.4"
+    ]
+  },
+  "6.2.1": {
+    "title": "2-1 Human Security Measures",
+    "text": "<strong>Organization Roles, Rules &amp; PDCA</strong><br><strong>CISO</strong>၊ division/section officers နှင့် system administrator တို့ဖြင့် စီမံခန့်ခွဲပြီး၊ screening၊ NDA၊ education/training၊ incident handling၊ disciplinary process၊ system handling နှင့် account/password management တို့ကို <strong>PDCA cycle</strong> (log/monitoring ဖြင့် Check) အတိုင်း ဆောင်ရွက်ပါတယ်။<br><br><strong>Leakage Prevention &amp; Privacy Mark</strong><br>သက်ဆိုင်သူများ၏ ပေါ့ဆမှုကြောင့် ဖြစ်နိုင်သော information leakage ကို ကာကွယ်ရန် <strong>need-to-know</strong> principle (access permissions၊ locked storage) ကို အသုံးပြုပြီး၊ ကိုယ်ရေးအချက်အလက် ကာကွယ်မှုစနစ် ပြည့်စုံပါက <strong>Privacy Mark (P Mark)</strong> ရရှိနိုင်ပါတယ်။",
+    "children": []
+  },
+  "6.2.2": {
+    "title": "2-2 Technical Security Measures",
+    "text": "<strong>Anti-Cracking, Malware &amp; Spam Defenses</strong><br>Unauthorized access နှင့် eavesdropping အတွက် <strong>anti-cracking</strong>၊ <strong>pattern matching</strong> (signature) နှင့် <strong>rule-based</strong> (heuristic/behavior) နည်းလမ်းများသုံး <strong>antivirus</strong> (ကနဦးတွင် ဖျက်ဆီး/reset မလုပ်ဘဲ စုံစမ်းရန်)၊ <strong>updating/patching</strong>၊ <strong>blacklist/whitelist</strong>၊ <strong>SPF</strong>၊ <strong>OP25B</strong>၊ mail header injection ကာကွယ်မှုနှင့် <strong>DKIM</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Filtering, Decoys, Mobile &amp; Forensics</strong><br><strong>Content/URL filtering</strong>၊ <strong>honey pot</strong>၊ <strong>digital watermarking</strong>၊ PDA/smartphone/tablet ကာကွယ်မှု (auto-lock၊ remote wipe၊ <strong>MDM</strong>) နှင့် ဥပဒေကြောင်းအရ သက်သေစုဆောင်းဆန်းစစ်သည့် <strong>digital forensics</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "6.2.3": {
+    "title": "2-3 Physical Security Measures",
+    "text": "<strong>Facilities, Access &amp; Monitoring</strong><br>Facilities၊ equipment နှင့် media အတွက် <strong>zoning</strong> (disaster ကာကွယ်မှု)၊ <strong>entrance and exit control</strong>၊ <strong>locking management</strong>၊ <strong>monitoring camera</strong> နှင့် RAS/RASIS ဆိုင်ရာ physical security တို့ ပါဝင်ပါတယ်။<br><br><strong>Device, Storage &amp; Auth Controls</strong><br><strong>Remote backup</strong>၊ <strong>security cable</strong>၊ <strong>disk encryption</strong>၊ <strong>authentication device</strong> (contact/non-contact IC၊ optical/capacitive biometric)၊ <strong>USB key</strong> နှင့် ဖျက်ဆီး/overwrite လုပ်သည့် <strong>disposition</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "6.2.4": {
+    "title": "2-4 Security Implementation Technology",
+    "text": "",
+    "children": [
+      "6.2.4.1",
+      "6.2.4.2",
+      "6.2.4.3",
+      "6.2.4.4",
+      "6.2.4.5"
+    ]
+  },
+  "6.2.4.1": {
+    "title": "2-4-1 Secure Protocols",
+    "text": "<strong>Communication Encryption Protocols</strong><br>Eavesdropping နှင့် unauthorized connections ကာကွယ်ရန် <strong>IPsec</strong> (IPv6/Internet layer)၊ <strong>SSL/TLS</strong> (S/MIME၊ HTTPS၊ FTPS၊ SMTP/POP3 over SSL/TLS) နှင့် <strong>SSL accelerator</strong>၊ <strong>SSH</strong>၊ <strong>PGP</strong> (e-mail body text encrypt)၊ <strong>APOP</strong> (login password encrypt) နှင့် credit card settlement အတွက် <strong>SET</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Authentication &amp; Anonymous Protocols</strong><br>Spoofing ကာကွယ်ရန် <strong>SMTP-AUTH</strong>၊ <strong>OAuth</strong>၊ <strong>DNSSEC</strong>၊ <strong>EAP</strong> (<strong>EAP-TLS</strong>၊ <strong>PEAP</strong>) တို့ကို အသုံးပြုပြီး သတိထားရမည့် unspecified user သုံး <strong>anonymous FTP</strong> လည်း ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "6.2.4.2": {
+    "title": "2-4-2 Network Security",
+    "text": "<strong>Firewall, IDS/IPS, Quarantine &amp; Call Back</strong><br>Unauthorized access ကာကွယ်ရန် <strong>firewall</strong> (<strong>packet filtering</strong>၊ <strong>application gateway</strong>)၊ <strong>DMZ</strong>၊ <strong>reverse proxy</strong>၊ <strong>IDS</strong> (host-based/network-based) နှင့် <strong>IPS</strong>၊ <strong>quarantine network</strong> (<strong>BYOD</strong> နှင့် <strong>authentication server</strong>/RADIUS/single sign-on တွဲသုံး) နှင့် <strong>call back</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Wireless LAN &amp; Other Network Controls</strong><br><strong>Wireless LAN security</strong> (ANY connection refusal၊ MAC address filtering၊ stealth၊ WEP/WPA/WPA2) နှင့် <strong>NAT/NAPT</strong> (IP masquerade)၊ <strong>VPN</strong>၊ <strong>access log analysis</strong> (address/port scanning)၊ <strong>UTM</strong>၊ <strong>penetration test</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "6.2.4.3": {
+    "title": "2-4-3 Database Security",
+    "text": "<strong>DBMS Security Protection Functions</strong><br>Database တိုက်ခိုက်မှုများကို ကာကွယ်ရန် DBMS ၏ <strong>encryption</strong> (သိမ်းဆည်းထားသော data များကို encrypt လုပ်ခြင်း)၊ <strong>access privilege</strong> သတ်မှတ်ခြင်း၊ <strong>password</strong> ဖြင့် user authentication လုပ်ခြင်းနှင့် unauthorized use စစ်ဆေးရန် <strong>log files</strong> မှတ်တမ်းတင်ခြင်းတို့ ပါဝင်ပါတယ်။<br><br><strong>Additional Controls</strong><br>ထို့အပြင် external media အသုံးပြုမှု ထိန်းချုပ်ခြင်း (usage control) နှင့် unauthorized access ထောက်လှမ်းခြင်းတို့ကို ပူးတွဲလုပ်ဆောင်ခြင်းဖြင့် လုံခြုံရေးကို ပိုမိုမြှင့်တင်နိုင်ပါတယ်။",
+    "children": []
+  },
+  "6.2.4.4": {
+    "title": "2-4-4 Application Security",
+    "text": "<strong>Secure Programming &amp; WAF</strong><br>Application vulnerability များကို ကာကွယ်ရန် buffer overflow ထိန်းချုပ်သည့် <strong>secure programming</strong> နှင့် web application တိုက်ခိုက်မှုများကို ပိတ်ဆို့သည့် <strong>WAF</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Web System Attack Defenses</strong><br>Web system အတွက် <strong>SQL injection</strong> (escape processing)၊ <strong>XSS</strong> (sanitizing) နှင့် <strong>CSRF</strong> (password ပြန်လည်စစ်ဆေးသည့် re-authentication) ကာကွယ်မှုများ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "6.2.4.5": {
+    "title": "2-4-5 Secure OS",
+    "text": "<strong>Core Concept &amp; Access Controls</strong><br>လုံလောက်သော လုံခြုံရေးလုပ်ဆောင်ချက်များ ရရှိစေရန် <strong>MAC</strong> (administrator သတ်မှတ်ထားသော access right ကို  enforce လုပ်သည့် mandatory access control) နှင့် <strong>least privilege</strong> (လိုအပ်သလောက်သာ အသေးစိတ် privilege ပေးခြင်း) အယူအဆများဖြင့် တည်ဆောက်ထားသော OS ဖြစ်ပါတယ်။",
+    "children": []
+  }
+}

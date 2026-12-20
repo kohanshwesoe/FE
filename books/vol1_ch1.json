@@ -1,0 +1,334 @@
+{
+  "ROOT": {
+    "title": "Chapter 1: Hardware",
+    "text": "",
+    "children": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5"
+    ]
+  },
+  "1.1": {
+    "title": "1 Basic Configuration of Computers",
+    "text": "",
+    "children": [
+      "1.1.1",
+      "1.1.2"
+    ]
+  },
+  "1.1.1": {
+    "title": "1-1 History of Computers",
+    "text": "<strong>Overview</strong><br>Computer ပေါ်လာတာ နှစ် ၁၀၀ မပြည့်သေးပေမဲ့ basic configuration က သိပ်မပြောင်းလဲပါဘူး။<br>Generations တွေကို <strong>logic gates</strong> နည်းပညာအလိုက် ခွဲခြားထားပါတယ်။<br><br><strong>1st Generation (1940s)</strong><br><strong>ENIAC (1946):</strong> Mauchly နဲ့ Eckert တီထွင်ပြီး <strong>vacuum tubes</strong> ၁၈,၀၀၀ ကျော် သုံးခဲ့ပါတယ်။ အပူများ၊ power စားပြီး လုပ်ဆောင်ချက်ပြောင်းတိုင်း wiring ပြန်ချိတ်ရပါတယ်။<br><strong>EDSAC (1949):</strong> Wilkes တီထွင်ပြီး wiring ပြန်ချိတ်ရတာကို ဖယ်ရှားကာ <strong>stored-program system</strong> (Neumann computer) ကို စတင်ခဲ့ပါတယ်။<br><br><strong>2nd Generation (1950s)</strong><br><strong>UNIVAC I (1951):</strong> ပထမဆုံး commercial computer ဖြစ်ပါတယ်။<br><strong>Semiconductors</strong> (e.g., <strong>transistors</strong>, <strong>diodes</strong>, <strong>LEDs</strong>) ကို logic gates အဖြစ် သုံးလာပြီး ပိုသေးငယ်ကာ reliability တက်လာပါတယ်။<br><br><strong>3rd Generation (1960s)</strong><br><strong>IC (Integrated Circuit)</strong> ကို သုံးလာပြီး silicon chip သေးသေးလေးထဲ transistors ရာချီ ထည့်နိုင်ခဲ့ပါတယ်။<br><strong>IBM/360</strong> ကဲ့သို့ general-purpose computers တွေ ထွက်ပေါ်လာပြီး ပိုမြန်ဆန်သေးငယ်လာပါတယ်။<br><br><strong>3.5th Generation (1970s)</strong><br><strong>LSI (Large Scale Integration)</strong> နည်းပညာဖြင့် integration density ပိုမြင့်လာပါတယ်။<br>Control computers၊ <strong>microprocessors</strong>၊ <strong>supercomputers</strong> နဲ့ <strong>microcomputers</strong> တွေ ပေါ်ထွက်လာပါတယ်။<br><br><strong>4th Generation (1980s)</strong><br><strong>VLSI (Very Large Scale Integration)</strong> ကြောင့် one computer per organization မှ one computer per person ခေတ်ဖြစ်လာပြီး <strong>PC</strong> တွေ ကျယ်ပြန့်လာပါတယ်။<br>Network မှတစ်ဆင့် <strong>servers</strong> နဲ့ terminals (<strong>PCs</strong>, <strong>workstations</strong>) ချိတ်ဆက်သုံးစွဲမှု များလာပါတယ်။<br><strong>PDA</strong>၊ smartphone၊ tablet၊ <strong>SoC</strong> နဲ့ one-chip microcomputers များကြောင့် device တွေ ပိုသေးငယ်လာပါတယ်။<br><br><strong>5th Generation & Recent Trends</strong><br><strong>FPGA</strong> ကို ထုတ်လုပ်ပြီးမှ design diagram simulation ဖြင့် program ရေးသွင်းနိုင်ပြီး home appliances စသည်တို့တွင် သုံးပါတယ်။<br>Beginners တွေ လွယ်ကူစွာသုံးနိုင်ဖို့ ကြိုးပမ်းလာပြီး <strong>inference function</strong> ပါသည့် computers များကို တီထွင်နေပါတယ်။<br>Power consumption (in <strong>Watts</strong>) လျှော့ချဖို့ low power components များ ပေါင်းစပ်သည့် energy-conservation design ကို ဦးစားပေးလာပါတယ်။",
+    "children": []
+  },
+  "1.1.2": {
+    "title": "1-2 Five Major Units of Computers",
+    "text": "<strong>Overview</strong><br>Computer အမျိုးအစားနဲ့ အသုံးပြုတဲ့ နယ်ပယ်တွေ ကွဲပြားပေမဲ့ basic configuration elements တွေက အတူတူပါပဲ။<br>လူတွေ 3+6 တွက်တဲ့ ပုံစံနဲ့ နှိုင်းယှဉ်ပြီး computer ရဲ့ လုပ်ဆောင်ချက်တွေကို နားလည်လွယ်အောင် ရှင်းပြထားပါတယ်။<br><br><strong>Five Major Units</strong><br><strong>Input unit:</strong> Computer က process လုပ်မဲ့ data တွေကို ဖတ်ယူပေးပါတယ်။<br><strong>Output unit:</strong> Process ရလဒ်တွေကို လူတွေ နားလည်နိုင်တဲ့ ပုံစံနဲ့ ထုတ်ပေးပါတယ်။<br><strong>Storage unit:</strong> Data တွေကို မှတ်သားသိမ်းဆည်းပေးပြီး <strong>main memory</strong> နဲ့ <strong>auxiliary storage</strong> ဟူ၍ နှစ်မျိုး ရှိပါတယ်။<br><strong>Arithmetic and logical unit:</strong> Storage unit ထဲက data တွေကို arithmetic operations လုပ်ခြင်း သို့မဟုတ် <strong>control unit</strong> ရဲ့ ညွှန်ကြားချက်အတိုင်း ဆုံးဖြတ်ချက်ချခြင်း လုပ်ဆောင်ပါတယ်။<br><strong>Control unit:</strong> Command တွေကို ဘာသာပြန် (interpret/decode) ပြီး ကျန် unit လေးခုကို ညွှန်ကြားချက် (instructions) ပေးပါတယ်။<br><br><strong>Data & Control Flow (3+6 Example)</strong><br>Input unit မှ 3+6 ရိုက်ထည့်ပြီး storage unit မှာ သိမ်းပါတယ်။<br>Control unit က + ကို decode လုပ်ပြီး addition command မှန်း သိကာ arithmetic and logical unit ကို ညွှန်ကြားပါတယ်။<br>Arithmetic and logical unit က 3 နဲ့ 6 ကို ယူတွက်ပြီး ရလဒ် 9 ကို storage unit မှာ ပြန်သိမ်းပါတယ်။<br>နောက်ဆုံးမှာ 9 ကို storage unit မှ output unit ဆီ ပို့ပေးပါတယ်။<br><br><strong>Main Memory vs Auxiliary Storage</strong><br><strong>Main memory:</strong> Control unit နဲ့ arithmetic and logical unit တို့နဲ့ data တိုက်ရိုက် ဖလှယ်နိုင်ပြီး <strong>volatility</strong> ရှိပါတယ် (power ပိတ်ရင် data ပျက်ပါတယ်)။<br><strong>Auxiliary storage:</strong> Main memory မှာ မဆံ့တဲ့ data တွေကို သိမ်းပြီး <strong>non-volatility</strong> ရှိပါတယ် (power ပိတ်လည်း data မပျက်ပါ)။<br><br><strong>CPU, Peripherals & Chip Integration</strong><br>Control unit နဲ့ arithmetic and logical unit ပေါင်းကို <strong>CPU</strong> (သို့မဟုတ် <strong>processor</strong>) လို့ ခေါ်ပြီး၊ ပြင်ပက input, output နဲ့ auxiliary storage တွေကို <strong>peripheral devices</strong> လို့ ခေါ်ပါတယ်။<br><strong>Microprocessor (MPU):</strong> CPU functions တွေကို LSI တစ်ခုတည်းမှာ စုစည်းထားပြီး PC သာမက home electrical appliances တွေမှာလည်း သုံးပါတယ်။<br><strong>SoC (System on a Chip):</strong> Memory အပါအဝင် system လိုအပ်ချက်အားလုံးကို semiconductor chip (LSI) တစ်ခုတည်းမှာ ပေါင်းစပ်ထားပြီး high speed နဲ့ low power consumption ရပေမဲ့ development risk များပါတယ်။<br><strong>SiP (System in a Package):</strong> Semiconductor chips များစွာကို package တစ်ခုတည်းထဲ ပေါင်းစပ်ထားပြီး SoC နဲ့ တွဲသုံးကြပါတယ်။<br><strong>One-chip microcomputer:</strong> Home electrical appliances တွေမှာ သုံးပြီး CPU နဲ့ memory သာမက input/output functions ပါ chip တစ်ခုတည်းမှာ ပါဝင်ပါတယ်။<br><strong>Co-processors & Dedicated processors:</strong> PC လို general purpose processors တွေနဲ့ မတူဘဲ သတ်မှတ် process တစ်ခုတည်းကို အဓိက လုပ်ဆောင်ရန် (သို့မဟုတ် processor ကို ကူညီရန်) သုံးပါတယ်။",
+    "children": []
+  },
+  "1.2": {
+    "title": "2 Data Representation in Computers",
+    "text": "",
+    "children": [
+      "1.2.1",
+      "1.2.2",
+      "1.2.3"
+    ]
+  },
+  "1.2.1": {
+    "title": "2-1 Data Representation",
+    "text": "<strong>Overview</strong><br>Computer တွေထဲမှာ program နဲ့ data တွေကို electrical signals (two states: current/voltage ရှိ/မရှိ၊ high/low) အဖြစ် 0 နဲ့ 1 ဆက်စပ်ပြီး သိမ်းဆည်းပါတယ်။<br><br><strong>Unit of Representation</strong><br><strong>Bit:</strong> 0 သို့မဟုတ် 1 ကို ဖော်ပြသည့် အသေးဆုံး unit ဖြစ်ပါတယ်။<br><strong>Byte:</strong> 8 bits စုစည်းထားသည့် unit တစ်ခု ဖြစ်ပါတယ်။<br><strong>Word:</strong> Byte ထက် bits ပိုများသော processing unit ဖြစ်ပြီး (ဥပမာ 16, 32, 64 bits) bits များလေ processing speed မြင့်လေ ဖြစ်ကာ လက်ရှိ computer အများစုမှာ 32 bits သို့မဟုတ် 64 bits ဖြစ်ပါတယ်။<br><br><strong>Information Amount</strong><br>n bits ဖြင့် ဖော်ပြနိုင်သော information amount (bit combinations) သည် 2^n types ဖြစ်ပါတယ် (ဥပမာ 1 byte = 8 bits ဆိုလျှင် 2^8 = 256 types၊ 16-bit word ဆိုလျှင် 2^16 = 65,536 types)။<br>Information theory အရ event x ၏ occurrence probability P(x) သေးလေ information amount I(x) များလေ (surprise ဖြစ်မှု များလေ) ဖြစ်ပြီး၊ 1 bit သည် probability 1/2 နှင့် ညီမျှကာ n bits သည် probability 1/2^n နှင့် ဆက်စပ်ပါတယ်။<br><br><strong>Prefix</strong><br>Large numbers အတွက် prefix များမှာ k (Kilo: 10^3, 2^10)၊ M (Mega: 10^6, 2^20)၊ G (Giga: 10^9, 2^30)၊ T (Tera: 10^12, 2^40)၊ P (Peta: 10^15, 2^50) တို့ ဖြစ်ကြပါတယ်။<br>Small numbers အတွက် prefix များမှာ m (Milli: 10^-3)၊ M (Micro: 10^-6)၊ n (Nano: 10^-9)၊ P (Pico: 10^-12) တို့ ဖြစ်ကြပါတယ်။<br>Computer နဲ့ မသက်ဆိုင်သော 1k calorie သည် 1,000 calories ဖြစ်ပြီး computer နဲ့ သက်ဆိုင်သော 1k byte သည် binary အရ 1,024 bytes ဖြစ်သော်လည်း 10^3 ≈ 2^10 ဖြစ်၍ ယခုခေတ်တွင် 1,000 bytes အဖြစ်လည်း သတ်မှတ်တွက်ချက်လေ့ ရှိပါတယ်။",
+    "children": []
+  },
+  "1.2.2": {
+    "title": "2-2 Radix and Radix Conversion",
+    "text": "<strong>Overview</strong><br>Digit weight ကို <strong>radix</strong> လို့ ခေါ်ပြီး radix n ဖြင့် ဖော်ပြသော ဂဏန်းများကို <strong>n-adic numbers</strong> (0 မှ n-1 အထိ သုံးပြီး n ရောက်လျှင် carry over လုပ်သည်) ဟု ခေါ်ပါတယ်။<br><br><strong>Number Systems</strong><br><strong>Binary numbers (radix 2):</strong> 0 နဲ့ 1 ကိုသာ သုံးပြီး computer အတွင်း <strong>bit</strong> ၏ နှစ်မျိုးဖြစ်သော 0/1 နှင့် ကိုက်ညီကာ digit များ များလွယ်ပါတယ်။<br><strong>Octal numbers (radix 8):</strong> 0 မှ 7 အထိ သုံးပြီး 8 ရောက်လျှင် carry over လုပ်ကာ digit weight မှာ 8 (2^3) ဖြစ်ပါတယ်။<br><strong>Hexadecimal numbers (radix 16):</strong> 0 မှ 9 နဲ့ A(10) မှ F(15) အထိ သုံးပြီး 16 ရောက်လျှင် carry over လုပ်ကာ digit weight မှာ 16 (2^4) ဖြစ်ပါတယ်။<br><br><strong>Relation Between Binary, Octal & Hexadecimal</strong><br>Human များ internal status ကို ပိုနားလည်လွယ်စေရန် binary ကို octal နဲ့ hexadecimal အဖြစ် သုံးကြပါတယ်။<br>Radix point ကို အခြေခံ၍ binary 3 digits (2^3 = 8) ကို octal 1 digit နှင့်၊ binary 4 digits (2^4 = 16) ကို hexadecimal 1 digit နှင့် ညီမျှစွာ ပြောင်းလဲနိုင်ပြီး မပြည့်သည့်နေရာတွင် 0 ဖြည့်ရပါတယ်။<br><br><strong>Radix Conversion</strong><br><strong>n-adic to decimal:</strong> Digit တစ်ခုချင်းစီ၏ တန်ဖိုး (0 မှ n-1) နှင့် digit weight (n ၏ power) တို့ကို မြှောက်ပြီး ပေါင်းထည့်ရပါတယ်။<br><strong>Decimal to n-adic (integer part):</strong> Quotient 0 ဖြစ်သည်အထိ n ဖြင့် ဆက်တိုက်စားပြီး remainder များကို နောက်မှရှေ့သို့ စီရပါတယ်။<br><strong>Decimal to n-adic (fractional/radix part):</strong> Fractional part 0 ဖြစ်သည်အထိ n ဖြင့် ဆက်တိုက်မြှောက်ပြီး ထွက်လာသော integer part များကို ရှေ့မှနောက်သို့ စီရပါတယ်။<br>Decimal မှ octal သို့မဟုတ် hexadecimal သို့ ပြောင်းရာတွင် decimal -> binary -> octal/hexadecimal အဆင့်လိုက် ပြောင်းခြင်းက ပိုလွယ်ကူနိုင်ပါတယ်။<br><br><strong>Non-terminating Fractions</strong><br>Fractional part တွက်ရာတွင် 0 မရဘဲ loop ဖြစ်သွားပါက (ဥပမာ (0.2)_10 = (0.00110011...)_2) infinite/recurring fraction ဖြစ်လာပြီး computer အတွင်း <strong>approximate values</strong> အဖြစ် ကိုင်တွယ်ပါတယ်။",
+    "children": []
+  },
+  "1.2.3": {
+    "title": "2-3 Representation Form of Data",
+    "text": "",
+    "children": [
+      "1.2.3.1",
+      "1.2.3.2",
+      "1.2.3.3",
+      "1.2.3.4"
+    ]
+  },
+  "1.2.3.1": {
+    "title": "2-3-1 Character Data",
+    "text": "<strong>Overview</strong><br>Computer တွေထဲမှာ <strong>character data</strong> ကို 0 နဲ့ 1 တွေ ပေါင်းစပ်ထားတဲ့ <strong>character codes</strong> များဖြင့် ဖော်ပြပြီး၊ character code မတူညီဘဲ data ဖလှယ်ပါက character corruption (garbled characters) ဖြစ်နိုင်ပါတယ်။<br><br><strong>ASCII & ISO Codes</strong><br><strong>ASCII code:</strong> 1962 မှာ ANSI သတ်မှတ်ခဲ့ပြီး 8 bits (7-bit code bits + 1-bit parity bit) ပါဝင်ကာ Japanese characters များ မပါဝင်ပါ။<br><strong>ISO code:</strong> 1967 မှာ ISO က ASCII ကို အခြေခံပြီး သတ်မှတ်ခဲ့သော 7-bit character code ဖြစ်ပြီး နိုင်ငံအလိုက် character codes များ၏ အခြေခံ ဖြစ်ပါတယ်။<br><br><strong>JIS Codes</strong><br><strong>JIS X 0201 (7-bit / 8-bit):</strong> Half-width katakana များကို ဖော်ပြနိုင်ပြီး higher 4 bits (columns) နဲ့ lower 4 bits (rows) ကို တွဲဖတ်၍ code ရယူပါတယ်။<br><strong>JIS kanji code (JIS X 0208):</strong> Hiragana သို့မဟုတ် kanji တစ်လုံးကို 2 bytes (16 bits) ဖြင့် ဖော်ပြပါတယ်။<br><strong>Shift JIS code:</strong> JIS kanji code ကို ချဲ့ထွင်ထားပြီး special switching code မလိုဘဲ 1-byte နဲ့ 2-byte characters များကို ရောနှောသုံးနိုင်ပါတယ်။<br><br><strong>EBCDIC, Unicode & EUC</strong><br><strong>EBCDIC:</strong> IBM တီထွင်ခဲ့သော 8-bit code ဖြစ်ပြီး 3rd generation mainframe/large computers များတွင် de facto standard ဖြစ်ခဲ့ပါတယ်။<br><strong>Unicode:</strong> Apple, IBM, Microsoft စသည်တို့ ဖွံ့ဖြိုးခဲ့ပြီး ISO international standard ဖြစ်ကာ နိုင်ငံစုံ characters များကို ပံ့ပိုးပေးပြီး UCS-2 (2 bytes) နဲ့ UCS-4 (4 bytes) ဟူ၍ ရှိပါတယ်။<br><strong>EUC (Extended Unix Code):</strong> UNIX internationalization အတွက် AT&T သတ်မှတ်ခဲ့ပြီး alphanumeric ကို 1 byte၊ kanji/kana ကို 2 bytes (JIS kanji code တွင် hexadecimal 80 ပေါင်းထား၍ MSB က 1 ဖြစ်သည်) ဖြင့် ဖော်ပြပါတယ်။<br>Character code မဟုတ်သော်လည်း <strong>zoned decimal numbers</strong> ကိုလည်း character data ကိုယ်စားပြု code အဖြစ် ထည့်သွင်းသတ်မှတ်ပါတယ်။",
+    "children": []
+  },
+  "1.2.3.2": {
+    "title": "2-3-2 Numeric Data",
+    "text": "<strong>Overview</strong><br>Computer တွေထဲမှာ တွက်ချက်ရန် လွယ်ကူသော <strong>binary numbers</strong> နဲ့ လူတွေ နားလည်လွယ်စေရန် အသုံးပြုသော <strong>decimal notation</strong> ဟူ၍ numeric representation နှစ်မျိုး ရှိပါတယ်။<br><br><strong>Decimal Notation: Zoned & Packed Decimal</strong><br><strong>BCD code:</strong> Decimal digit တစ်လုံးချင်းစီကို 4-bit binary number အဖြစ် ဖော်ပြပါတယ်။<br><strong>Zoned decimal number (unpacked):</strong> 1 digit ကို 1 byte (lower 4 bits မှာ BCD code၊ higher 4 bits မှာ zoned bits၊ အနိမ့်ဆုံး digit ၏ higher 4 bits မှာ sign bit) ဖြင့် ဖော်ပြပြီး EBCDIC တွင် zoned bit = 1111 (F)၊ + = 1100 (C)၊ - = 1101 (D) ဖြစ်ကာ ASCII/JIS တွင် zoned bit = 0011 (3) ဖြစ်ပါတယ် (I/O နဲ့ ကိုက်ညီသော်လည်း calculation တိုက်ရိုက် လုပ်မရပါ)။<br><strong>Packed decimal number:</strong> 2 digits ကို 1 byte ဖြင့် ဖော်ပြပြီး sign ကို အနိမ့်ဆုံး 4 bits မှာ ထားကာ byte မပြည့်ပါက 0 ဖြည့်ပြီး calculation တွင် အသုံးပြုနိုင်ပါတယ် (main memory ထဲတွင် packing/unpacking ပြောင်းလဲ အသုံးပြုကြပါတယ်)။<br><br><strong>Fixed Point Numbers</strong><br>Radix point ကို ပုံသေ (integer အတွက် LSB နေရာ) ထားရှိပြီး negative numbers အတွက် <strong>signed absolute value</strong> (MSB sign bit: 0/1) နှင့် <strong>complement</strong> (<strong>2's complement</strong> ဖြင့် subtraction ကို addition အဖြစ် တွက်နိုင်ပြီး +0/-0 ပြဿနာ မရှိဘဲ n bits ဖြင့် -2^(n-1) မှ +2^(n-1)-1 အထိ ဖော်ပြနိုင်သည်) တို့ကို အသုံးပြုပါတယ်။<br><br><strong>Floating Point Numbers</strong><br>Fixed point ၏ bit range ကန့်သတ်ချက်ကို ကျော်လွန်၍ အလွန်ကြီး/သေးသော ဂဏန်းများကို ဖော်ပြရန် (-1)^Sign x Fraction(mantissa) x Radix^Exponent ပုံစံဖြင့် ဖော်ပြပါတယ် (computer တွင် radix 2 သို့မဟုတ် 16 သုံးပြီး <strong>IEEE 754</strong> single-precision 32-bit [1S, 8E, 23M] နှင့် double-precision 64-bit [1S, 11E, 52M] များ ရှိပါတယ်)။<br><strong>Exponent (E) & Fraction (M):</strong> Exponent ကို 2's complement သို့မဟုတ် <strong>excess method</strong> (bias value ပေါင်းထည့်ခြင်း၊ 8-bit တွင် Excess 127) ဖြင့် ဖော်ပြပြီး၊ fraction (mantissa) ကို precision တက်စေရန် <strong>normalization</strong> လုပ်၍ ဖော်ပြပါတယ်။",
+    "children": []
+  },
+  "1.2.3.3": {
+    "title": "2-3-3 Error",
+    "text": "<strong>Overview</strong><br><strong>Error</strong> ဆိုသည်မှာ actual value နဲ့ computer ထဲမှာ represent လုပ်ထားသော value တို့အကြား ကွာခြားချက် ဖြစ်ပြီး (ဥပမာ (0.1)_10 ကို binary ပြောင်းရာတွင် recurring fraction ဖြစ်နေ၍ bit ကန့်သတ်ချက်အရ ဖြတ်သိမ်းရသဖြင့် error ဖြစ်သည်)၊ precision ကို တိုင်းတာရန် <strong>absolute error</strong> (|True value - Computed value|) နဲ့ <strong>relative error</strong> (|True value - Computed value| / |True value|) တို့ကို သုံးပါတယ်။<br><br><strong>Types of Errors</strong><br><strong>Rounding error:</strong> Effective digits ဖြင့် ဖော်ပြရန် အနိမ့်ဆုံး digit ထက် ပိုသေးသော အပိုင်းကို round off/up/down လုပ်ရာမှ ဖြစ်ပေါ်ပြီး single precision (32-bit) မှ double precision (64-bit) သို့ ပြောင်းခြင်းဖြင့် လျှော့ချနိုင်ပါတယ်။<br><strong>Loss of trailing digits:</strong> Absolute value အလွန်ကြီးသော ဂဏန်းနဲ့ အလွန်သေးသော ဂဏန်း တွက်ချက်ရာတွင် အသေးဂဏန်း လျစ်လျူရှုခံရခြင်း ဖြစ်ပြီး floating point များ ပေါင်းရာတွင် အသေးဆုံး value မှစ၍ ascending order အလိုက် ပေါင်းခြင်းဖြင့် လျှော့ချနိုင်ပါတယ်။<br><strong>Cancellation of significant digit:</strong> နီးစပ်သော ဂဏန်းနှစ်ခု တွက်ချက်ရာတွင် ယုံကြည်ရသော significant digits လျော့နည်းသွားခြင်း ဖြစ်ပါတယ်။<br><strong>Overflow & underflow:</strong> Calculation result က represent လုပ်နိုင်သော range ၏ maximum ထက် ကျော်လွန်ပါက <strong>overflow</strong>၊ minimum ထက် ကျော်လွန်ပါက <strong>underflow</strong> ဖြစ်ပြီး flow ဟု သာမန်ဆိုလျှင် overflow ကို အများဆုံး ရည်ညွှန်းပါတယ်။",
+    "children": []
+  },
+  "1.2.3.4": {
+    "title": "2-3-4 Shift Operation",
+    "text": "<strong>Overview</strong><br><strong>Shift operation</strong> ဆိုသည်မှာ bit များ၏ နေရာကို left သို့မဟုတ် right သို့ ရွှေ့ခြင်း ဖြစ်ပြီး numerical computation နဲ့ bit position ပြောင်းလဲခြင်းများတွင် အသုံးပြုပါတယ်။<br><br><strong>Arithmetic Shift</strong><br>Numerical computation (အထူးသဖြင့် 2's complement ဖြင့် ဖော်ပြထားသော fixed point negative numbers) တွင် အသုံးပြုပြီး sign bit ကို မရွှေ့ဘဲ ထားရှိပါတယ်၊ shifted-out bits များကို truncate လုပ်ကာ empty positions များတွင် left shift အတွက် 0 နှင့် right shift အတွက် sign bit နှင့် တူညီသော bit ကို ထည့်ပါတယ် (ဥပမာ 2-bit right shift on -16 [11110000] = -4 [11111100])။<br>n bits left shift လုပ်ပါက မူလတန်ဖိုး၏ 2^n ဆ ဖြစ်ပြီး n bits right shift လုပ်ပါက 2^-n ဆ (2^n ဖြင့် စားသောတန်ဖိုး) ဖြစ်ပါတယ်။<br><br><strong>Logical Shift & Rotation Shift</strong><br><strong>Logical shift:</strong> Bit position ပြောင်းရန် သုံးပြီး sign bit ကို သီးခြားမထားဘဲ အတူရွှေ့ကာ shifted-out bits ကို truncate လုပ်ပြီး empty positions များတွင် 0 ထည့်ပါတယ် (ဥပမာ 2-bit logical right shift on 11110000 = +60 [00111100])။<br><strong>Rotation shift (circular shift):</strong> Logical shift တစ်မျိုး ဖြစ်ပြီး shifted-out bits များကို truncate မလုပ်ဘဲ empty positions များဆီသို့ စက်ဝိုင်းပုံစံ (circulate) ပြန်ထည့်ပါတယ်။",
+    "children": []
+  },
+  "1.3": {
+    "title": "3 Central Processing Unit and Main Memory Unit",
+    "text": "",
+    "children": [
+      "1.3.1",
+      "1.3.2",
+      "1.3.3",
+      "1.3.4",
+      "1.3.5"
+    ]
+  },
+  "1.3.1": {
+    "title": "3-1 Configuration of CPU",
+    "text": "<strong>Overview</strong><br>Stored-program computer တွင် main memory ထဲမှ instructions များကို CPU က တစ်ခုချင်းဖတ်ပြီး control unit မှ ညွှန်ကြားချက်များ ပေးကာ processing လုပ်ဆောင်ပါတယ်။<br><br><strong>Control Unit & Arithmetic/Logical Unit</strong><br><strong>Control unit:</strong> Instruction ကို decode လုပ် (instruction decoder) ပြီး devices များကို ညွှန်ကြားပါတယ်။<br><strong>Arithmetic and logical unit:</strong> Computation များကို လုပ်ဆောင်ပြီး addition အတွက် adder၊ complement တွက်ရန် complementer ပါဝင်သော <strong>ALU</strong> ဖြင့် ဖွဲ့စည်းထားပါတယ်။<br><br><strong>Registers</strong><br>CPU အတွင်း data ယာယီသိမ်းရန် ဖြစ်ပြီး <strong>instruction register</strong> (လက်ရှိ execute လုပ်မဲ့ instruction: instruction part + address part)၊ <strong>instruction address register / program counter</strong> (နောက် execute လုပ်မဲ့ instruction ၏ main memory address)၊ <strong>general register</strong>၊ <strong>accumulator</strong> (computation data)၊ <strong>base address register</strong> (program စတင်ရာ address)၊ <strong>index register</strong> (address modification index)၊ <strong>flag register</strong> (status ဥပမာ positive/negative နှင့် branch destination ဆုံးဖြတ်ရန်) နှင့် <strong>PSW</strong> (program running status ဥပမာ PC, flag register တန်ဖိုးများ) တို့ ပါဝင်ပါတယ်။<br><br><strong>Clock Generator & Bus</strong><br><strong>Clock generator:</strong> Device timing များ synchronize လုပ်ရန် clock signals ထုတ်ပေးပြီး clock frequency ကို <strong>MHz</strong> (1 million times/sec) ဖြင့် တိုင်းတာကာ rising/falling edge သို့မဟုတ် နှစ်ခုလုံးသုံးသော <strong>DDR</strong> နည်းပညာကို အသုံးပြုပါတယ်။<br><strong>Bus:</strong> 1-bit အစဉ်လိုက်ပို့သော serial bus နဲ့ multiple bits တစ်ပြိုင်နက်ပို့သော parallel bus ရှိပြီး bus width နှင့် clock signal တို့က performance ကို ဆုံးဖြတ်ပါတယ် (<strong>Harvard architecture</strong> တွင် instruction နဲ့ data အတွက် သီးခြား buses များ သုံးပါတယ်)။<br><strong>Bus types:</strong> Connection အရ internal bus၊ external bus (system bus၊ memory bus၊ I/O bus) နှင့် expansion bus ဟူ၍ ရှိပြီး၊ usage အရ <strong>address bus</strong>၊ <strong>control bus</strong> နှင့် <strong>data bus</strong> ဟူ၍ ခွဲခြားထားပါတယ် (PC တွင် 32-bit/33 MHz/133 MB/s ရှိ <strong>PCI</strong> နှင့် full-duplex 500 MB/s ရှိ <strong>PCIe</strong> [AGP အစား PCIe x16] တို့ ပါဝင်ပါတယ်)။",
+    "children": []
+  },
+  "1.3.2": {
+    "title": "3-2 Main Memory Configuration",
+    "text": "",
+    "children": [
+      "1.3.2.1",
+      "1.3.2.2",
+      "1.3.2.3"
+    ]
+  },
+  "1.3.2.1": {
+    "title": "3-2-1 Memory Devices",
+    "text": "<strong>Memory Devices (MOS vs Bipolar)</strong><br>Main memory နဲ့ registers ကို ဖွဲ့စည်းသော IC memory devices များကို <strong>MOS</strong> (high integration, low power, ယခုအခါ speed ပိုကောင်းသော <strong>CMOS</strong> အသုံးများ) နဲ့ <strong>Bipolar</strong> (high speed, low integration, high power; ဥပမာ <strong>TTL</strong>) ဟူ၍ ခွဲခြားထားပါတယ်။<br><br><strong>RAM (Volatile)</strong><br>Read/write လွတ်လပ်စွာ လုပ်နိုင်ပြီး power ပိတ်လျှင် data ပျက်သော <strong>volatility</strong> ရှိပါတယ်၊ <strong>SRAM</strong> (flip-flop circuit သုံးပြီး fast/expensive/high power/small capacity၊ registers စသည်တွင် သုံး) နှင့် <strong>DRAM</strong> (capacitor သုံး၍ refresh လုပ်ရပြီး high integration/low cost/large capacity၊ <strong>SDRAM</strong>, <strong>DDR SDRAM</strong>, <strong>RDRAM</strong>) ဟူ၍ ရှိပါတယ်။<br><br><strong>ROM (Non-volatile)</strong><br>Read သီးသန့်ဖြစ်ပြီး power ပိတ်လည်း data မပျက်သော <strong>non-volatility</strong> ရှိပါတယ်၊ factory တွင်သာ ရေးသွင်းသော <strong>Mask ROM</strong> နှင့် user ရေးသွင်းနိုင်သော ROM များ (တစ်ကြိမ်သာ ရေးနိုင်သော <strong>PROM</strong>၊ UV ဖြင့် ဖျက်၍ ပြန်ရေးနိုင်သော <strong>UV-EPROM</strong>၊ electrical ဖြင့် ဖျက်၍ ပြန်ရေးနိုင်ပြီး rewritable times ကန့်သတ်ချက်ရှိသော <strong>EEPROM</strong> နှင့် block အလိုက် ဖျက်၍ ပြန်ရေးနိုင်သော <strong>Flash memory</strong>) ဟူ၍ ရှိပါတယ်။",
+    "children": []
+  },
+  "1.3.2.2": {
+    "title": "3-2-2 Components of Main Memory",
+    "text": "<strong>Memory unit:</strong> Data မှတ်သားသည့် <strong>memory cells</strong> (recording areas) ပါဝင်ပါတယ်။<br><strong>Read/write feature:</strong> Selected recording area ထဲမှ data ကို read/write လုပ်ပါတယ်။<br><strong>Address selection feature:</strong> Specified address ကို interpret/decode (address decoder) လုပ်ပြီး access လုပ်မဲ့ recording area ကို select လုပ်ပါတယ်။<br><br><strong>Access Operation Steps</strong><br><strong>Address bus</strong> မှတစ်ဆင့် address ကို address selection feature သို့ ပို့ပါတယ်။<br>Address selection feature က address decoder ဖြင့် decode လုပ်ပြီး သက်ဆိုင်ရာ recording area ကို ရွေးချယ်ပါတယ်။<br>Read/write feature က ရွေးချယ်ထားသော recording area မှ data ကို ဖတ်/ရေး လုပ်ပြီး <strong>data bus</strong> မှတစ်ဆင့် CPU သို့ ပို့ခြင်း (read) သို့မဟုတ် CPU ထံမှ ရယူရေးသားခြင်း (write) လုပ်ဆောင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.2.3": {
+    "title": "3-2-3 Capacity Expansion of Main Memory",
+    "text": "Commercial PC များတွင် main memory capacity ကို ကြိုတင်သတ်မှတ်ထားလေ့ရှိပြီး ထပ်မံတိုးချဲ့ရန် နည်းလမ်းနှစ်မျိုး ရှိပါတယ်။<br><strong>Extended memory (additional memory):</strong> Desktop PC များ၏ expansion slots တွင် ထည့်သွင်းသော memory ဖြစ်ပြီး DRAM chips များကို board တစ်ခုပေါ်တွင် စုစည်းထားသော <strong>SIMM</strong> နှင့် <strong>DIMM</strong> တို့ ပါဝင်ပါတယ်။<br><strong>Memory card:</strong> Notebook PC များ၏ capacity ချဲ့ရန် သုံးသော IC memory ဖြစ်ပြီး flash memory အခြေခံ memory card များ ပါဝင်ကာ <strong>JEIDA</strong> နှင့် <strong>PCMCIA</strong> တို့က standardize လုပ်ထားပါတယ်။",
+    "children": []
+  },
+  "1.3.3": {
+    "title": "3-3 Instruction and Addressing",
+    "text": "",
+    "children": [
+      "1.3.3.1",
+      "1.3.3.2",
+      "1.3.3.3",
+      "1.3.3.4"
+    ]
+  },
+  "1.3.3.1": {
+    "title": "3-3-1 Types and Configuration of Instructions",
+    "text": "CPU သည် main memory ထဲရှိ 0 နဲ့ 1 များဖြင့် ဖွဲ့စည်းထားသော <strong>machine language instructions</strong> များကို တစ်ခုချင်းဖတ်ပြီး ဘာသာပြန်ကာ execute လုပ်ပါတယ် (ထို instructions များ ရေးသားသော language ကို <strong>machine language</strong> ဟု ခေါ်ပါတယ်)။<br><br><strong>Main Types of Machine Language Instructions</strong><br><strong>Arithmetic operation instruction:</strong> Addition နဲ့ subtraction ကဲ့သို့ arithmetic operations များ လုပ်ဆောင်ရန် ဖြစ်ပါတယ်။<br><strong>Logical operation instruction:</strong> Logical product နဲ့ logical sum ကဲ့သို့ logical operations များ လုပ်ဆောင်ရန် ဖြစ်ပါတယ်။<br><strong>Transfer instruction:</strong> Load နဲ့ store ကဲ့သို့ data များ ပို့ဆောင်/ရွှေ့ပြောင်းရန် ဖြစ်ပါတယ်။<br><strong>Comparison instruction:</strong> တန်ဖိုးနှစ်ခု၏ magnitude relation ကို နှိုင်းယှဉ်ရန် ဖြစ်ပါတယ်။<br><strong>Branch instruction:</strong> <strong>Flag register</strong> တန်ဖိုးအပေါ် မူတည်၍ control ကို branch (jump) လုပ်ရန် ဖြစ်ပါတယ်။<br><strong>Shift instruction:</strong> Arithmetic shift နဲ့ logical shift ကဲ့သို့ shift operations များ လုပ်ဆောင်ရန် ဖြစ်ပါတယ်။<br><strong>Input/output instruction:</strong> I/O devices များမှ data ဖတ်ရန် သို့မဟုတ် ရေးသားရန် ဖြစ်ပါတယ်။<br><br><strong>Instruction Configuration</strong><br>Main memory ၏ 1 word တွင် မှတ်တမ်းတင်သော <strong>1-word instructions</strong> နှင့် consecutive words များစွာတွင် မှတ်တမ်းတင်သော multi-word instructions (ဥပမာ <strong>2-word instructions</strong>) ဟူ၍ ရှိပါတယ်။<br>Instruction length ကွဲပြားသော်လည်း အားလုံးတွင် process ကို သတ်မှတ်ပေးသော <strong>instruction part</strong> (instruction code) နှင့် process လုပ်မဲ့ address ကို သတ်မှတ်ပေးသော <strong>address part (operand part)</strong> တို့ ပါဝင်ပါတယ်။<br>Address part အရေအတွက်အလိုက် <strong>0-address</strong>၊ <strong>1-address</strong>၊ <strong>2-address</strong> နှင့် <strong>3-address instructions</strong> ဟူ၍ ခွဲခြားခေါ်ဝေါ်ကြပါတယ်။",
+    "children": []
+  },
+  "1.3.3.2": {
+    "title": "3-3-2 Execution Sequence of Instructions",
+    "text": "<strong>Overview</strong><br>Instruction execution sequence ကို <strong>instruction fetching stage (fetch cycle)</strong> နဲ့ <strong>instruction execution stage (execution cycle)</strong> ဟူ၍ ပိုင်းခြားထားပါတယ်။<br><br><strong>Fetch Cycle</strong><br><strong>Instruction fetching:</strong> Control unit ညွှန်ကြားချက်အရ instruction address register ညွှန်ပြသော main memory address မှ instruction ကို ဖတ်ယူပြီး instruction register ထဲ ထည့်ကာ၊ နောက် instruction အတွက် instruction address register တွင် instruction word length L ပေါင်းထည့်ပါတယ်။<br><br><strong>Execution Cycle</strong><br><strong>Instruction decoding:</strong> Instruction register ရှိ instruction part ကို control unit ၏ decoder မှ decode လုပ်ပါတယ်။<br><strong>Effective address calculation & operand fetching:</strong> Address part မှ main memory data ၏ effective address (address modification) ကို တွက်ချက်ပြီး၊ ထို address မှ <strong>operand</strong> ကို ဖတ်ယူ၍ general register ထဲ ထည့်ပါတယ် (instruction အမျိုးအစားအလိုက် operand မလိုပါက ကျော်သွားနိုင်ပါတယ်)။<br><strong>Computation (instruction execution):</strong> Decode လုပ်ထားသော instruction အတိုင်း <strong>ALU</strong> မှ တွက်ချက်ပြီး operation result ကို general register တွင် မှတ်သားကာ main memory ထဲ ပြန်ရေးသားပါတယ်။",
+    "children": []
+  },
+  "1.3.3.3": {
+    "title": "3-3-3 Addressing Mode",
+    "text": "<strong>Addressing mode</strong> ဆိုသည်မှာ instruction ၏ address part တန်ဖိုးမှ <strong>effective address</strong> ကို တွက်ယူပြီး operand ကို fetch လုပ်သည့် နည်းလမ်း ဖြစ်ကာ၊ effective address တွက်ချက်မှု (address modification) နှင့် operand ရယူမှု ဟူ၍ နှစ်ပိုင်း ခွဲခြားထားပါတယ်။<br><br><strong>Effective Address Determination (Address Modification)</strong><br><strong>Absolute addressing:</strong> Address part တန်ဖိုးကို effective address အဖြစ် တိုက်ရိုက် အသုံးပြုပါတယ်။<br><strong>Index addressing:</strong> Address part တန်ဖိုးတွင် <strong>index register</strong> (သို့မဟုတ် သတ်မှတ်ထားသော general register) တန်ဖိုးကို ပေါင်းထည့်၍ effective address တွက်ပါတယ်။<br><strong>Base addressing:</strong> Address part တန်ဖိုးတွင် <strong>base address register</strong> တန်ဖိုးကို ပေါင်းထည့်ပြီး program စတင်ရာမှ relative position ကို ရရှိပါတယ်။<br><strong>Relative addressing:</strong> Address part တန်ဖိုးတွင် <strong>instruction address register (program counter)</strong> တန်ဖိုးကို ပေါင်းထည့်ပြီး လက်ရှိ execute လုပ်နေသော instruction မှ relative position ကို ရရှိပါတယ်။<br><br><strong>Operand Determination from Effective Address</strong><br><strong>Immediate addressing:</strong> Effective address ကိုပင် operand အဖြစ် တိုက်ရိုက်သုံးပြီး main memory ကို reference မလုပ်ရသဖြင့် execution speed ပိုမြန်ပါတယ်။<br><strong>Direct addressing:</strong> Effective address ညွှန်ပြသော main memory ၏ content (value) ကို operand အဖြစ် အသုံးပြုပါတယ်။<br><strong>Indirect addressing:</strong> Effective address ညွှန်ပြသော main memory ၏ content ကို <strong>operand ၏ address</strong> အဖြစ် ထပ်မံအသုံးပြုပြီး double သို့မဟုတ် triple indirect addressing လည်း ဖြစ်နိုင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.3.4": {
+    "title": "3-3-4 Interrupt",
+    "text": "<strong>Interrupt</strong> ဆိုသည်မှာ process များ ဆက်တိုက် execute လုပ်နေစဉ် သီးခြား process တစ်ခုကို ကြားဖြတ် execute လုပ်ခြင်း ဖြစ်ပြီး၊ ပုံမှန်သုံးသော <strong>user mode</strong> (CPU သုံးစွဲမှု ကန့်သတ်ချက်ရှိ) အစား ကန့်သတ်ချက်မရှိသော <strong>privilege mode</strong> ဖြင့် execute လုပ်ပါတယ်။<br><br><strong>Interrupt Processing Sequence</strong><br>User mode မှ privilege mode သို့ ပြောင်းခြင်း -> registers (program counter စသည်) တန်ဖိုးများ သိမ်းခြင်း -> interrupt routine စတင်ရာ address သတ်မှတ်ခြင်း -> interrupt routine execute လုပ်ခြင်း -> သိမ်းထားသော register တန်ဖိုးများ ပြန်ထည့်ခြင်း -> privilege mode မှ user mode သို့ ပြောင်းပြီး မူလ process ပြန်စခြင်း တို့ ဖြစ်ပါတယ်။<br>Interrupt များ တစ်ပြိုင်နက် ဖြစ်ပေါ်လာနိုင်သဖြင့် <strong>priority ranking</strong> သတ်မှတ်ထားပါတယ်။<br><br><strong>Types of Interrupts</strong><br><strong>External interrupt:</strong> လက်ရှိ process နှင့် မသက်ဆိုင်သော အကြောင်းများကြောင့် ဖြစ်ပေါ်ပြီး <strong>timer interrupt</strong> (interval/watchdog timer time-out), <strong>input/output interrupt</strong> (I/O ပြီးစီးမှု), <strong>machine check interrupt</strong> (hardware malfunction, power failure) နှင့် <strong>restart interrupt</strong> (external restart switch နှိပ်ခြင်း) တို့ ပါဝင်ပါတယ်။<br><strong>Internal interrupt (trap):</strong> လက်ရှိ process ကြောင့် ဖြစ်ပေါ်ပြီး <strong>SVC (SuperVisor Call) interrupt</strong> (I/O instruction သို့မဟုတ် storage protection exception ကြောင့် supervisor ကို ခေါ်ယူခြင်း) နှင့် <strong>program interrupt</strong> (divide-by-zero, overflow စသော program error များ) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.3.4": {
+    "title": "3-4 Circuit Configuration of ALU",
+    "text": "",
+    "children": [
+      "1.3.4.1",
+      "1.3.4.2"
+    ]
+  },
+  "1.3.4.1": {
+    "title": "3-4-1 Logic Circuit",
+    "text": "<strong>Logic circuit</strong> ဆိုသည်မှာ True (1) နှင့် False (0) truth values နှစ်မျိုးသာရှိသော logical operations များကို လုပ်ဆောင်သည့် circuit ဖြစ်ပြီး truth table ဖြင့် input/output ဆက်နွယ်မှုကို ဖော်ပြပါတယ်။<br><br><strong>Main Logical Operations</strong><br><strong>AND (logical product):</strong> Inputs နှစ်ခုလုံး 1 ဖြစ်မှ 1 ထွက်ပြီး ကျန်အခြေအနေများတွင် 0 ထွက်ပါတယ်။<br><strong>OR (logical sum):</strong> Inputs နှစ်ခုလုံး 0 ဖြစ်မှ 0 ထွက်ပြီး တစ်ခုခု 1 ဖြစ်ပါက 1 ထွက်ပါတယ်။<br><strong>NOT (negation):</strong> Input 1 ဖြစ်လျှင် 0၊ 0 ဖြစ်လျှင် 1 ထွက်ပါတယ်။<br><strong>XOR / EOR (exclusive OR):</strong> Inputs နှစ်ခု တူညီလျှင် 0၊ မတူညီလျှင် 1 ထွက်ပါတယ်။<br><br><strong>Sequential vs Combination Circuits</strong><br><strong>Sequential circuit:</strong> လက်ရှိ input သာမက ယခင် status ပေါ်မူတည်၍ output ထွက်ပြီး (ဥပမာ SRAM storage cells တွင် သုံးသော two-stable-state <strong>flip-flop circuit</strong>၊ circuit diagram တွင် <strong>MIL symbols</strong> သုံးသည်)။<br><strong>Combination circuit:</strong> လက်ရှိ input ပေါ်မူတည်၍သာ output ထွက်ပြီး <strong>AND</strong>၊ <strong>OR</strong>၊ <strong>NOT</strong>၊ <strong>NAND</strong> (AND + NOT)၊ <strong>NOR</strong> (OR + NOT) နှင့် <strong>XOR</strong> circuits များ ပါဝင်ပါတယ်။<br><br><strong>Logical Design & Logical Laws</strong><br>Target truth table အတွက် logical expression ကို logical laws (idempotent၊ commutative၊ associative၊ distributive၊ absorption၊ De Morgan's laws စသည်) ဖြင့် ရိုးရှင်းအောင် ပြုပြင်ပြီး performance, efficiency, cost မျှတသော optimum circuit ကို ဒီဇိုင်းဆွဲခြင်း ဖြစ်ပါတယ် (ဥပမာ XOR expression: (¬X ∧ Y) ∨ (X ∧ ¬Y) = (X ∨ Y) ∧ (¬X ∨ ¬Y))။",
+    "children": []
+  },
+  "1.3.4.2": {
+    "title": "3-4-2 Arithmetic Operation Circuit",
+    "text": "Complement notation ဖြင့် subtraction ကို addition အဖြစ် တွက်နိုင်ပြီး multiplication/division ကိုလည်း repeated addition/subtraction ဖြင့် လုပ်နိုင်သဖြင့် four basic arithmetic operations အတွက် <strong>adder circuit</strong> နှင့် <strong>complement circuit</strong> သာ လိုအပ်ပါတယ်။<br><br><strong>Half Adder & Full Adder</strong><br><strong>Half adder:</strong> 1-bit + 1-bit (2-bit addition) အတွက် သုံးပြီး <strong>carry (c)</strong> ကို <strong>AND</strong> နှင့် <strong>sum (s)</strong> ကို <strong>XOR</strong> ဖြင့် ထုတ်ပေးသော်လည်း low order မှ carry (c0) ကို ထည့်မတွက်ပါ။<br><strong>Full adder:</strong> Low order မှ carry (c0) ပါ ထည့်တွက်သော 3-bit addition ဖြစ်ပြီး 2-bit addition နှစ်ခုခွဲကာ half adder နှစ်ခုနှင့် OR gate ဖြင့် ဖွဲ့စည်းထားပါတယ် (X+Y -> c', s' -> s'+c0 -> c'', s'' [Sum] နှင့် Carry c1 = c' OR c'')၊ multi-bit တွက်ရန် bit အရေအတွက်အလိုက် full adders များ စီထားပါတယ်။<br><br><strong>Complement Circuit (Complementer)</strong><br><strong>1's complementer:</strong> Bit များကို invert လုပ်ရန် (0->1, 1->0) <strong>NOT circuit</strong> သာ လိုအပ်ပါတယ်။<br><strong>2's complementer:</strong> 1's complement ရလဒ်တွင် adder ဖြင့် 1 ပေါင်းထည့်ခြင်းသည် ရိုးရှင်းသော နည်းလမ်းတစ်ခု ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "1.3.5": {
+    "title": "3-5 High Speed Technologies",
+    "text": "",
+    "children": [
+      "1.3.5.1",
+      "1.3.5.2"
+    ]
+  },
+  "1.3.5.1": {
+    "title": "3-5-1 High Speed Memory Access",
+    "text": "High-speed register (SRAM) နဲ့ slow main memory (DRAM) တို့ကြားရှိ access speed gap bottleneck ကို လျှော့ချရန် high speed memory access နည်းပညာများကို အသုံးပြုပါတယ်။<br><br><strong>Buffer Memory, Cache Memory & Memory Hierarchy</strong><br><strong>Buffer memory:</strong> High-speed နဲ့ low-speed storage ကြားတွင် ထားရှိသော medium-speed storage ဖြစ်ပြီး၊ register နဲ့ main memory ကြားတွင် <strong>SRAM</strong> ဖြင့် ဖွဲ့စည်းထားသော <strong>cache memory</strong> (multi-level: primary & secondary cache၊ Harvard architecture တွင် instruction & data cache) နှင့် main memory နဲ့ hard disk ကြားတွင် <strong>disk cache</strong> တို့ ရှိပါတယ်။<br>Cache မှာ data ရှိလျှင် <strong>hit</strong>၊ မရှိလျှင် <strong>mishit</strong> (NFP = Not Found Probability၊ hit ratio + NFP = 1) ဖြစ်ပြီး processor ၏ average access time ကို (cache access time x hit ratio) + (main memory access time x NFP) ဖြင့် တွက်ချက်ကာ hit ratio မြင့်လေ average access time တိုလေ ဖြစ်ပါတယ်။<br>Cache update ကို main memory သို့ ပြန်ရေးရာတွင် ချက်ချင်းရေးသော <strong>write-through</strong> (certainty မြင့်သော်လည်း အနည်းငယ် နှေးသည်) နဲ့ cache မှ data ဖယ်ရှားချိန်မှ ရေးသော <strong>write-back</strong> (မြန်သော်လည်း data inconsistency ခဏဖြစ်နိုင်သည်) ဟူ၍ ရှိပါတယ်၊ ထို့ပြင် speed/capacity အလိုက် အဆင့်လိုက် ခွဲထားခြင်းကို <strong>memory hierarchy</strong> ဟု ခေါ်ပါတယ်။<br><br><strong>Memory Interleave</strong><br>Main memory ကို <strong>bank</strong> (section) များစွာ ခွဲ၍ တစ်ပြိုင်နက်နှင့် သီးခြားစီ access လုပ်ခြင်း ဖြစ်ပြီး contiguous data များကို ကြိုဖတ်ရာတွင် ထိရောက်သော်လည်း access sequence နှင့် bank အရေအတွက်အလိုက် အမြဲအချိုးညီမည် မဟုတ်ပါ။",
+    "children": []
+  },
+  "1.3.5.2": {
+    "title": "3-5-2 Speeding-up of Processor",
+    "text": "Processor ၏ operating speed ကို တိုးမြှင့်ရန် processor performance ကို တိုက်ရိုက် မြှင့်တင်ခြင်းနှင့် instruction execution ကို စီမံခန့်ခွဲ၍ apparent speed တိုးစေခြင်း နည်းပညာများ ပါဝင်ပါတယ်။<br><br><strong>Multi-core Processor</strong><br>Chip (LSI) တစ်ခုတည်းမှာ processor cores နှစ်ခု သို့မဟုတ် ထို့ထက်ပို၍ ပေါင်းစပ်ထားခြင်း ဖြစ်ပြီး (n cores ရှိပါက performance ခန့်မှန်းခြေ n ဆ တက်နိုင်သည်) single-core များစွာ သုံးခြင်းထက် power consumption သက်သာစေသော်လည်း shared resources အတွက် contention ဖြစ်နိုင်ပါတယ်။<br><br><strong>Pipeline Control & Architecture</strong><br><strong>Pipeline control:</strong> Instruction execution cycle ကို stages များခွဲ၍ parallel execute လုပ်ခြင်း ဖြစ်ပြီး jump instructions များနှင့် execution time မညီမျှမှုများကြောင့် efficiency ကျနိုင်ပါတယ် (stages ပိုခွဲ၍ pipeline pitch လျှော့ချသော နည်းကို <strong>super-pipeline</strong> ဟု ခေါ်ပါတယ်)။<br><strong>RISC:</strong> အသုံးများသော basic instructions များသာ ထားပြီး word length ပုံသေဖြစ်ကာ hardware (<strong>wired logic control</strong> / hard-wired logic control) ဖြင့် execute လုပ်သောကြောင့် pipeline control အတွက် သင့်လျော်ပါတယ်။<br><strong>CISC:</strong> Complex/multifunction instructions များကို software (<strong>microprogram control</strong> / stored logic control) ဖြင့် execute လုပ်ပြီး instruction length နှင့် execution time ကွာခြားမှု များသောကြောင့် pipeline control အတွက် သိပ်မသင့်လျော်ပါ။<br><br><strong>Superscalar, VLIW & Parallel Processing</strong><br><strong>Superscalar:</strong> Execution stage တွင် parallel execute လုပ်နိုင်သော instructions များကို ရှာဖွေပြီး arithmetic unit ကို dynamically ရွေးချယ်ကာ <strong>out-of-order execution</strong> ဖြင့် လုပ်ဆောင်ပါတယ်။<br><strong>VLIW:</strong> Compile/object program ထုတ်ချိန်တွင် parallel လုပ်နိုင်သော instructions များကို တစ်ခုတည်းအဖြစ် စုစည်းပြီး static allocation ဖြင့် <strong>in-order execution</strong> လုပ်ဆောင်ပါတယ်။<br><strong>Parallel processing (4 types):</strong> <strong>SISD</strong> (general computer), <strong>SIMD</strong> (vector/array processor), <strong>MISD</strong> (လက်တွေ့ မသုံးသလောက် ရှားပါး), <strong>MIMD</strong> (multiprocessor) တို့ ဖြစ်ကြပါတယ်။",
+    "children": []
+  },
+  "1.4": {
+    "title": "4 Auxiliary Storage",
+    "text": "",
+    "children": [
+      "1.4.1",
+      "1.4.2",
+      "1.4.3",
+      "1.4.4"
+    ]
+  },
+  "1.4.1": {
+    "title": "4-1 Magnetic Disk",
+    "text": "Auxiliary storage သည် main memory မှာ မဆံ့တဲ့ data တွေကို သိမ်းဆည်းရန် သုံးပြီး capacity ပိုကြီးကာ non-volatile ဖြစ်ပါတယ်၊ ၎င်းတို့ထဲတွင် <strong>magnetic disk</strong> သည် အသုံးအများဆုံး medium ဖြစ်ပြီး concentric circles ဖြစ်သော <strong>track</strong> များနှင့် ယင်းတို့ကို ခွဲထားသော <strong>sector</strong> များဖြင့် data ကို magnetic orientation အလိုက် သိမ်းဆည်းကာ magnetic head ပါဝင်သော access arm ဖြင့် ဖတ်/ရေး လုပ်ဆောင်ပါတယ် (outer tracks တွင် sectors ပိုများသည့် zone sector method ကို သုံးလေ့ ရှိပါတယ်)။<br><br><strong>Types of Magnetic Disks</strong><br><br><strong>HDD (Hard Disk Drive):</strong> Built-in သို့မဟုတ် external အဖြစ် သုံးပြီး stacked discs များစွာ ပါဝင်ကာ access arm တစ်နေရာတည်းမှ ဖတ်/ရေး နိုင်သော tracks စုစည်းမှုကို <strong>cylinder</strong> ဟု ခေါ်ပြီး high-speed rotation ကြောင့် head နှင့် မထိဘဲ (non-contact method) အလုပ်လုပ်သဖြင့် vibration ကို ခံနိုင်ရည်နည်းပါတယ်။<br><br><strong>FD (Floppy Disk):</strong> Portable removable medium ဖြစ်ပြီး ဈေးသက်သာသော်လည်း capacity သေးကာ magnetism ထိလွယ်ပြီး FDD တွင် contact method သုံးသဖြင့် wear/abrasion ကြောင့် ပျက်စီးလွယ်ကာ ယခုခေတ်တွင် သုံးစွဲမှု နည်းပါးပါတယ်။<br><br><strong>ZIP:</strong> Iomega တီထွင်ခဲ့သော portable medium ဖြစ်ပြီး floppy disk ထက် capacity ပိုကြီးသော်လည်း လက်ရှိတွင် သုံးစွဲမှု နည်းပါးသွားပါပြီ။",
+    "children": [
+      "1.4.1.1",
+      "1.4.1.2",
+      "1.4.1.3"
+    ]
+  },
+  "1.4.1.1": {
+    "title": "4-1-1 Storage Capacity of Magnetic Disk Drive",
+    "text": "<strong>Storage capacity</strong> ဆိုသည်မှာ storage device တစ်ခုတွင် သိမ်းဆည်းနိုင်သော data ပမာဏ ဖြစ်ပြီး၊ general magnetic disk drive ၏ ဖွဲ့စည်းပုံ အဆင့်ဆင့်မှာ <strong>magnetic disk drive &gt; cylinder &gt; track &gt; sector</strong> ဖြစ်ပါတယ်။<br><br><strong>Calculation Steps</strong><br>သေးငယ်သော unit မှ ကြီးသော unit သို့ အစဉ်လိုက် တွက်ချက်ရပြီး <strong>Track capacity</strong> = bytes/sector x sectors/track၊ <strong>Cylinder capacity</strong> = track capacity x tracks/cylinder၊ <strong>Drive capacity</strong> = cylinder capacity x cylinders/drive ဖြစ်ပါတယ် (FD ကဲ့သို့ magnetic discs အရေအတွက် နည်းပါက cylinders အစား magnetic discs အရေအတွက်ဖြင့် တွက်ချက်ပါတယ်)။<br><br><strong>Example</strong><br>300 cylinders/drive၊ 20 tracks/cylinder၊ 30 sectors/track နှင့် 500 bytes/sector ရှိသော drive အတွက် 1 track = 500 x 30 = 15,000 bytes၊ 1 cylinder = 15,000 x 20 = 300,000 bytes၊ 1 drive = 300,000 x 300 = 90,000,000 bytes (90 Mbytes) ရရှိပါတယ်။",
+    "children": []
+  },
+  "1.4.1.2": {
+    "title": "4-1-2 Recording Area in Magnetic Disk Drive",
+    "text": "<strong>Recording area</strong> ဆိုသည်မှာ storage device ထဲတွင် data ထည့်သွင်းရန် လိုအပ်သော နေရာ ဖြစ်ပြီး၊ logical records များကို block (physical record) အဖြစ် စုစည်းခြင်းကို <strong>blocking</strong> ဟု ခေါ်ကာ block တစ်ခုတွင် ပါဝင်သော record အရေအတွက်ကို <strong>blocking factor</strong> ဟု ခေါ်ပါတယ်။<br><br><strong>Recording Methods</strong><br><br><strong>Variable method:</strong> Block unit ဖြင့် ဖတ်/ရေး လုပ်ပြီး track ပေါ်တွင် blocks များကို ခွဲခြားရန် <strong>IBG (InterBlock Gap)</strong> ထည့်သွင်းပါတယ်။<br><br><strong>Sector method:</strong> Sector unit ဖြင့် ဖတ်/ရေး လုပ်ပြီး block တစ်ခုထက်ပို၍ sector တစ်ခုတည်းတွင် မထည့်ဘဲ ခွဲခြားကာ sectors များစုစည်းထားသော <strong>cluster</strong> ကိုလည်း I/O unit အဖြစ် အသုံးပြုပါတယ် (လက်ရှိ PC hard disk drive များတွင် အများဆုံး သုံးပါတယ်)။<br><br><strong>Calculating Recording Area (Sector Method)</strong><br>Block size မှ 1 block အတွက် လိုအပ်သော sectors -> စုစုပေါင်း blocks အရေအတွက် -> စုစုပေါင်း sectors -> လိုအပ်သော tracks -> လိုအပ်သော cylinders ဟူ၍ အစဉ်လိုက် တွက်ချက်ရပြီး sector သို့မဟုတ် cylinder အရေအတွက် မပြည့်မီပါက <strong>round up</strong> လုပ်ရပါတယ် (ဥပမာ 300-byte record, blocking factor 10, 10,000 records, 512 bytes/sector, 30 sectors/track, 45 tracks/cylinder တွင် 1 block = 3,000 bytes -> 5.85... => 6 sectors/block; 1,000 blocks -> 6,000 sectors -> 200 tracks -> 4.44... => 5 cylinders လိုအပ်ပါတယ်)။",
+    "children": []
+  },
+  "1.4.1.3": {
+    "title": "4-1-3 Average Access Time of Magnetic Disk Drive",
+    "text": "<strong>Access time</strong> ဆိုသည်မှာ access request ပို့ချိန်မှ result ပြန်ရချိန်အထိ ကြာချိန်ဖြစ်ပြီး (request လက်ခံပြီးနောက် နောက်တစ်ခု လက်ခံနိုင်ချိန်အထိမှာ <strong>cycle time</strong> ဖြစ်သည်)၊ <strong>access time = seek time + rotational latency (search time) + data transfer time</strong> ဖြစ်ကာ <strong>average access time = average seek time + average rotational latency + data transfer time</strong> ဖြစ်ပါတယ်။<br><br><strong>Time Components & Optimization</strong><br><strong>Average seek time:</strong> Head ကို target track/cylinder သို့ ရွှေ့ချိန်ဖြစ်ပြီး spec ပါတန်ဖိုးကို သုံးလေ့ရှိကာ data ကို consecutive area တွင် သိမ်းခြင်း၊ <strong>defragmentation</strong> လုပ်ခြင်းဖြင့် လျှော့ချနိုင်ပါတယ်။<br><strong>Average rotational latency:</strong> Target data head အောက်ရောက်ရန် စောင့်ရချိန်၏ ပျမ်းမျှဖြစ်ပြီး <strong>1 rotation ကြာချိန် / 2</strong> ဖြင့် တွက်ပါတယ်။<br><strong>Data transfer time:</strong> <strong>Data transfer rate = 1 track capacity / 1 rotation ကြာချိန်</strong> ဖြစ်ပြီး <strong>data transfer time = transferred data amount / data transfer rate</strong> ဖြင့် တွက်ပါတယ် (disk cache ရှိပါက hit ratio / NFP ဖြင့် weighted average တွက်ရပါတယ်)။<br><br><strong>Example</strong><br>3,000 rpm (1 rotation = 60,000 ms / 3,000 = 20 ms)၊ 10,000 bytes/track၊ average seek time = 30 ms ရှိ drive မှ 2,000 bytes ဖတ်ရန် rotational latency = 20 / 2 = 10 ms၊ transfer rate = 10,000 / 20 = 500 bytes/ms၊ transfer time = 2,000 / 500 = 4 ms ဖြစ်၍ average access time = 30 + 10 + 4 = 44 ms ရရှိပါတယ်။",
+    "children": []
+  },
+  "1.4.2": {
+    "title": "4-2 Optical Disc",
+    "text": "<strong>Optical disc</strong> သည် removable auxiliary storage medium တစ်မျိုးဖြစ်ပြီး laser beam ဖြင့် data ဖတ်/ရေး လုပ်ကာ slot-in သို့မဟုတ် tray type drive များတွင် သုံးနိုင်ပြီး tracks များမှာ spiral-shaped ဖြစ်ကာ optical head လေးသောကြောင့် magnetic disk ထက် seek time နှင့် average access time ပိုကြာပါတယ်၊ CD (about 700 MB) နှင့် DVD (single-sided single-layer 4.7 GB, single-sided double-layer 8.5 GB) တို့ ရှိပါတယ်။<br><br><strong>Disc Types</strong><br><br><strong>Read-only (CD-ROM, DVD-ROM):</strong> Factory တွင် pit များဖန်တီးပြီး bulk press လုပ်ကာ user ထပ်ရေးမရဘဲ adhesive/resin oxidation ကြောင့် life span 20-30 years ခန့် ရှိကာ CD-ROM တွင် music နဲ့ digital data ရောထည့်နိုင်ပါတယ်။<br><br><strong>Write-once (CD-R, DVD-R, DVD+R):</strong> Strong laser ဖြင့် organic coloring matter ကို လောင်ကျွမ်းစေပြီး add/record သာ လုပ်နိုင်ကာ rewrite လုပ်၍ မရပါ။<br><br><strong>Rewritable (CD-RW, DVD-RW, DVD-RAM, DVD+RW):</strong> Heat/light ဖြင့် metal phase-change (crystalline/non-crystalline states) လုပ်ကာ rewrite လုပ်နိုင်သော်လည်း reflection rate ကွာခြားမှုကြောင့် read-only drives တွင် မှန်ကန်စွာ မဖတ်နိုင်တတ်ပါ။<br><br><strong>Blu-ray disc:</strong> Shorter wavelength ရှိ blue-violet laser သုံးပြီး high capacity ရရှိကာ CD/DVD များကိုလည်း ပံ့ပိုးပါတယ်။<br><br><strong>Writing Methods</strong><br><strong>DAO (Disk-At-Once)</strong> တစ်ကြိမ်တည်း အကုန်ရေးခြင်း၊ <strong>TAO (Track At Once)</strong> track အလိုက် ရေးခြင်း၊ <strong>SAO (Session At Once)</strong> lead-in/data/lead-out ပါ session အလိုက် ရေးခြင်း၊ <strong>Multi-session</strong> TAO/SAO ဖြင့် sessions များစွာ ထပ်ရေးခြင်းနှင့် <strong>Packet writing</strong> small packets အလိုက် ရေးခြင်း တို့ ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "1.4.3": {
+    "title": "4-3 Semiconductor Memory",
+    "text": "<strong>Semiconductor memory (IC memory)</strong> သည် RAM, ROM, flash memory စသော IC များကို အသုံးပြုထားပြီး main memory နှင့် registers များအပြင် auxiliary storage medium အဖြစ်လည်း အသုံးပြုပါတယ်။<br><br><strong>SSD (Solid State Drive):</strong> Flash memory အခြေခံ auxiliary storage ဖြစ်ပြီး disk/access arm ကဲ့သို့ ရွေ့လျားရသော အစိတ်အပိုင်းများ မပါသဖြင့် physical seeking နှင့် rotational latency မရှိဘဲ access time တိုတောင်းခြင်း၊ random access မြန်ဆန်ခြင်း၊ compact/lightweight ဖြစ်ခြင်း၊ power စားသက်သာခြင်းနှင့် vibration/impact ခံနိုင်ရည် ရှိသော်လည်း write count ကန့်သတ်ချက် (durability) ရှိ၍ မကြာခဏ rewrite လုပ်ရသော အသုံးပြုမှုများအတွက် သိပ်မသင့်လျော်ပါ။<br><br><strong>RAM disk:</strong> Main memory (DRAM) ၏ အစိတ်အပိုင်းတစ်ခုကို virtualization ဖြင့် external storage အဖြစ် အသုံးပြုခြင်းဖြစ်ပြီး access အလွန်မြန်သော်လည်း power ပိတ်လျှင် data ပျောက်ကွယ်သော (volatility) သဘာဝကြောင့် data သိမ်းဆည်းရန် မသင့်လျော်ပါ (data သိမ်းလိုပါက hard disk သို့ ထုတ်ရေးရန် လိုအပ်ပြီး ယင်းပေါ်ရှိ file/management system ကို RAM file / RAM file system ဟု ခေါ်ဆိုကာ .ram software file နှင့် မတူညီပါ)။<br><br><strong>USB Memory & SD Card</strong><br><strong>USB memory</strong> နှင့် <strong>SD card (SD memory card)</strong> တို့သည် flash memory အခြေခံ portable removable media များ ဖြစ်ကြပြီး data သယ်ဆောင်ရန် သင့်လျော်ပါတယ်၊ USB memory တွင် unified plug/receptacle standards များ ရှိသော်လည်း SD card နှင့် SD slot များတွင် manufacturer အလိုက် standards ကွဲပြားမှုများ ရှိနိုင်ပါတယ်။",
+    "children": []
+  },
+  "1.4.4": {
+    "title": "4-4 Other Auxiliary Storage Media and Drives",
+    "text": "<strong>MO (Magneto-Optical disc):</strong> Laser beam ဖြင့် အပူပေးပြီး magnetic force ဖြင့် data ရေးသားသော medium ဖြစ်ပြီး conservation/environmental resistance ကောင်းမွန်ကာ long-term storage (230 MB, 640 MB) အတွက် သင့်လျော်သော်လည်း write လုပ်ရာတွင် clear/write အတွက် နှစ်ပတ် (two rotations) လှည့်ရ၍ access speed နှေးကွေးပြီး model အချင်းချင်း logic format မတူညီမှုကြောင့် ယခုအခါ အသုံးနည်းပါတယ်။<br><br><strong>Magnetic Tape Unit</strong><br>Magnetic tape ပေါ်တွင် data ရေးသားသော device ဖြစ်ပြီး access speed အလွန်နှေးကွေးကာ <strong>sequential access</strong> သာ ရရှိနိုင်ပြီး (consecutive recording device ကို <strong>streamer</strong> ဟု ခေါ်သည်) ယူနစ်တစ်ခုစာ ကုန်ကျစရိတ် အလွန်သက်သာပြီး capacity ကြီးမားသဖြင့် hard disk backup အတွက် သုံးကာ ယခင် open reel အစား DAT အခြေခံ portable <strong>DDS</strong> cartridge များကို အသုံးများပါတယ်။<br><br><strong>PC Card</strong><br><strong>PCMCIA</strong> က သတ်မှတ်ထားသော notebook PC စသည်တို့တွင် သုံးသည့် card-type medium ဖြစ်ပြီး memory expansion၊ FAX modem၊ LAN adapter စသည်တို့အတွက် ထွက်ရှိခဲ့သော်လည်း လက်ရှိတွင် USB memory နှင့် SD card များကြောင့် အသုံးနည်းသွားပါပြီ။",
+    "children": []
+  },
+  "1.5": {
+    "title": "5 Input/Output Unit",
+    "text": "",
+    "children": [
+      "1.5.1",
+      "1.5.2",
+      "1.5.3",
+      "1.5.4",
+      "1.5.5"
+    ]
+  },
+  "1.5.1": {
+    "title": "5-1 Input Unit",
+    "text": "",
+    "children": [
+      "1.5.1.1",
+      "1.5.1.2",
+      "1.5.1.3",
+      "1.5.1.4"
+    ]
+  },
+  "1.5.1.1": {
+    "title": "5-1-1 Devices for Entering Characters and Numbers by Using Signals",
+    "text": "<strong>Keyboard:</strong> PC ၏ standard input device ဖြစ်ပြီး key နှိပ်လိုက်သောအခါ သက်ဆိုင်ရာ character သို့မဟုတ် number ကို signal (code) အဖြစ် ထည့်သွင်းပေးပါတယ်၊ <br> keyboard အဟောင်းများတွင် တစ်ကြိမ်နှိပ်ရုံဖြင့် အကြိမ်များစွာ နှိပ်သကဲ့သို့ ဖြစ်တတ်သော်လည်း မူလ <strong>chattering</strong> ဆိုသည်မှာ mechanical switch ကို တစ်ကြိမ်နှိပ်ပြီးနောက် millisecond အနည်းငယ်အတွင်း ON/OFF signals များစွာ ထွက်ပေါ်လာသော ဖြစ်စဉ်ဖြစ်၍ ယင်းအပြုအမူနှင့် တိတိကျကျ မတူညီပါ။",
+    "children": []
+  },
+  "1.5.1.2": {
+    "title": "5-1-2 Device for Reading Data Written on Paper",
+    "text": "စာရွက်ပေါ်တွင် ရေးသား သို့မဟုတ် ပုံနှိပ်ထားသော data များကို ဖတ်ရှုထည့်သွင်းပေးသော input devices များ ဖြစ်ပါတယ်။<br><br><strong>OCR (Optical Character Reader):</strong> အလင်းပြန်အားကို သုံး၍ handwritten သို့မဟုတ် printed characters များကို optical နည်းဖြင့် ဖတ်ရှုပြီး ယခုခေတ်တွင် postal/zip code ကဲ့သို့ လက်ရေးများကိုပင် ဖတ်နိုင်သော်လည်း မှားယွင်းဖတ်ရှုမှု (misreading) ဖြစ်နိုင်သဖြင့် ပြန်လည်စစ်ဆေးရန် လိုအပ်ပါတယ်။<br><br><strong>OMR (Optical Mark Reader):</strong> Mark sheet ပေါ်ရှိ အနက်ရောင် အမှတ်အသား (marked position) များကို အလင်းပြန်ဖြင့် ဖတ်ပြီး data အဖြစ် ပြောင်းလဲကာ စာမေးပွဲ answer sheets များတွင် သုံးပြီး ဖတ်မှားမှု နည်းသော်လည်း အစွန်းအထင်း (stains) များကို ခံနိုင်ရည်နည်းပါတယ်။<br><br><strong>MICR (Magnetic Ink Character Reader):</strong> သံလိုက်ဓာတ်ပါသော မင် (magnetic ink) ဖြင့် ရိုက်နှိပ်ထားသည့် special font characters များကို ဖတ်ရှုပြီး stains ကြောင့် မထိခိုက်ဘဲ ငွေချက်လက်မှတ် (checks/notes) များတွင် အသုံးပြုပါတယ်။<br><br><strong>Barcode reader:</strong> အထူနှင့် အကွာအဝေး ကွဲပြားသော bars များကို ဖတ်ရှုပြီး retail POS systems များတွင် သုံးကာ <strong>one-dimensional bar code</strong> (JAN code, ITF code, ASCII သုံး Code128) နှင့် <strong>two-dimensional bar code / QR code</strong> (matrix ပုံစံ၊ position detection patterns 3 ခု ပါဝင်၍ မည်သည့် direction မှမဆို ဖတ်နိုင်ပြီး smartphone များဖြင့်လည်း ဖတ်နိုင်သည်) တို့ ရှိပါတယ်။<br><br><strong>Image scanner:</strong> Facsimile နှင့် အလားတူ principle ဖြင့် စာရွက်ပေါ်ရှိ ပုံများ/ဓာတ်ပုံများကို optical နည်းဖြင့် ဖတ်၍ <strong>dot image</strong> အဖြစ် ထည့်သွင်းပြီး စာရွက်ကို အသေထား၍ reader ရွေ့ကာ ဖတ်သော အမျိုးအစားကို <strong>image sensor</strong> ဟု ခေါ်ပါတယ်။",
+    "children": []
+  },
+  "1.5.1.3": {
+    "title": "5-1-3 Pointing Device",
+    "text": "<strong>Mouse:</strong> အောက်ခြေရှိ ball လှည့်ခြင်းဖြင့် rotation ပမာဏနှင့် direction ကို ထည့်သွင်းပေးပြီး <strong>trackball</strong> သို့မဟုတ် <strong>acupointer</strong> တို့သည် အလားတူ လုပ်ဆောင်ချက်ရှိသော pointing devices များ ဖြစ်ကြပါတယ်။<br><br><strong>Joystick:</strong> Stick ကို ရှေ့တိုးနောက်ဆုတ်နှင့် ဘက်ပေါင်းစုံ ရွှေ့၍ direction နှင့် angle အလိုက် position အချက်အလက် ပေးကာ game software များတွင် အသုံးပြုပါတယ်။<br><br><strong>Light pen:</strong> Display screen ပေါ်တွင် တိုက်ရိုက် ညွှန်ပြ၍ ဆွဲယူခြင်းဖြင့် position အချက်အလက် ပေးပြီး ထိပ်ရှိ optical sensor ရွေ့လျားမှုမှ တစ်ဆင့် သိရှိပါတယ်။<br><br><strong>Touch Screen (Touch Panel) & Input Methods</strong><br>Display screen ကို လက်ချောင်းဖြင့် ထိတွေ့၍ position အချက်အလက် ထည့်သွင်းသော device ဖြစ်ပြီး <strong>infrared shielding method (infrared method)</strong> (infrared beam ကွယ်သွားချိန် reflection ပြောင်းလဲမှုကို သိရှိခြင်း)၊ <strong>capacitance method</strong> (ထိတွေ့သည့်နေရာရှိ static electricity ကြောင့် surface electrical charge ပြောင်းလဲမှုကို သိရှိခြင်း)၊ <strong>analog resistive film method (resistive film method)</strong> (resistive film resistance ပြောင်းလဲမှုကို သိရှိခြင်း) နှင့် <strong>matrix switching method</strong> (matrix ပေါ်ရှိ electrode switches များ နှိပ်ခံရသည့်နေရာကို သိရှိခြင်း) တို့ ဖြစ်ကြပါတယ်။",
+    "children": []
+  },
+  "1.5.1.4": {
+    "title": "5-1-4 Other Input Devices",
+    "text": "<strong>Digitizer / Tablet:</strong> Panel ပေါ်ရှိ ပုံဆွဲခြင်းကို trace လုပ်၍ 2D/3D drawing အချက်အလက်ကို coordinate အဖြစ် ထည့်သွင်းသော device ဖြစ်ပြီး desk ပေါ်သုံး အသေးစားကို tablet ဟု ခေါ်ကာ <strong>CAD</strong> နှင့် <strong>NC (Numeric Control)</strong> machine tool data များအတွက် အသုံးပြုပါတယ်။<br><br><strong>Card reader:</strong> Bank/credit card ရှိ သံလိုက်အချက်အလက်ကို ဖတ်သော magnetic card reader နှင့် IC chip ပါ card များ (entrance key card, card key) ကို ဖတ်သော IC card reader တို့ ပါဝင်ပါတယ်။<br><br><strong>Biometric authentication device:</strong> လူ၏ ရုပ်ပိုင်းဆိုင်ရာနှင့် အပြုအမူဆိုင်ရာ အချက်အလက်များဖြင့် authenticate လုပ်ရန် ဖြစ်ပြီး face၊ palm၊ fingerprint နှင့် iris authentication devices များ ပါဝင်ပါတယ်။<br><br><strong>Sound input device:</strong> Analog sound signals များကို <strong>A/D converter</strong> ဖြင့် digital signals ပြောင်းကာ ထည့်သွင်းပြီး voice pattern / voice print authentication အတွက်လည်း သုံးပါတယ်။<br><br><strong>Digital camera:</strong> Film အစား <strong>CCD (Charge Coupled Device)</strong> ဖြင့် ပုံများကို digital data ပြောင်းကာ flash memory အမျိုးအစားဖြစ်သော smart media စသည်တွင် သိမ်းဆည်းပြီး video အတွက် digital video camera ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "1.5.2": {
+    "title": "5-2 Output Unit",
+    "text": "",
+    "children": [
+      "1.5.2.1",
+      "1.5.2.2",
+      "1.5.2.3"
+    ]
+  },
+  "1.5.2.1": {
+    "title": "5-2-1 Display",
+    "text": "<strong>Display</strong> သည် <strong>RGB (Red, Green, Blue)</strong> အလင်းအရောင်သုံးမျိုးကို ပေါင်းစပ်၍ color images များကို ပြသပေးသော device ဖြစ်ပြီး၊ dot density (<strong>resolution</strong>) မြင့်လေ image quality ကောင်းလေ ဖြစ်ကာ <strong>dpi (dots per inch)</strong> ဖြင့် တိုင်းတာပါတယ် (<strong>VGA</strong> 640x480၊ <strong>SVGA</strong> 800x600၊ <strong>XGA</strong> 1,024x768၊ <strong>SXGA</strong> 1,280x1,024)]။<br><br><strong>VRAM & Display Modes</strong><br><strong>VRAM (Video RAM)</strong> capacity ကို resolution နှင့် one-bit/color bit အရေအတွက်တို့က ဆုံးဖြတ်ပြီး (ဥပမာ 1,280x1,024 တွင် RGB တစ်ခုလျှင် 256 levels [8 bits] ဖြင့် ~16,000,000 colors ပြရန် 24 bits/dot -> 31,457,280 bits/screen [~4 MB] လိုအပ်သည်)၊ raster scan တွင် scanning lines ကို ကြားကျော်၍ နှစ်ပတ်ခွဲပြသော <strong>interlaced mode</strong> သည် flickering ဖြစ်လွယ်သဖြင့် အပေါ်မှ အစဉ်လိုက်ပြသော <strong>non-interlaced mode</strong> ကို အများဆုံး သုံးပါတယ်[။<br><br><strong>Display Types</strong><br><br><strong>CRT display:</strong> Cathode-ray tube နှင့် phosphor screen သုံးပြီး display speed မြန်သော်လည်း ကြီးမားလေးလံကာ power စားပြီး ပုံကြာရှည်ပြပါက burn ဖြစ်နိုင်သဖြင့် screen saver သုံးရပါတယ်။<br><br><strong>LCD (Liquid Crystal Display):</strong> Voltage အလိုက် အလင်းစိမ့်ဝင်မှု ပြောင်းလဲသော liquid crystals သုံးပြီး ပါးလွှာပေါ့ပါးကာ power သက်သာပြီး (reflection board သို့မဟုတ် back-light လိုအပ်သည်) pixel တစ်ခုစီကို transistor တစ်လုံးစီဖြင့် ထိန်းချုပ်သော <strong>TFT LCD</strong> သည် pixels များစွာကို semiconductor တစ်ခုတည်းဖြင့် ထိန်းချုပ်သော <strong>STN</strong> ထက် response ပိုမြန်ပြီး viewing angle ပိုကျယ်ပါတယ်။<br><br><strong>PDP (Plasma Display Panel):</strong> မှန်ပြားနှစ်ခုကြား gas ထည့်၍ voltage ဖြင့် အလင်းထုတ်ကာ luminance နှင့် viewing angle ကောင်းသော်လည်း high voltage လိုအပ်၍ power စားများပါတယ်။<br><br><strong>OLED (Organic Light Emitting Diode):</strong> Voltage ပေးလျှင် ကိုယ်တိုင် အလင်းထုတ်နိုင်သော organic compounds သုံးပြီး response မြန်ကာ contrast/luminance ကောင်းပြီး viewing angle ကျယ်ကာ power သက်သာသော်လည်း သက်တမ်းတိုတောင်းပါတယ်။",
+    "children": []
+  },
+  "1.5.2.2": {
+    "title": "5-2-2 Printer",
+    "text": "<strong>Printer</strong> သည် <strong>CMY</strong> (Cyan, Magenta, Yellow) အရောင်သုံးမျိုးဖြင့် color print ထုတ်သော device ဖြစ်ပြီး အနက်ရောင်အစစ် မရနိုင်သဖြင့် black ကို key အဖြစ် ထပ်ထည့်ထားသော <strong>CMYK</strong> ကို အများဆုံး အသုံးပြုကာ resolution ကို <strong>dpi</strong> ဖြင့် တိုင်းတာပါတယ်။<br><br><strong>Impact Printer</strong><br>Print head ဖြင့် ink ribbon ကို စက္ကူပေါ် ရိုက်ခတ် (strike) print လုပ်ပြီး ဆူညံသော်လည်း carbon paper ခံ၍ မိတ္တူများစွာ တစ်ပြိုင်နက် ရိုက်နိုင်ကာ character အလိုက် ရိုက်သော serial <br><strong>dot impact printer</strong> (pin များဖြင့် Kanji/graphic များ ရိုက်နိုင်သည်) နှင့် တစ်ကြောင်းလုံး တစ်ပြိုင်နက် ရိုက်သော <br><strong>line printer</strong> (print drum method သို့မဟုတ် dot method) ဟူ၍ ရှိပါတယ်။<br><br><strong>Non-impact Printer</strong><br>Heat စသည်ဖြင့် ink/toner ကို စက္ကူပေါ် ကူးပြောင်း print လုပ်ပြီး ဆူညံမှုနည်းကာ graphic symbols များစွာ ရိုက်နိုင်သော်လည်း carbon paper ဖြင့် မိတ္တူများစွာ တစ်ပြိုင်နက် ရိုက်၍ မရပါ၊ ၎င်းတို့တွင် <br>အပူသုံး <strong>thermal printer</strong> (heat-sensitive paper၊ CMYK ဖယောင်းမင် အရည်ပျော်စေသော thermal wax transfer printer၊ CMYK dye ကို ဓာတ်ငွေ့ပြောင်းစေသော dye sublimation thermal transfer printer)၊ <br>character/dot အလိုက် မင်မှုတ်ထုတ်သော serial <strong>inkjet printer</strong> (ဓာတ်ပုံအရည်အသွေးအတွက် အရောင် ၄ မျိုး သို့မဟုတ် ထို့ထက်ပိုသော photo printer) နှင့် <br>laser ဖြင့် photoconductive drum ပေါ် toner ကပ်ပြီး စက္ကူသို့ ပြောင်းကာ page အလိုက် print လုပ်သော electrophotographic <strong>laser printer</strong> (bitmap format၊ page description language ဖြစ်သည့် PostScript / ESC/Page နှင့် dpi အပြင် <strong>ppm</strong> ဖြင့် စွမ်းဆောင်ရည် တိုင်းတာသည်) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.5.2.3": {
+    "title": "5-2-3 Other Output Devices",
+    "text": "<strong>Plotter:</strong> CAD စသည်ဖြင့် ဖန်တီးထားသော drawing/graphics များကို print ထုတ်ရန် သုံးပြီး စက္ကူကို ငြိမ်ထား၍ pen ကို X, Y axis ရွှေ့သော <strong>flatbed plotter (XY plotter)</strong> နှင့် drum ပေါ်ရှိ စက္ကူကို X axis ရွှေ့ကာ pen ကို Y axis သာ ရွှေ့သော <strong>drum plotter</strong> တို့ ရှိပါတယ်။<br><br><strong>Projector:</strong> Display image များကို screen ကြီးပေါ် ချဲ့၍ project လုပ်ရန် သုံးပြီး အလင်းတန်း၏ တောက်ပမှုကို <strong>lumen (lm)</strong> unit ဖြင့် ဖော်ပြပါတယ်။<br><br><strong>Electronic paper:</strong> 0.1 mm ခန့် ပါးလွှာပြီး စက္ကူသဘာဝရှိသော soft material display ဖြစ်ကာ power စားသက်သာပြီး data ကို ထပ်ခါတလဲလဲ ပြန်လည်ဖော်ပြ/ဖျက်နိုင်ပြီး <strong>MEMS</strong> နည်းပညာ၏ အသုံးချမှုတစ်ခု ဖြစ်ပါတယ်။<br><br><strong>Voice synthesizer:</strong> Digital data ကို <strong>D/A converter</strong> ဖြင့် analog signal ပြောင်းကာ လူ့အသံ စသည်တို့ကို ဖန်တီးပေးပြီး screen reader၊ public announcement နှင့် sampled voice/melody/lyrics သုံးသော <strong>vocaloid</strong> တို့တွင် အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "1.5.3": {
+    "title": "5-3 Other Input/Output Units",
+    "text": "Data ကို လက်ခံခြင်းနှင့် ပြန်လည်ပို့လွှတ်ခြင်း နှစ်မျိုးလုံး လုပ်ဆောင်နိုင်သော အခြား I/O devices များကို ဤကဏ္ဍတွင် ဖော်ပြထားပါတယ်။<br><br><strong>Communication Control Unit</strong><br>Network နှင့် ချိတ်ဆက်ရာတွင် data serial-parallel conversion၊ error control စသည်တို့ကို လုပ်ဆောင်ပြီး data လက်ခံ/ပို့လွှတ်မှု ရှိသဖြင့် I/O device အဖြစ် သတ်မှတ်ပါတယ်၊ PC ကို wired သို့မဟုတ် wireless LAN နှင့် ချိတ်ဆက်ရန် <strong>LAN interface card</strong> ကို အသုံးပြုပါတယ်။<br><br><strong>Drive Unit & Chattering</strong><br><strong>Drive unit:</strong> Computer ညွှန်ကြားချက်ကို mechanical operation (ဥပမာ factory robot arm) အဖြစ် ပြောင်းလဲပေးသည့် output device တစ်မျိုးဖြစ်ပြီး ယင်းနှင့်တွဲဖက်သော sensors/switches များကို ကျယ်ပြန့်သော အဓိပ္ပာယ်ဖြင့် input devices ဟု ခေါ်ပါတယ်၊ mechanical switch နှိပ်ချိန် milliseconds အနည်းငယ်အတွင်း on/off signal များ ထပ်ခါတလဲလဲ ထွက်ပေါ်ခြင်းကို <strong>chattering</strong> ဟု ခေါ်ပြီး signal ငြိမ်သွားသည်အထိ စောင့်ဆိုင်းခြင်းဖြင့် false operation ကို ကာကွယ်နိုင်ပါတယ်။<br><br><strong>Imaging Device</strong><br>Digital camera၊ digital video camera အပြင် electron microscope၊ radio telescope စသည့် ပုံရိပ်များကို digital data အဖြစ် ထည့်သွင်း ခွဲခြမ်းစိတ်ဖြာပေးသော devices များ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "1.5.4": {
+    "title": "5-4 Input/Output Control Methods",
+    "text": "I/O unit နှင့် main memory အကြား data လဲလှယ်မှုကို ထိန်းချုပ်သည့် နည်းလမ်းများဖြစ်ပြီး I/O instruction ခေါ်လျှင် <strong>SVC interrupt</strong> ဖြစ်ပေါ်၍ I/O control program အလုပ်လုပ်ကာ I/O ပြီးစီးသောအခါ <strong>input/output interrupt</strong> ဖြစ်ပေါ်ပါတယ်။<br><br><strong>Program control (direct control):</strong> CPU မှ I/O control program ကို ဖတ်၍ ညွှန်ကြားပြီး CPU မှတစ်ဆင့် data လဲလှယ်သော အခြေခံနည်းဖြစ်သော်လည်း CPU နှင့် I/O speed ကွာဟမှုကြောင့် CPU utilization efficiency လျော့နည်းစေပါတယ်။<br><br><strong>DMA (Direct Memory Access) method:</strong> <strong>DMAC (DMA Controller)</strong> မှ ထိန်းချုပ်ပြီး CPU မပါဘဲ I/O unit နှင့် main memory အကြား တိုက်ရိုက် data လဲလှယ်ကာ CPU သည် အခြား process ကို ဆက်လုပ်နိုင်သဖြင့် efficiency တိုးစေပြီး PC များတွင် အသုံးများပါတယ်။<br><br><strong>Channel Control</strong><br>သီးခြား I/O processor ဖြစ်သော <strong>input/output channel</strong> မှ CPU ၏ channel program အရ သီးခြား fetch/decode/control လုပ်ဆောင်ပြီး general-purpose computer များတွင် အသုံးများကာ <strong>selector channel</strong> (တစ်ကြိမ်လျှင် I/O တစ်ခုသာ သီးသန့်ထိန်းချုပ်သည်)၊ <strong>multiplexer channel</strong> (I/O များစွာ တစ်ပြိုင်နက် ထိန်းချုပ်သည်)၊ <strong>byte multiplexer channel</strong> (low-speed byte-unit transfer) နှင့် <strong>block multiplexer channel</strong> (high-speed block-unit transfer) ဟူ၍ ခွဲခြားထားပါတယ်။",
+    "children": []
+  },
+  "1.5.5": {
+    "title": "5-5 Input/Output Interfaces",
+    "text": "",
+    "children": [
+      "1.5.5.1",
+      "1.5.5.2",
+      "1.5.5.3"
+    ]
+  },
+  "1.5.5.1": {
+    "title": "5-5-1 Classification of Input/Output Interfaces",
+    "text": "I/O interface များကို bit အလိုက် ပို့သော <strong>serial interface</strong> နှင့် byte သို့မဟုတ် word အလိုက် ပို့သော <strong>parallel interface</strong> ဟူ၍ ခွဲခြားနိုင်ပြီး၊ analog signal သုံး peripheral များအတွက် digital signal နှင့် အပြန်အလှန် ပြောင်းလဲရန် <strong>analog input/output interface (analog input/output board)</strong> လိုအပ်ပါတယ်။<br><br><strong>Connection Mode (Topology)</strong><br><strong>Star connection:</strong> Hub (line concentrator) မှတစ်ဆင့် devices များကို ချိတ်ဆက်သော နည်းလမ်း ဖြစ်ပါတယ်။<br><strong>Cascade connection:</strong> Hub များစွာကို multilevel ချိတ်ဆက်သော နည်းလမ်းဖြစ်ပြီး star နှင့် cascade ကဲ့သို့ tree ပုံစံ ချိတ်ဆက်မှုများကို <strong>tree connection</strong> ဟုလည်း ခေါ်ပါတယ်။<br><strong>Daisy chain connection:</strong> PC နှင့် ချိတ်ဆက်ထားသော device မှတစ်ဆင့် နောက်ထပ် devices များကို ဆက်တိုက် ချိတ်ဆက်ပြီး cable ၏ အဆုံးတစ်ဖက်တွင် terminating device ဖြစ်သော <strong>terminator</strong> ကို ချိတ်ဆက်လေ့ ရှိပါတယ်။",
+    "children": []
+  },
+  "1.5.5.2": {
+    "title": "5-5-2 Types of Input/Output Interfaces and their Characteristics",
+    "text": "<strong>RS-232C:</strong> EIA က သတ်မှတ်ထားသော two-way serial interface ဖြစ်ပြီး modem သို့မဟုတ် mouse စသည်တို့ ချိတ်ဆက်ရန် သုံးကာ port တိုးရန် interface board ထည့်နိုင်ပါတယ်။<br><br><strong>SCSI:</strong> ANSI သတ်မှတ်ချက် two-way parallel interface ဖြစ်ပြီး daisy chain ဖြင့် device 7 ခုအထိ ချိတ်နိုင်ကာ SCSI ID (0-7) သတ်မှတ်ရပြီး Fast/Wide (SCSI-2)၊ Ultra/Ultra Wide နှင့် serial SCSI (SCSI-3, 50-200 Mbps) တို့ ရှိပါတယ်။<br><br><strong>Centronics &amp; GPIB:</strong> Printer အတွက် parallel interface ဖြစ်သော <strong>Centronics</strong> (IEEE 1284) နှင့် measuring instrument များအတွက် device 31 ခုအထိ ချိတ်နိုင်သော parallel interface ဖြစ်သော <strong>GPIB</strong> (IEEE 488.1) တို့ ဖြစ်ကြပါတယ်။<br><br><strong>USB:</strong> 1996 တွင် စတင်သတ်မှတ်ခဲ့သော serial interface ဖြစ်ပြီး tree topology ဖြင့် device 127 ခုအထိ ချိတ်နိုင်ကာ USB 1.1 (low 1.5 Mbps, full 12 Mbps)၊ USB 2.0 (high 480 Mbps) နှင့် USB 3.0 (SuperSpeed 5,120 Mbps) တို့ ရှိပါတယ်။<br><br><strong>IEEE 1394 (FireWire / i.Link):</strong> 100/200/400 Mbps ရှိ high-speed serial interface ဖြစ်ပြီး PC မပါဘဲ device အချင်းချင်း ချိတ်နိုင်ကာ USB နှင့်အတူ <strong>bus power</strong> နှင့် <strong>hot plug</strong> တို့ကို ပံ့ပိုးပါတယ်။<br><br><strong>Serial ATA:</strong> Parallel ATA (IDE) ကို serial ပြောင်းထားသော high-speed interface ဖြစ်ပြီး Serial ATA III တွင် 6 Gbps ရရှိကာ one-to-one ချိတ်ဆက်ပြီး ယခင် master-slave စနစ်ကို မသုံးတော့ပါ။<br><br><strong>IrDA:</strong> Infrared ray သုံး serial interface ဖြစ်ပြီး 1 meter အတွင်း ±15 degree နှင့် အတားအဆီးမရှိဘဲ ချိတ်ဆက်ရပါတယ်။<br><br><strong>Bluetooth:</strong> 2.4 GHz band သုံး wireless interface ဖြစ်ပြီး အတားအဆီးအချို့ကို ကျော်ဖြတ်နိုင်ကာ class အလိုက် distance (Class 1 ~100m, Class 2 ~10m, Class 3 ~1m) ကွဲပြားပြီး BLE (Bluetooth Low Energy) နှင့် address bit ချဲ့ထားသော standard များလည်း ရှိပါတယ်။<br><br><strong>HDMI:</strong> DVI ကို အခြေခံ၍ digital video, audio နှင့် control signal များကို cable တစ်ချောင်းတည်းဖြင့် ပို့လွှတ်သော interface ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "1.5.5.3": {
+    "title": "5-5-3 Device Driver",
+    "text": "<strong>Device driver</strong> သည် peripheral device များကို ထိန်းချုပ်သည့် software ဖြစ်ပြီး (ဥပမာ printer driver) device တစ်ခုချင်းစီအတွက် လိုအပ်ကာ device များစွာ ချိတ်ဆက်ထားချိန်တွင် timing ညှိပေးခြင်း (synchronizing) လည်း လုပ်ဆောင်ပြီး device drivers များကို စီမံခန့်ခွဲသော software ကို <strong>device manager</strong> ဟု ခေါ်ကာ အခြေခံ devices အတွက် ကြိုတင်ပါဝင်သော်လည်း အသစ်ဝယ်ယူထားသော devices အတွက် internet သို့မဟုတ် CD-ROM မှ ရယူ၍ သီးခြား install လုပ်ရပါတယ်။<br><br><strong>BIOS (Basic Input/Output System)</strong><br>Computer တွင် စံသတ်မှတ်ထားသော I/O နည်းလမ်းများကို ပံ့ပိုးပေးသည့် software ဖြစ်ပြီး computer စဖွင့်ချိန်တွင် <strong>BIOS</strong> က တွေ့ရှိသော peripheral devices များ၏ device drivers များကို <strong>OS</strong> က ထည့်သွင်းပေးခြင်းဖြင့် အသုံးပြုနိုင်စေပါတယ်။<br><br><strong>PnP (Plug and Play)</strong><br>Peripheral device ကို ချိတ်ဆက်လိုက်ရုံဖြင့် ချက်ချင်း အသုံးပြုနိုင်စေသော mechanism ဖြစ်ပြီး <strong>OS</strong> က device ကို သိရှိကာ device driver ကို အလိုအလျောက် ချိန်ညှိပေးသဖြင့် manual setting မလိုဘဲ အသုံးပြုနိုင်ကာ USB သို့မဟုတ် IEEE 1394 ၏ <strong>hot plug</strong> (power ဖွင့်ထားစဉ် ချိတ်ဆက်/ဖြုတ်ခြင်း) ကို လုပ်ဆောင်ရန် OS က Plug and Play ကို ပံ့ပိုးရန် လိုအပ်ပါတယ်။",
+    "children": []
+  }
+}

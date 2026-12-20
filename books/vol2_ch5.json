@@ -1,0 +1,95 @@
+{
+  "ROOT": {
+    "title": "Chapter 5: Project Management",
+    "text": "",
+    "children": [
+      "5.1",
+      "5.2"
+    ]
+  },
+  "5.1": {
+    "title": "1 Project Management Overview",
+    "text": "",
+    "children": [
+      "5.1.1"
+    ]
+  },
+  "5.1.1": {
+    "title": "1-1 Objective and Concept of Project Management",
+    "text": "<strong>Project Objectives & Constraints</strong><br>သတ်မှတ်ထားသော သက်တမ်းအတွင်း သီးခြား ထုတ်ကုန် သို့မဟုတ် ဝန်ဆောင်မှု ရရှိစေရန် လုပ်ဆောင်သည့် တိုတောင်းသော လှုပ်ရှားမှုများကို <strong>Project</strong> ဟု ခေါ်ပြီး၊ ရလဒ် အောင်မြင်စေရန် PDCA cycle (Plan-Do-Check-Act) အလိုက် စီမံခန့်ခွဲခြင်း ဖြစ်ပါတယ်။ Scope၊ Time၊ Cost၊ Quality စသည့် ကန့်သတ်ချက်များ (Constraints) ကို မျှတစွာ ထိန်းချုပ်ရပါတယ်။<br><br><strong>PMBOK Process Groups & Project Team</strong><br>PMBOK / ISO 21500 စံနှုန်းများအရ Project Life Cycle ကို Process groups ၅ ခု (<strong>Initiating</strong>၊ <strong>Planning</strong>၊ <strong>Executing</strong>၊ <strong>Monitoring and Controlling</strong>၊ <strong>Closing</strong>) ဖြင့် ခွဲခြားထားပါတယ်။ Project အဖွဲ့အစည်းတွင် ဦးဆောင်သူ <strong>Project Manager</strong> နှင့် အကောင်အထည်ဖော်သူ <strong>Project members</strong> တို့ ပါဝင်ပြီး Project governance မူဝါဒအတိုင်း လိုက်နာ ဆောင်ရွက်ရပါတယ်။",
+    "children": []
+  },
+  "5.2": {
+    "title": "2 Subject Group Management",
+    "text": "",
+    "children": [
+      "5.2.1",
+      "5.2.2",
+      "5.2.3",
+      "5.2.4",
+      "5.2.5",
+      "5.2.6",
+      "5.2.7"
+    ]
+  },
+  "5.2.1": {
+    "title": "2-1 Project Integration Management",
+    "text": "<strong>Project Charter & Feasibility Study</strong><br>Project တရားဝင် စတင်ကြောင်း အတည်ပြုသည့် <strong>Project charter</strong> ကို ရေးဆွဲရန် <strong>Feasibility study</strong> (ဖြစ်နိုင်ခြေ စိစစ်မှု) ပြုလုပ်ပြီး၊ Project scope၊ milestone schedule၊ ရံပုံငွေ၊ Project manager ၏ လုပ်ပိုင်ခွင့်များ သတ်မှတ်ပါတယ်။<br><br><strong>Project Management Plan & Integrated Change Control</strong><br>Subject groups အသီးသီးမှ plan များနှင့် baselines များကို ပေါင်းစပ်၍ <strong>Project management plan</strong> ရေးဆွဲပြီး၊ ပြောင်းလဲမှု တောင်းဆိုချက်များကို စနစ်တကျ စိစစ် အတည်ပြုရန် <strong>Integrated change control</strong> လုပ်ငန်းစဉ်နှင့် သင်ခန်းစာများ မှတ်တမ်းတင်သည့် <strong>Lessons learned document</strong> တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "5.2.2": {
+    "title": "2-2 Project Scope Management",
+    "text": "<strong>Requirements Collection & Scope Statement</strong><br>Project အောင်မြင်စေရန် လိုအပ်သော လုပ်ဆောင်ချက်များကို မလိုလားအပ်ဘဲ လိုလေသေးမရှိ သတ်မှတ်ခြင်း ဖြစ်ပြီး၊ Stakeholders များ၏ လိုအပ်ချက်များကို စုဆောင်း၍ <strong>Project scope statement</strong> (Deliverables၊ Acceptance criteria၊ Constraints) ကို ရေးဆွဲကာ <strong>Scope creep</strong> မဖြစ်အောင် ကာကွယ်ပါတယ်။<br><br><strong>WBS (Work Breakdown Structure) & Scope Baseline</strong><br>Deliverables များကို အောက်ခြေ အသေးစိတ် လုပ်ငန်းအထိ အဆင့်ဆင့် ခွဲခြမ်းစိတ်ဖြာထားသော <strong>WBS (Work Breakdown Structure)</strong> ကို တည်ဆောက်ပြီး၊ အနိမ့်ဆုံး ယူနစ်ကို <strong>Work package</strong> ဟု ခေါ်ပါတယ်။ WBS၊ WBS dictionary နှင့် Scope statement တို့ ပေါင်းစပ်မှုကို <strong>Scope baseline</strong> အဖြစ် သတ်မှတ် အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "5.2.3": {
+    "title": "2-3 Project Time Management",
+    "text": "<strong>Activity Sequencing & Schedule Network Diagram</strong><br>Project သတ်မှတ်ချိန်အတွင်း ပြီးစီးစေရန် WBS အား Activity အဖြစ် ခွဲခြားပြီး အစဉ်လိုက် စီစဉ်သည့် <strong>Activity sequencing</strong> (PDM / Precedence Diagramming Method) ပြုလုပ်၍ <strong>Schedule network diagram</strong> တည်ဆောက်ပါတယ်။<br><br><strong>CPM, Critical Path & Schedule Compression</strong><br>လုပ်ငန်းများ၏ Duration ခန့်မှန်း၍ <strong>CPM (Critical Path Method)</strong> ဖြင့် အချိန် အကြာဆုံးနှင့် Float မရှိသော <strong>Critical path</strong> ကို ရှာဖွေပါတယ်။ အချိန် တိုတောင်းစေရန် ရံပုံငွေ တိုး၍ လုပ်ဆောင်သည့် <strong>Crashing</strong> နှင့် လုပ်ငန်းများ ပြိုင်တူ လုပ်ဆောင်သည့် <strong>Fast tracking</strong> ဟူသော Schedule compression နည်းလမ်းများကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "5.2.4": {
+    "title": "2-4 Project Cost Management",
+    "text": "<strong>Cost Estimation & Budgeting</strong><br>Project အတွက် လိုအပ်သော ရံပုံငွေကို analogous estimate (top-down)၊ bottom-up estimate၊ parametric estimate နည်းလမ်းများဖြင့် ခန့်မှန်းတွက်ချက်၍ <strong>Cost baseline</strong> သတ်မှတ်ပါတယ်။ System development တွင် ဖွံ့ဖြိုးတိုးတက်မှု ကုန်ကျစရိတ်အပြင် <strong>TCO (Total Cost of Ownership)</strong> ကို ပါ ထည့်သွင်း စဉ်းစားရပါတယ်။<br><br><strong>EVM (Earned Value Management) & Cost Control</strong><br>Project တိုးတက်မှုကို ဘဏ္ဍာရေး အကဲဖြတ်သည့် <strong>EVM (Earned Value Management)</strong> ကို အသုံးပြု၍ <strong>PV (Planned Value)</strong>၊ <strong>EV (Earned Value)</strong>၊ <strong>AC (Actual Cost)</strong> တို့မှတစ်ဆင့် <strong>CV (Cost Variance = EV - AC)</strong>၊ <strong>SV (Schedule Variance = EV - PV)</strong>၊ <strong>CPI (EV/AC)</strong> နှင့် <strong>SPI (EV/PV)</strong> တို့ကို တွက်ချက်ကာ ကုန်ကျစရိတ် ထိန်းချုပ်ပါတယ်။",
+    "children": []
+  },
+  "5.2.5": {
+    "title": "2-5 Project Quality Management",
+    "text": "<strong>Quality Planning & Quality Assurance</strong><br>Project ရလဒ် သတ်မှတ် အရည်အသွေး လိုအပ်ချက်နှင့် ကိုက်ညီစေရန် <strong>Quality management plan</strong> ရေးဆွဲပြီး၊ လုပ်ငန်းစဉ်များ အရည်အသွေး စံချိန်စံညွှန်း အမှန်တကယ် ပြည့်မီခြင်း ရှိမရှိ စိစစ် အာမခံသည့် <strong>Quality assurance (QA)</strong> ကို ဆောင်ရွက်ပါတယ်။<br><br><strong>Quality Control & QC Tools</strong><br>အတည်ပြု ထွက်ရှိလာသော Deliverables များကို စစ်ဆေး၍ Quality targets မှီမမှီ တိုင်းတာသည့် <strong>Quality control (QC)</strong> တွင် <strong>Seven QC tools</strong> (Cause-and-effect diagram၊ Pareto chart၊ Check sheet၊ Histogram၊ Scatter diagram၊ Control chart၊ Stratification) ကို အသုံးပြု၍ အမှားအယွင်းများကို ပြုပြင်ပါတယ်။",
+    "children": []
+  },
+  "5.2.6": {
+    "title": "2-6 Project Risk Management",
+    "text": "<strong>Risk Identification & Assessment</strong><br>Project ပေါ် သက်ရောက်နိုင်သော မရေရာသည့် ဖြစ်ရပ် (Risks) များကို ခွဲခြား သတ်မှတ်ရန် <strong>RBS (Risk Breakdown Structure)</strong> ကို သုံး၍ <strong>Risk register</strong> တွင် မှတ်တမ်းတင်ပြီး၊ ဖြစ်နိုင်ခြေနှင့် သက်ရောက်မှုကို Qualitative နှင့် Quantitative risk analysis နည်းလမ်းများဖြင့် အကဲဖြတ်ပါတယ်။<br><br><strong>Risk Responses & Contingency Plan</strong><br>အပျက်သဘော Risk (Threats) များအတွက် <strong>Avoidance (ရှောင်လွှဲခြင်း)</strong>၊ <strong>Mitigation (လျော့ပါးစေခြင်း)</strong>၊ <strong>Transfer (လွှဲပြောင်းခြင်း)</strong>၊ <strong>Acceptance (လက်ခံခြင်း)</strong> စသည့် မူဝါဒများ ထားရှိပြီး၊ အပြုသဘော Risk (Opportunities) များအတွက် <strong>Exploit</strong>၊ <strong>Share</strong>၊ <strong>Enhance</strong> တို့ ဆောင်ရွက်ပါတယ်။ ကြီးမားသော သက်ရောက်မှုများအတွက် အရေးပေါ် တုံ့ပြန်မှု <strong>Contingency plan</strong> ပြင်ဆင်ထားရပါတယ်။",
+    "children": []
+  },
+  "5.2.7": {
+    "title": "2-7 Management of Other Subject Groups",
+    "text": "",
+    "children": [
+      "5.2.7.1",
+      "5.2.7.2",
+      "5.2.7.3",
+      "5.2.7.4"
+    ]
+  },
+  "5.2.7.1": {
+    "title": "2-7-1 Project Stakeholder Management",
+    "text": "<strong>Identification & Stakeholder Register</strong><br>Project ကြောင့် သက်ရောက်မှု ရှိသော သို့မဟုတ် သက်ရောက်မှု ပေးနိုင်သော ပုဂ္ဂိုလ်များ၊ အဖွဲ့အစည်းများ (Stakeholders) ကို ခွဲခြား သတ်မှတ်၍ Authority၊ Interest၊ Power၊ Urgency၊ Legitimacy စသည့် Salience model များဖြင့် ခွဲခြားကာ <strong>Stakeholder register</strong> ဖန်တီးပါတယ်။<br><br><strong>Stakeholder Engagement & Management Plan</strong><br>Stakeholders များ Project တွင် တက်ကြွစွာ ပါဝင်စေရန် Engagement stage (Unaware၊ Resistant၊ Neutral၊ Supportive၊ Leading) အလိုက် <strong>Stakeholder management plan</strong> ရေးဆွဲပြီး၊ သင့်တော်သော ဆက်သွယ်မှုဖြင့် သဟဇာတဖြစ်သော ဆက်ဆံရေး တည်ဆောက်ပါတယ်။",
+    "children": []
+  },
+  "5.2.7.2": {
+    "title": "2-7-2 Project Resource Management",
+    "text": "<strong>Resource Planning & RBS</strong><br>Project အောင်မြင်ရန် လိုအပ်သော လူအင်အားနှင့် ရုပ်ဝတ္ထု အရင်းအမြစ်များကို ခန့်မှန်း၍ အဆင့်ဆင့် ခွဲခြားထားသော <strong>RBS (Resource Breakdown Structure)</strong> ရေးဆွဲပြီး ရင်းမြစ်များ မပိုမလို စီစဉ်ပါတယ်။<br><br><strong>Team Organization & Development</strong><br>Project team ဖွဲ့စည်းပုံများတွင် <strong>Chief programmer team</strong> (Chief programmer အောက်တွင် Programmer၊ Librarian တို့ တာဝန်ယူသည်) နှင့် <strong>Specialist team</strong> တို့ ပါဝင်ပြီး၊ အဖွဲ့ဝင်များ၏ စွမ်းဆောင်ရည်နှင့် ပူးပေါင်းဆောင်ရွက်မှုကို ဖွံ့ဖြိုးတိုးတက်အောင် စီမံခန့်ခွဲပါတယ်။",
+    "children": []
+  },
+  "5.2.7.3": {
+    "title": "2-7-3 Project Procurement Management",
+    "text": "<strong>Procurement Planning & Supplier Selection</strong><br>Project အပြင်ပိုင်မှ လိုအပ်သော အရင်းအမြစ်များ ဝယ်ယူ ရယူခြင်း ဖြစ်ပြီး၊ Outsourcing၊ Co-sourcing၊ IDC စသည်တို့ အသုံးပြုရန် <strong>Procurement management plan</strong> ရေးဆွဲ၍ Vendor ရွေးချယ်မှု ပြုလုပ်ပါတယ်။<br><br><strong>Procurement Contract Types</strong><br>စာချုပ် အုပ်စုများတွင် ငွေပမာဏ သတ်မှတ်ထားသော <strong>Fixed price contract (Lump-sum)</strong>၊ ကုန်ကျစရိတ် ပေါ် အမြတ် ထပ်ပေါင်းပေးသော <strong>Cost-reimbursable contract (Cost plus fee/incentive)</strong> နှင့် လုပ်ချိန်/ပစ္စည်း အလိုက် တွက်ချက်သော <strong>T&M (Time and Material) contract</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.2.7.4": {
+    "title": "2-7-4 Project Communications Management",
+    "text": "<strong>Communications Planning & Methods</strong><br>Project အချက်အလက်များကို ထုတ်လုပ်ခြင်းမှ စွန့်ပစ်ခြင်းအထိ စနစ်တကျ စီမံရန် <strong>Communications management plan</strong> ရေးဆွဲပြီး၊ သတင်းအချက်အလက်များကို လွယ်ကူ ရှင်းလင်းစွာ ဖော်ပြပါတယ်။<br><br><strong>Communication Types & Feedback</strong><br>ဆက်သွယ်ရေး နည်းလမ်းများတွင် အပြန်အလှန် ဆွေးနွေးသော <strong>Interactive communication</strong> (Meetings၊ Video conferences)၊ အချက်အလက် ပို့လွှတ်ရုံ သီးသန့် <strong>Push communication</strong> (E-mail၊ Memos) နှင့် သုံးစွဲသူ ဖတ်ယူရသော <strong>Pull communication</strong> (Intranet portal) တို့ ပါဝင်ပြီး၊ Feedback များကို စွမ်းဆောင်ရည် ပြုပြင်ရန် အသုံးပြုပါတယ်။",
+    "children": []
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "ROOT": {
+    "title": "Chapter 2: Business Strategy",
+    "text": "",
+    "children": [
+      "2.1",
+      "2.2",
+      "2.3"
+    ]
+  },
+  "2.1": {
+    "title": "1 Business Strategy Management",
+    "text": "",
+    "children": [
+      "2.1.1",
+      "2.1.2",
+      "2.1.4"
+    ]
+  },
+  "2.1.1": {
+    "title": "1-1 Business Strategy Techniques",
+    "text": "",
+    "children": [
+      "2.1.1.1",
+      "2.1.1.2",
+      "2.1.1.3"
+    ]
+  },
+  "2.1.1.1": {
+    "title": "1-1-1 Business Strategy",
+    "text": "<strong>Philosophy & Management Innovation</strong><br>Corporate philosophy ပေါ်အခြေခံ၍ ရည်မှန်းချက်များ အကောင်အထည်ဖော်ရန် ရေးဆွဲသော မဟာဗျူဟာဖြစ်ပြီး <strong>management innovation</strong> တွင် ပိုမိုကောင်းမွန်သော အဖွဲ့အစည်းများနှင့် နှိုင်းယှဉ်လေ့လာသည့် <strong>benchmarking</strong>၊ လုပ်ငန်းသစ်များသို့ တိုးချဲ့သည့် <strong>diversification</strong> (sales, production, investment, management synergy) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.1.1.2": {
+    "title": "1-1-2 Corporate Strategy",
+    "text": "<strong>Competitive Positioning Matrix</strong><br>ကုမ္ပဏီတစ်ခုလုံး၏ စီမံခန့်ခွဲမှု ဦးတည်ချက်ကို ဖော်ပြသည့် မဟာဗျူဟာဖြစ်ပြီး မတည်အရင်းအမြစ် ပမာဏ (<strong>Quantity</strong>) နှင့် ထူးခြားဆန်းသစ်မှု (<strong>Quality</strong>) ပေါ်မူတည်၍ ဈေးကွက်နေရာကို <strong>Leader</strong>၊ <strong>Challenger</strong>၊ <strong>Nicher</strong> နှင့် <strong>Follower</strong> ဟု ခွဲခြားပါတယ်။<br><br><strong>PPM (Product Portfolio Management)</strong><br>Market growth rate နှင့် Market share ပေါ်မူတည်၍ ထုတ်ကုန်များကို ၄ ပိုင်း ခွဲခြားသုံးသပ်သည့် နည်းလမ်းဖြစ်ပြီး ရင်းနှီးမြှုပ်နှံမှု ဆက်လက်ပြုလုပ်ရန် လိုအပ်သည့် <strong>Star</strong>၊ Cash flow အဓိက ရရှိစေသည့် <strong>Cash cow</strong>၊ အနာဂတ်အတွက် စိစစ် ရင်းနှီးမြှုပ်နှံရမည့် <strong>Question mark</strong> နှင့် ရပ်ဆိုင်း/နှုတ်ထွက်သင့်သည့် <strong>Dog</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.1.1.3": {
+    "title": "1-1-3 Enterprise Strategy",
+    "text": "<strong>Business Unit Strategy & Value Chain</strong><br>သီးခြား စီးပွားရေးလုပ်ငန်း ယူနစ်အလိုက် ယှဉ်ပြိုင်နိုင်စွမ်း မြှင့်တင်ရန် ရေးဆွဲသော မဟာဗျူဟာဖြစ်ပြီး၊ Corporate strategy ၏ ညွှန်ကြားချက်များကို အကောင်အထည်ဖော်ရုံတင်မကဘဲ တုံ့ပြန်မှု (feedback) ပြန်လည်ပေးပို့သည့် bidirectional သဘောတရား ရှိပါတယ်။<br><br><strong>Value Chain Analysis</strong><br>လုပ်ငန်းစဉ်များကို Primary activities နှင့် Support activities ဟု ခွဲခြား၍ added value မည်သည့်နေရာမှ ထွက်ပေါ်သည်ကို စိစစ်ကာ အဓိက အောင်မြင်မှု အချက်အလက် <strong>KFS (Key Factor for Success)</strong> ကို ဖော်ထုတ်ပါတယ်။",
+    "children": []
+  },
+  "2.1.2": {
+    "title": "1-2 Marketing",
+    "text": "",
+    "children": [
+      "2.1.2.1",
+      "2.1.2.2",
+      "2.1.2.3"
+    ]
+  },
+  "2.1.2.1": {
+    "title": "1-2-1 Marketing Theory",
+    "text": "<strong>Marketing Analysis (3C, 5 Forces, LTV)</strong><br>ဈေးကွက်နှင့် သုံးစွဲသူ လိုအပ်ချက်များကို စိစစ်ရန် <strong>3C analysis</strong> (Customer, Competitor, Company)၊ <strong>5 Forces analysis</strong> (Suppliers, New entrants, Customers, Substitute products, Competitors) တို့ကို အသုံးပြုပြီး Customer လွတ်ထွက်မှုမရှိစေဘဲ Customer Lifetime Value (<strong>LTV</strong>) မြှင့်တင်ရန် <strong>brand strategy</strong> ဖြင့် loyalty ကို တည်ဆောက်ပါတယ်။<br><br><strong>STP Analysis & Positioning</strong><br>ဈေးကွက်ကို လိုအပ်ချက်အရ ခွဲခြားသည့် <strong>Segmentation</strong> (RFM analysis ပါဝင်)၊ ပစ်မှတ်ထားမည့် ဈေးကွက်ရွေးချယ်သည့် <strong>Targeting</strong> နှင့် ထူးခြားသော တန်ဖိုးဖော်ပြသည့် <strong>Positioning</strong> ဟူသော STP အဆင့်များဖြင့် Marketing strategy ကို ရေးဆွဲပါတယ်။",
+    "children": []
+  },
+  "2.1.2.2": {
+    "title": "1-2-2 Marketing Strategy",
+    "text": "<strong>Marketing Mix (4P & 4C) & Merchandising</strong><br>Positioning ကို အကောင်အထည်ဖော်ရန် ရောင်းသူ၏ ရှုထောင့် <strong>4P</strong> (Product, Price, Place, Promotion) နှင့် ဝယ်သူ၏ ရှုထောင့် <strong>4C</strong> (Customer value, Customer cost, Convenience, Communication) တို့ကို ပေါင်းစပ်ပြီး ပစ်မှတ်သုံးစွဲသူများအတွက် သင့်လျော်သော ဈေးနှုန်းနှင့် အချိန်အခါအလိုက် ကုန်ပစ္စည်း ပံ့ပိုးပေးသည့် <strong>merchandising</strong> ကို လုပ်ဆောင်ပါတယ်။<br><br><strong>Product Life Cycle & Consumer Behavior</strong><br>ထုတ်ကုန်၏ သက်တမ်းအလိုက် <strong>Introduction</strong>၊ <strong>Growth</strong>၊ <strong>Maturity</strong> နှင့် <strong>Decline</strong> ဟူ၍ ခွဲခြားပြီး၊ သုံးစွဲသူ ပြုမူဆောင်ရွက်ပုံအတွက် <strong>AIDMA</strong>၊ <strong>AMTUL</strong>၊ <strong>AISAS</strong> စသော behavioral model များနှင့် <strong>Innovator theory</strong> (Early adopter ၏ သြဇာ) တို့ကို သုံးစွဲပါတယ်။",
+    "children": []
+  },
+  "2.1.2.3": {
+    "title": "1-2-3 Marketing Techniques",
+    "text": "<strong>Mass Marketing & Targeted Approach</strong><br>လူထုမီဒီယာများ (TV၊ သတင်းစာ၊ ဂျာနယ်) မှတစ်ဆင့် သုံးစွဲသူ အားလုံးထံ ပြိုင်တူ ချဉ်းကပ်သည့် <strong>mass marketing</strong> နှင့် သီးခြား ဈေးကွက်အလိုက် ပစ်မှတ်ထားသည့် နည်းလမ်းများ ရှိပါတယ်။<br><br><strong>Push vs. Pull Strategy</strong><br>ဖြန့်ဖြူးသူများအား Rebates နှင့် Kickbacks များပေး၍ ဝယ်လိုအား မြှင့်တင်သည့် <strong>Push strategy</strong> နှင့် မီဒီယာ ကြော်ငြာများ၊ Brand image မြှင့်တင်ခြင်းဖြင့် သုံးစွဲသူများ၏ ဝယ်လိုအားကို တိုက်ရိုက် ဆွဲဆောင်သည့် <strong>Pull strategy</strong> တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "2.1.4": {
+    "title": "1-4 Business Strategy and Goals and Evaluations",
+    "text": "<strong>Strategy Procedure & Business Environment Analysis</strong><br>Vision သတ်မှတ်ခြင်း၊ ဈေးကွက်/ပြိုင်ဘက်/လိုအပ်ချက် စိစစ်သည့် <strong>Needs/wants analysis</strong>၊ <strong>Competitive analysis</strong>၊ <strong>Positioning analysis</strong> တို့ဖြင့် စီးပွားရေး ပတ်ဝန်းကျင်ကို သုံးသပ်ပြီး မဟာဗျူဟာ ရည်မှန်းချက်များ သတ်မှတ်ပါတယ်။<br><br><strong>CSF, KGI & KPI Indicators</strong><br>အောင်မြင်မှုအတွက် အရေးအကြီးဆုံး အချက်အလက် <strong>CSF (Critical Success Factor)</strong> ကို ဖော်ထုတ်ပြီး၊ ရလဒ် (result) ကို တိုင်းတာသည့် <strong>KGI (Key Goal Indicator)</strong> နှင့် လုပ်ငန်းစဉ် (process) ကို တိုင်းတာသည့် <strong>KPI (Key Performance Indicator)</strong> တို့ဖြင့် တွက်ချက် စိစစ်ပါတယ်။",
+    "children": []
+  },
+  "2.2": {
+    "title": "2 Technological Strategy Management",
+    "text": "",
+    "children": [
+      "2.2.1",
+      "2.2.2"
+    ]
+  },
+  "2.2.1": {
+    "title": "2-1 Creation of a Technology Development Strategy",
+    "text": "<strong>MOT (Management of Technology) & Innovation</strong><br>နည်းပညာကို အဓိကထား၍ ရင်းနှီးမြှုပ်နှံမှု ပြုလုပ်ပြီး စဉ်ဆက်မပြတ် စီးပွားရေး တိုးတက်စေသည့် <strong>MOT</strong> တွင် လုပ်ငန်းစဉ် ပြုပြင်ပြောင်းလဲသည့် <strong>Process innovation</strong> နှင့် ထုတ်ကုန်အသစ် တီထွင်သည့် <strong>Product innovation</strong> (Concept-oriented / Technology-oriented) တို့ ပါဝင်ပါတယ်။<br><br><strong>Technology Portfolio & Trend Analysis</strong><br>Technology portfolio နှင့် Delphi method တို့ဖြင့် နည်းပညာ တိုးတက်မှု သင်္ကေတများ၊ လမ်းကြောင်းများကို ခန့်မှန်း၍ core technology ကို သတ်မှတ် ရေးဆွဲပါတယ်။",
+    "children": []
+  },
+  "2.2.2": {
+    "title": "2-2 Technological Strategy Management Techniques",
+    "text": "<strong>Technology Acquisition & Alliances</strong><br>ပြင်ပမှ နည်းပညာ ရယူရန် <strong>Technology tie-up</strong> (alliance)၊ <strong>M&A</strong>၊ <strong>Licensing</strong> တို့ကို သုံးစွဲပြီး နည်းပညာ မူပိုင်ခွင့်များ ကာကွယ်ရန် Patent application plan များကို ရေးဆွဲပါတယ်။<br><br><strong>Road Maps</strong><br>အနာဂတ် ၅ နှစ်မှ ၁၀ နှစ်အတွင်း နည်းပညာ လမ်းကြောင်းကို ဖော်ပြသည့် <strong>Technology road map</strong>၊ ထုတ်ကုန် တိုးတက်မှုကို ဖော်ပြသည့် <strong>Product application road map</strong>၊ ဈေးကွက် လိုအပ်ချက်ကို ဖော်ပြသည့် <strong>Market road map</strong> နှင့် <strong>Patent acquisition road map</strong> တို့ကို ရေးဆွဲ သုံးစွဲပါတယ်။",
+    "children": []
+  },
+  "2.3": {
+    "title": "3 Business Industry",
+    "text": "",
+    "children": [
+      "2.3.1",
+      "2.3.2",
+      "2.3.3",
+      "2.3.4"
+    ]
+  },
+  "2.3.1": {
+    "title": "3-1 Business System",
+    "text": "",
+    "children": [
+      "2.3.1.1",
+      "2.3.1.2",
+      "2.3.1.3"
+    ]
+  },
+  "2.3.1.1": {
+    "title": "3-1-1 Core Business Systems",
+    "text": "<strong>Core Business Systems & POS Systems</strong><br>ကုမ္ပဏီ၏ အဓိက လုပ်ငန်းဆောင်ရွက်မှုများအတွက် အသုံးပြုသည့် သတင်းအချက်အလက် စနစ်များဖြစ်ပြီး၊ အရောင်းဆိုင်များတွင် Barcode scanner၊ Store controller တို့ဖြင့် အရောင်းအချက်အလက် စုစည်းကာ ပစ္စည်းလက်ကျန်နှင့် အမှာစာ စီမံပေးသည့် <strong>POS (Point of Sale) system</strong> ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.3.1.2": {
+    "title": "3-1-2 Information Analysis Systems",
+    "text": "<strong>MIS & Decision Support Systems</strong><br>စီမံခန့်ခွဲသူများ ဆုံးဖြတ်ချက် ချမှတ်နိုင်ရန် စနစ်တွင်း အချက်အလက်များကို စုစည်း ခွဲခြမ်းစိတ်ဖြာပေးသည့် <strong>MIS (Management Information System)</strong>၊ <strong>DSS (Decision Support System)</strong> နှင့် <strong>EIS (Executive Information System)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.3.1.3": {
+    "title": "3-1-3 Enterprise Systems",
+    "text": "<strong>ERP, SCM, CRM & KMS</strong><br>ကုမ္ပဏီတစ်ခုလုံး၏ အရင်းအမြစ်များကို ပေါင်းစည်း စီမံသည့် <strong>ERP (Enterprise Resource Planning)</strong>၊ ရောင်းချသူမှ သုံးစွဲသူအထိ ထောက်ပံ့ပို့ဆောင်ရေး ကွင်းဆက် စီမံသည့် <strong>SCM (Supply Chain Management)</strong>၊ သုံးစွဲသူ ဆက်ဆံရေး စီမံသည့် <strong>CRM</strong> နှင့် အသိပညာများ မျှဝေသည့် <strong>KMS (Knowledge Management System)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.3.2": {
+    "title": "3-2 Production System & E-Business",
+    "text": "",
+    "children": [
+      "2.3.2.1",
+      "2.3.2.2",
+      "2.3.2.3"
+    ]
+  },
+  "2.3.2.1": {
+    "title": "3-2-1 Production Management",
+    "text": "<strong>Build-to-Order & Build-to-Stock Production</strong><br>အမှာစာ ရရှိမှ ထုတ်လုပ်သည့် <strong>Build-to-order production system</strong> နှင့် ခန့်မှန်းချက် ပေါ်မူတည်၍ သိုလှောင်ရုံအတွက် ကြိုတင်ထုတ်လုပ်သည့် <strong>Build-to-stock production system</strong> တို့ဖြင့် ထုတ်လုပ်မှု အစီအစဉ်များကို စီမံခန့်ခွဲပါတယ်။",
+    "children": []
+  },
+  "2.3.2.2": {
+    "title": "3-2-2 Production System Planning",
+    "text": "<strong>MRP & CRP Systems</strong><br>လိုအပ်သော ကုန်ကြမ်း ပမာဏနှင့် အချိန်ဇယားကို တွက်ချက်ပေးသည့် <strong>MRP (Material Requirements Planning)</strong> နှင့် စက်ရုံ၏ လုပ်ဆောင်နိုင်စွမ်း အင်အားကို စီမံပေးသည့် <strong>CRP (Capacity Requirements Planning)</strong> တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "2.3.2.3": {
+    "title": "3-2-3 Production System Configuration",
+    "text": "<strong>CIM, FA, FMS & Engineering Systems</strong><br>ဒီဇိုင်းမှ ထုတ်လုပ်မှုအထိ ကွန်ပျူတာဖြင့် ပေါင်းစည်း ပုံဖော်သည့် <strong>CIM (Computer Integrated Manufacturing)</strong>၊ စက်ရုံ အလိုအလျောက်စနစ် <strong>FA (Factory Automation)</strong>၊ ပြောင်းလွယ်ပြင်လွယ် ထုတ်လုပ်နိုင်သည့် <strong>FMS</strong>၊ <strong>CAD/CAM</strong>၊ <strong>CAE</strong>၊ <strong>CAPP</strong> တို့ဖြင့် ဖွဲ့စည်းထားပါတယ်။",
+    "children": []
+  },
+  "2.3.3": {
+    "title": "3-3 Electronic Commerce & E-Business",
+    "text": "",
+    "children": [
+      "2.3.3.1",
+      "2.3.3.2",
+      "2.3.3.3"
+    ]
+  },
+  "2.3.3.1": {
+    "title": "3-3-1 Electronic Commerce (EC)",
+    "text": "<strong>EC Transaction Models</strong><br>ကွန်ရက် ပေါ်တွင် ကုန်ပစ္စည်းနှင့် ဝန်ဆောင်မှု ရောင်းဝယ်သည့် <strong>Electronic Commerce (EC)</strong> တွင် <strong>B to B</strong> (ကုမ္ပဏီအချင်းချင်း)၊ <strong>B to C</strong> (ကုမ္ပဏီနှင့် သုံးစွဲသူ)၊ <strong>C to C</strong> (သုံးစွဲသူအချင်းချင်း)၊ <strong>B to E</strong> (ကုမ္ပဏီနှင့် ဝန်ထမ်း)၊ <strong>G to B / G to C</strong> (အစိုးရနှင့် စီးပွားရေး/ပြည်သူ) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.3.3.2": {
+    "title": "3-3-2 Electronic Ordering System (EOS) & EDI",
+    "text": "<strong>EOS & EDI Standards</strong><br>အမှာစာ ပေးပို့ခြင်းနှင့် လက်ခံခြင်းအတွက် <strong>EOS (Electronic Ordering System)</strong> နှင့် စံပြု format များဖြင့် စာရွက်စာတမ်း ဖလှယ်သည့် <strong>EDI (Electronic Data Interchange)</strong> စနစ်များကို သုံးစွဲပါတယ်။",
+    "children": []
+  },
+  "2.3.3.3": {
+    "title": "3-3-3 Payment Systems & Settlement",
+    "text": "<strong>IC Card, RFID & Electronic Settlement</strong><br>လုံခြုံရေး မြင့်မားသော <strong>IC card (Smart card)</strong>၊ အကွာအဝေးမှ အလင်း/လှိုင်းဖြင့် ဖတ်ရှုနိုင်သော <strong>RFID (Radio Frequency Identification / IC tag)</strong> နှင့် အီလက်ထရွန်နစ် ငွေပေးချေမှု စနစ်များကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "2.3.4": {
+    "title": "3-4 Consumer Appliances and Industrial Devices",
+    "text": "",
+    "children": [
+      "2.3.4.1",
+      "2.3.4.2",
+      "2.3.4.3"
+    ]
+  },
+  "2.3.4.1": {
+    "title": "3-4-1 Embedded Systems",
+    "text": "<strong>Embedded Microprocessors & Software</strong><br>လူသုံးကုန် စက်ပစ္စည်းများနှင့် စက်ရုံသုံး ပစ္စည်းများအတွင်း ထည့်သွင်း ထိန်းချုပ်ပေးသော <strong>embedded system</strong> ဖြစ်ပြီး <strong>microprocessor (microcomputer)</strong>၊ အထူးပြု <strong>embedded OS</strong> နှင့် တိုက်ရိုက် ထိန်းချုပ်သော embedded software တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.3.4.2": {
+    "title": "3-4-2 Consumer Appliances & Smart Devices",
+    "text": "<strong>Smart Home Appliances & IoT Devices</strong><br>အိမ်သုံး လျှပ်စစ်ပစ္စည်းများ (Smart TVs၊ ရေခဲသေတ္တာ၊ အဝတ်လျှော်စက်) တွင် Internet ချိတ်ဆက်၍ အလိုအလျောက် ထိန်းချုပ်ပေးသည့် <strong>IoT (Internet of Things) consumer appliances</strong> နှင့် <strong>sensor network</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.3.4.3": {
+    "title": "3-4-3 Industrial Devices & Automation",
+    "text": "<strong>Industrial Automation & NC Machines</strong><br>စက်ရုံများတွင် ကွန်ပျူတာ ဂဏန်းဆိုင်ရာ ထိန်းချုပ်မှု <strong>NC (Numeric Control) machine tools</strong>၊ စက်ရုပ် ထိန်းချုပ်စနစ်များနှင့် အุตသာဟกรรมသုံး sensing devices များကို သုံးစွဲပါတယ်။",
+    "children": []
+  }
+}
