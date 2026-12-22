@@ -1,0 +1,32 @@
+
+{
+  "colors": {
+    "accent_blue": "#1F5F8B",
+    "accent_red": "#7A1C32",
+    "accent_green": "#1D6356",
+
+    "outer_background_day": "#EEF2F6",
+    "outer_background_soft": "#E7DEC9",
+    "outer_background_night": "#0E161D",
+
+    "sheet_background_day": "#FAFBFD",
+    "sheet_background_soft": "#F4EFE4",
+    "sheet_background_night": "#141E27",
+
+    "pill_fill_day": "#F3F5F8",
+    "pill_fill_soft": "#E9E1CF",
+    "pill_fill_night": "#1B2732",
+
+    "border_day": "#DCE2E8",
+    "border_soft": "#D7CCB6",
+    "border_night": "#283745",
+
+    "text_primary_day": "#131920",
+    "text_primary_soft": "#131920",
+    "text_primary_night": "#EAF0F5",
+
+    "text_secondary_day": "#5A6572",
+    "text_secondary_soft": "#5A6572",
+    "text_secondary_night": "#9FB0BE"
+  }
+}
