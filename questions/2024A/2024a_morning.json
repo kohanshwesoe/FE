@@ -524,9 +524,9 @@
       "image": null,
       "content": []
     },
-     {
+    {
       "id": 15,
-      "question": "  An OS chooses a process for CPU execution based on a scheduling algorithm. Consider four processes, P1, P2, P3, and P4, and their corresponding arrival times along with their burst times shown in the table below. Which of the following is the correct combination of waiting times for the processes to be executed in the First-Come-First-Serve (FCFS) scheduling algorithm? Here, arrival time is when a process enters the ready queue, burst time is the time required for CPU execution, and waiting time is the time a process spends in the ready queue before CPU execution begins. Unit: millisecond Process Arrival time Burst Time P1 0 6 P2 2 4 P3 4 9 P4 5 7 P1 P2 P3 P4",
+      "question": "  An OS chooses a process for CPU execution based on a scheduling algorithm. Consider four processes, P1, P2, P3, and P4, and their corresponding arrival times along with their burst times shown in the table below. Which of the following is the correct combination of waiting times for the processes to be executed in the First-Come-First-Serve (FCFS) scheduling algorithm? Here, arrival time is when a process enters the ready queue, burst time is the time required for CPU execution, and waiting time is the time a process spends in the ready queue before CPU execution begins.",
       "options": [
         {
           "id": "A",
@@ -555,68 +555,80 @@
       "content": [
         {
   "type": "table",
-  "caption": "Unit: millisecond",
-  "headers": [
-    "Process",
-    "Arrival time",
-    "Burst Time"
-  ],
-  "rows": [
-    [
-      "P1",
-      "0",
-      "6"
+    "caption": "Process times (Unit: millisecond)",
+    "headers": [
+      "Process",
+      "Arrival time",
+      "Burst Time"
     ],
-    [
-      "P2",
-      "2",
-      "4"
-    ],
-    [
-      "P3",
-      "4",
-      "9"
-    ],
-    [
-      "P4",
-      "5",
-      "7"
+    "rows": [
+      [
+        "P1",
+        "0",
+        "6"
+      ],
+      [
+        "P2",
+        "2",
+        "4"
+      ],
+      [
+        "P3",
+        "4",
+        "9"
+      ],
+      [
+        "P4",
+        "5",
+        "7"
+      ]
     ]
-  ]
-},
-        {
-          "type": "table",
-          "caption": "",
-          "headers": [
-            "Process",
-            "Arrival time",
-            "Burst Time"
-          ],
-          "rows": [
-            [
-              "P1",
-              "0",
-              "6"
-            ],
-            [
-              "P2",
-              "2",
-              "4"
-            ],
-            [
-              "P3",
-              "4",
-              "9"
-            ],
-            [
-              "P4",
-              "5",
-              "7"
-            ]
-          ]
+  },
+  {
+    "type": "table",
+    "caption": "",
+    "headers": [
+      "",
+      "P1",
+      "P2",
+      "P3",
+      "P4"
+    ],
+    "rows": [
+      [
+        "a)",
+        "0",
+        "2",
+        "4",
+        "5"
+      ],
+      [
+        "b)",
+        "0",
+        "4",
+        "6",
+        "14"
+      ],
+      [
+        "c)",
+        "6",
+        "4",
+        "9",
+        "7"
+      ],
+      [
+        "d)",
+        "6",
+        "6",
+        "13",
+        "12"
+      ]
+    ]
+          
         }
       ]
     },
+    
 {
   "id": 16,
   "question": "A graphical symbol for the 2-to-1 MUX (multiplexer) and its truth table are shown in the figures below. The MUX has two data inputs (I0, I1), one select-line (S) and one output (Z). If the select line is S=0, then the output Z is switched to input I0, whereas if the select line is S=1, then the output Z is switched to input I1. Which of the following is a logic gate that is equivalent to the circuit implemented with the 2-to-1 MUX below?",
