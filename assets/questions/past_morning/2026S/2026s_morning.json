@@ -1,0 +1,1912 @@
+{
+  "exam": "ITPEC FE Morning",
+  "year": 2026,
+  "session": "Morning",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which of the following is the prefix notation for the infix expression ( ( a − b ) / ( c + d ) ) ^ e . Here, the symbols “+,” “−,” “/,” and “^” represent addition, subtraction, division, and exponentiation operators, respectively.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "^ e / + dc − ba"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "^ − ab / + cde"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "^ / − ab + cde"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "^ e / − ab + cd"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 2,
+      "question": "What is the decimal equivalent value of the octal number 1234.2?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "27.0"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "668.25"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "1542.5"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "5346.0"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 3,
+      "question": "Which of the following is the ratio of the mean arrival rate to the mean service rate in queuing theory?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Utilization"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Average inter-arrival time"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Average service time"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Average retention number"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 4,
+      "question": "In regular expressions (regex), which of the following is the string that correctly matches the pattern ^\\d{2,4}-\\d+-\\d{3,4}$ ? Here, “\\d” represents a decimal digit 0-9, the “+” symbol indicates one or more repetitions, and the “$” symbol denotes the line’s end.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "123-456-12"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "1-234-5678"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "123-456-7890"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "12345-678-910"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 5,
+      "question": "Which of the following is the postfix notation for the expression a + ( b × c ) + ( d × e ) ?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "a + bc × de + ×"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "abc × + de + ×"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "abc × + de × +"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "abc + × de × +"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 6,
+      "question": "In the binary search tree below, when a new node of value 11 is inserted, where will this insertion be made?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Left child of 16"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Left child of 23"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Right child of 3"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Right child of 10"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": "images/q006.png",
+      "content": []
+    },
+    {
+      "id": 7,
+      "question": "For integers x and y (x > y ≥ 0), a function F(x, y) is defined as below: \\(F(x,y)=\\begin{cases}x & \\text{when } y=0\\\\F(y,x\\bmod y) & \\text{when } y>0\\end{cases}\\). What is the value F(231, 15)? Here, “x mod y” represents the remainder after division of x by y.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "7"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 8,
+      "question": "Which of the following is the appropriate description of constructors in Object-Oriented Programming (OOP)?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Constructors are invoked only after an object has been fully instantiated."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "In class-based OOP, constructors do not play any role in object creation or initialization."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Constructors are responsible for initializing objects in class-based OOP."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Constructors are inherited by subclasses exactly like regular methods in all class-based OOP languages."
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 9,
+      "question": "The figure shows the storage sequence of instructions fetched by a processor. Which of the following corresponds to a?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Accumulator"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Data cache"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Instruction register"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Program register (program counter)"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": "images/q009.png",
+      "content": []
+    },
+    {
+      "id": 10,
+      "question": "Which of the following is an appropriate CPU operation associated with cache memory?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "When a cache hit occurs, the CPU fetches data from ROM."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "When a cache hit occurs, the CPU fetches data from the main memory."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "When a cache miss occurs, the CPU fetches data from the cache memory."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "When a cache miss occurs, the CPU fetches data from the main memory."
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 11,
+      "question": "What is the theoretical maximum data transfer rate in MB/s for the external bus of a 64-bit microprocessor that uses a 64-bit external data bus driven by a 64 MHz input clock? Here, it takes 4 input clock cycles to complete 1 bus cycle.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "12.8"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "128"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "512"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "1280"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 12,
+      "question": "Which of the following is the RAID level that can maximize reliability and fault tolerance for a NAS device equipped with two hard disk drives of identical capacity?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "RAID 0"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "RAID 1"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "RAID 5"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "RAID 6"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 13,
+      "question": "The operating status of a system is being continuously monitored. When a new task is applied to the system after several years of operation, which of the following is an appropriate sequence of work items in capacity planning? [Work items in capacity planning] (i) Evaluate the proposed system configuration, assess its appropriateness, and conduct a review if necessary. (ii) Consider a proposal for the necessary system configuration based on system characteristics, including factors such as the number of servers and whether parallel distributed processing can be performed. (iii) Understand the performance information of the hardware or environment inherent to the system based on the operating status of the system. (iv) Conduct a meeting with users to gather information about the new task, understand requirements such as the estimated number of processes, and determine the time required by the processes.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "(iii), (ii), (iv), (i)"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "(iii), (iv), (ii), (i)"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "(iv), (ii), (i), (iii)"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "(iv), (iii), (i), (ii)"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 14,
+      "question": "Which of the following is the CPU utilization in percentage rounded to a decimal number when three (3) jobs with 30% average I/O (Input/Output) wait time are running on a single CPU? Here, I/O wait time refers to the percentage of time a job is waiting for its I/O operation to complete.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "34"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "90"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "97"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 15,
+      "question": "There are four processes, namely, P1, P2, P3, and P4, and their corresponding CPU-execution times are shown in the table below. All four (4) processes arrive at time 0, in the given order, and waiting time is the time a process waits before it gets its time slice for execution. Time slice is 5 ms. Which of the following is the average waiting time in milliseconds for the processes to be executed in Round Robin?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "7.5"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "10"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "11.5"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "19"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": [
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "Process",
+            "CPU-execution time in milliseconds"
+          ],
+          "rows": [
+            [
+              "P1",
+              "5"
+            ],
+            [
+              "P2",
+              "13"
+            ],
+            [
+              "P3",
+              "4"
+            ],
+            [
+              "P4",
+              "8"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "question": "Which of the following is a program that combines the separately compiled modules of a program into a form suitable for execution in C language?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Assembler"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Compiler"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Interpreter"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Linker"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 17,
+      "question": "Which of the following is the appropriate circuit with two (2) inputs and one (1) output where the output X is 0 only when the two (2) inputs A and B are both 1?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "AND circuit"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "NAND circuit"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "OR circuit"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "XOR circuit"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": "images/q017.png",
+      "content": []
+    },
+    {
+      "id": 18,
+      "question": "For a given decimal data, the check digit is calculated using the method below and appended to the original data. When the given data is 7394, what is the result? Here, the weight is 1234 and the base number is 11. (1) For each digit of the data, calculate the product with the digit at the same digit position of the weight and sum these products. (2) Calculate the remainder after dividing the total sum by the base number. (3) Subtract the remainder from the base number and let the last digit of the result be the check digit.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "73940"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "73941"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "73944"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "73947"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 19,
+      "question": "Which of the following is an appropriate description of the mapping between a relational model and relational database in implementation?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A domain is mapped to a character type or a character string type."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "A relation is mapped to a table."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Attributes and columns are ordered from left to right."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Neither tuples nor rows have duplicates."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 20,
+      "question": "In database normalization, which of the following is the most appropriate description of a table in the third normal form? Here, 2NF stands for the second normal form and 3NF stands for the third normal form.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A table is in the 3NF if it is in the 2NF and no candidate key exists in the table."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "A table is in the 3NF if it is in the 2NF and no partial dependency exists in the table."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "A table is in the 3NF if it is in the 2NF and no repeating group exists in the table"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "A table is in the 3NF if it is in the 2NF and no transitive dependency exists in the table."
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 21,
+      "question": "There is a relation schema A = (P, Q, R, S, T, Y) with functional dependencies below: P→Q; QR → S; T→R; S→P. Which of the following is the candidate keys of A?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "PT, QT"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "PT, QT, ST"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "PTY, QTY, QRY"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "PTY, QTY, STY"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 22,
+      "question": "A student’s ID, name, and class ID are recorded in the Student table. Which of the following is the SQL statement that returns records of all students whose names start with A?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "SELECT * FROM Student WHERE name LIKE ’%A’;"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "SELECT * FROM Student WHERE name LIKE ‘%A_’;"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "SELECT * FROM Student WHERE name LIKE ‘A_’;"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "SELECT * FROM Student WHERE name LIKE ‘A%’;"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 23,
+      "question": "Which of the following is an appropriate explanation of a log file in DBMS?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A copy of the same data is written to another disk or the database of another site at all times to immediately recover the system even in the case of disk failure."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "The contents of the database are copied on a disk-by-disk basis to recover the database in case of disk failure."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "The data updated in the main memory is written to a disk to reduce the recovery processing time of the database when the system goes down."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "The values before and after the update of data are written, and used to perform database recovery."
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 24,
+      "question": "In IPv4, which of the following is a description concerning the NAT function of a router that connects some computers to the Internet?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It caches the Internet access to speed up the connections when revisiting the same websites."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It converts between private and global IP addresses."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It inspects the IP packets during transmission to detect possible attacks and intrusions from the Internet."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It only passes the IP packets intended for specific terminals."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 25,
+      "question": "Which of the following is a data link layer function that enables a receiver to control the amount of data a sender transmits?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Congestion control"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Error control"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Flow control"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Media access control"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 26,
+      "question": "Which of the following is a role played by a DNS in a TCP/IP network?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It assigns an unused IP address from the pool of addresses in response to a request from a PC or a printer."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It associates domain or host names with IP addresses."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It converts private IP addresses used within a company into global IP addresses and enables access to the Internet."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It enables a program in a server to be called only by its name without being aware of the IP address of the server."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 27,
+      "question": "In telecommunication, which of the following is a standard for wireless broadband communication for mobile devices and data terminals?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "IEEE 802.11"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "LTE"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "NFC"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "UWB"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 28,
+      "question": "Which of the following is multi-factor authentication?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Authentication by answer to a Security Question and other thing the user knows"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Authentication by fingerprint and other biometrics"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Authentication by password and one-time code generated by a smartphone application"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Authentication by username and password"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 29,
+      "question": "In the context of information security defined by ISO/IEC 27000, which of the following is the property of accuracy and completeness of information assets?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Authentication"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Availability"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Confidentiality"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Integrity"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 30,
+      "question": "Which of the following is an appropriate description of a Trojan horse?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A brute force attack software tool"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "A malicious computer program that presents itself as legitimate"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "A malicious user that steals private information from a system"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "A software tool to decrypt an encrypted password"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 31,
+      "question": "Which of the following is an example of ransomware?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A range of different types of software including adware, spyware, and freeware"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Malicious software blocking access to a victimized computer and demanding money to unblock it"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Software that assigns randomized MAC addresses to PCs to ensure user privacy on the Internet"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Software that generates the random numbers required by computer security application software"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 32,
+      "question": "Company A, a mobile game developer, is developing a new version of its game with a social media plugin that allows users to post their achievements on social media platforms. However, during beta testing, some users point out that posts from the game can bypass their privacy settings, making them visible to the public. Company A understands the risk and decides not to include the social media plugin in their new version of the game. Which of the following is the risk management strategy that Company A is choosing?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Risk acceptance"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Risk avoidance"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Risk mitigation"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Risk sharing"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 33,
+      "question": "Which of the following is an appropriate explanation of CSIRT?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A generic term for an organization that is established within a company, organization, or government agency, receiving reports on information security incidents for investigation and response"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "A generic term for people or an organization whose aim is to achieve a religious or political goal by utilizing IT"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "An organization that creates technical documents concerning the Internet and investigates standardization issues"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "An organization that defines the IP-address allocation policy, operating and monitoring DNS root servers and coordinating DNS management on a global scale"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 34,
+      "question": "An SQL injection attack caused the SQL statement below to be executed. Which of the following does the SQL statement do? Here, the accounts table contains user account information in each row. SELECT * FROM accounts WHERE username='1' or '1'='1'; DROP TABLE accounts;",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It creates a new user ‘1’."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It creates a pop-up box that shows the first username in the “accounts” table."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It selects all the records in the “accounts” table and deletes the “accounts” table from the database."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It selects one record from the “accounts” table and drops the rest of the records in the table."
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 35,
+      "question": "Among UML 2.x diagrams (including 2.0 and later versions), which of the following is the most appropriate diagram for providing a graphic overview of the actors involved in a system, the different functions those actors need to perform and how these different functions interact?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Activity diagram"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Communication diagram"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Interaction overview diagram"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Use case diagram"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 36,
+      "question": "Which of the following is a structural design pattern that allows classes with incompatible interfaces to work together?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Adapter"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Factory"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Iterator"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Singleton"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 37,
+      "question": "Which of the following is an appropriate explanation of encapsulation in object orientation?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Abstraction and grouping of several objects that have common properties"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Bundling of data and procedures operating on the data as a single object and concealing their implementation inside the object"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Creation of a base class by extracting the properties that are common among classes"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Inheritance of the properties of a base class by a subclass"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 38,
+      "question": "Which of the following is an appropriate category of system maintenance performed for the purpose of modifying the system to cope with changes in the software environment (e.g. DBMS, Operating system)?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Adaptive maintenance"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Corrective maintenance"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Perfective maintenance"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Preventive maintenance"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 39,
+      "question": "Which of the following is a software development model for a small, and cross-functional team to develop a new social shopping platform, including creating user profiles, following friends, sharing products, and personalizing recommendation? Here, this platform constantly evolves, so frequent user feedback on all modules is expected.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Agile model"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Prototyping model"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Spiral model"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Waterfall model"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 40,
+      "question": "According to the Capability Maturity Model Integration, which is the final stage and has the highest level of maturity?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Defined"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Managed"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Optimizing"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Quantitatively managed"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 41,
+      "question": "In project management, which of the following is the subject group with Purpose 1 and Purpose 2? Purpose 1: To clarify the objectives, deliverables, requirements, and boundaries of the project. Purpose 2: To maximize positive impact and minimize negative impact to the project occurring as a result of the changes in project objectives and deliverables.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Communication"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Procurement"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Risk"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Scope"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 42,
+      "question": "The functional size of a new system was estimated to be 500 function points (FPs). Apart from development, the project requires 10 person-months in total for installation of the system and education of developers. Additionally project management requires 10% of the total person-months of development, installation, and education. How many person-months are required in total for this project? Here, the productivity in development is 10 FPs per person-month.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "51"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "60"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "65"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "66"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 43,
+      "question": "Which of the following is an appropriate meaning of a mission-critical system?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "As with an operating system, it is an indispensable system necessary for operating a business system."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It is a system that has a significant impact on corporate activities and society when a failure occurs."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It is a system that is first installed on a trial basis, and if successful, a full-scale installation is implemented."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It is a system with operating performance close to the limit."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 44,
+      "question": "As for the activities in capacity management to estimate a service’s capacity, capability, and performance, which of the following is trend analysis?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Creating a model that accurately reflects the current performance, as the first phase of modeling"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Generating simulated transactions and predicting the response time and throughput of a service"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Understanding the chronological usage of a specific resource and predicting usage changes in the future"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Using mathematical techniques, such as queueing theory, and predicting the response time and throughput of a service"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 45,
+      "question": "In an information security audit, which of the following is a check item for confirming availability?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Appropriate performance of error checking for data entry"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Database encryption"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Managing and maintaining the level of SLA that defines downtime"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Prohibiting the removal of external storage media from the company without permission"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 46,
+      "question": "Which of the following is an appropriate description of Business Process Reengineering (BPR)?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A management practice used to provide the overall governance of an organization in a business process environment to improve agility and operational performance"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "A management strategy used to automate key business processes to help saving time and promote efficiency, ultimately reducing costs to enhance the value of an organization"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "A management system used in marketing and business to automate sales activities, such as contact management, order taking and fulfillment, information sharing, inventory monitoring, and sales forecast analysis"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "A management technique used to redesign and restructure value-creating processes in an organization to gain significant benefits in productivity, profitability, service, and quality through maximizing the potential of individuals and teams"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 47,
+      "question": "Which of the following is a method of training in which trainees handle multiple simulated tasks within a set time limit, such as editing a piece of written correspondence, creating purchase orders, and completing travel expense reports?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Case study"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Debate"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "In-basket"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Role-playing"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 48,
+      "question": "When an information system is procured through the steps shown in the figure below, which of the following is a word or phrase that should be inserted in the blank B?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Concluding a contract"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "RFI"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "RFP"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Selecting a provider"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": "images/q048.png",
+      "content": []
+    },
+    {
+      "id": 49,
+      "question": "Company A (a software company) acquires Company B (a data analytics company). After the acquisition, the resulting company implements the following: Cross-sells Company A’s software tools to company B’s customers to boost revenue. Integrates Company B’s algorithms into Company A’s products to enhance functionality. Cuts redundant office leases to save $3 million annually. Which of the following is the phenomenon that creates greater value than the sum of what each company could have achieved independently?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Horizontal integration"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Market penetration"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Synergy effect"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Vertical integration"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 50,
+      "question": "A company expands into new markets by allowing independent business owners to operate under its brand name and quality standards including store management obligations. These local business owners pay royalties for using the brand name and getting business support from the company while investing in and managing their own stores. From a marketing strategy perspective, which of the following describes this arrangement?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Direct distribution"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Franchising"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Licensing"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Wholesaling"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 51,
+      "question": "Which of the following is an example of the strategic target and key performance indicator from the viewpoint of internal business processes in a Balanced Scorecard (BSC)?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Since establishing a continuing relationship with the main customers is the target, the number of complaints is the indicator."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Since improvement in manufacturing productivity of the product is the target, a reduction in the number of days in manufacturing is the indicator."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Since improvement in product development capability is the target, time for classroom training on product development areas is the indicator."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Since sustainable growth is the target, backlog of orders is the indicator."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 52,
+      "question": "When trial production is performed for components to be loaded into electrical appliances, which of the following is the least expensive development method? Here, the construction time of each process is six (6) months during the creation process, three (3) months during the modification process, and two (2) months during the evaluation process. The cost per one (1) person-month is 6,000 dollars during the creation process and 10,000 dollars for each modification and evaluation process. Costs other than the purchasing, outsourcing, and person-month are not considered.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Purchasing samples and modifying them in-house"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Outsourcing in batches"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Modifying in-house assets"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Creating new products in-house"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": [
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "Development method",
+            "Purchase cost (dollars)",
+            "Outsourcing cost (dollars)",
+            "Creation process (persons per month)",
+            "Modification process (persons per month)",
+            "Evaluation process (persons per month)"
+          ],
+          "rows": [
+            [
+              "a) Purchasing samples and modifying them in-house",
+              "200,000",
+              "0",
+              "0",
+              "4",
+              "1"
+            ],
+            [
+              "b) Outsourcing in batches",
+              "0",
+              "350,000",
+              "0",
+              "0",
+              "0"
+            ],
+            [
+              "c) Modifying in-house assets",
+              "0",
+              "0",
+              "0",
+              "10",
+              "3"
+            ],
+            [
+              "d) Creating new products in-house",
+              "0",
+              "0",
+              "10",
+              "0",
+              "2"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "question": "Which of the following is an explanation of a smart grid?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A system that aims to utilize recyclable energy, supply stable electric power, and optimise demand adjustment through integrated control of power generation and power consumption on the basis of communication and information-processing technology"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "A system that can provide ideal health advice to each individual by performing analysis on the basis of similar case reports such as the results of health examinations and medication use"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "A system that can search for information on restaurants and entertainment, send and receive traffic information, and communicate the current position at the time of an emergency by using information-processing equipment installed in vehicles"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "A system that supports varied work styles by enabling mutual communication between workers with varied working styles, such as home-based employees and senior workers"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 54,
+      "question": "Which of the following is an appropriate example of utilizing machine learning at a production site?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Causes of defect occurrence in a factory are decomposed and arranged in a tree shape for analysts to statistically investigate the cause and solution."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Instead of programming the working method for the production robot in the factory, the robot itself learns, thus improving work efficiency."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Production equipment in a factory is connected through high-speed communication so that the host computer can be controlled in real time."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Productivity of employees in the factory improves each time the cumulative production volume doubles, and the unit cost reduces at a fixed percentage."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 55,
+      "question": "Which of the following is a case using deep learning in order to improve the performance of an in-car device?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "An accelerometer detects the vehicle colliding against a wall and causes the air bag to inflate, thus protecting the passenger from injury."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "By acquiring and processing numerous images, the driver assistance system can more reliably distinguish between a pedestrian and a vehicle."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "By installing equipment that automatically performs idling stops, the fuel efficiency improves compared to that of a vehicle operated by a very experienced driver."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "The navigation system updates the software via a mobile phone line and refreshes the map."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 56,
+      "question": "Which of the following is part of total quality management?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Designing products and services that meet or exceed customers’ expectations"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Focusing on the appointment of staff with long-term work experience in a similar environment"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Prioritizing central decisions rather than empowerment to ensure the quality of products and services"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Promoting the capability of each department to work independently in a competitive manner"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 57,
+      "question": "Which of the following can secure employment and create employment opportunities across an entire society by shortening work hours per employee?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Cafeteria plan"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Free-agent system"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Work sharing"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Work-life balance"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 58,
+      "question": "A factory manager is planning the costs for the next two years. Instead of using a single estimate, the manager runs thousands of simulations where material prices, customer demand, and labor costs vary randomly within realistic ranges. This creates a probability distribution of possible costs, helping in risk planning and setting contingency budgets. Which of the following is an analytical method that the manager is using?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Linear Programming"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Monte Carlo Analysis"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Scenario Analysis"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Sensitivity Analysis"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 59,
+      "question": "When a company wants to earn a profit of $42,000, which of following is the number of units that the company must sell under the conditions shown in the table below?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "14,000"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "18,200"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "26,000"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "26,200"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": [
+        {
+          "type": "table",
+          "caption": "Unit: dollar",
+          "headers": [
+            "",
+            "Amount"
+          ],
+          "rows": [
+            [
+              "Selling price per unit",
+              "17"
+            ],
+            [
+              "Fixed costs — General and administrative expense",
+              "130,000"
+            ],
+            [
+              "Fixed costs — Interest expense",
+              "10,000"
+            ],
+            [
+              "Variable costs per unit — General and administrative expense",
+              "3"
+            ],
+            [
+              "Variable costs per unit — Selling expense",
+              "4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "question": "In developing new products that are expected to be employed by government agencies of WTO member countries, which of the following are the appropriate standards to be applied?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "ANSI standards"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "BSI standards"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "FCC standards"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "ISO standards"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    }
+  ]
+}
