@@ -1,0 +1,62 @@
+{
+  "navigation": {
+    "year": "Year",
+    "chapter": "Chapter",
+    "random": "Random",
+    "mock": "Mock"
+  },
+  "year": {
+    "heading": "Year Practice",
+    "description": "Select a past morning examination year.",
+    "emptyMessage": "No examination question banks are currently available.",
+    "done": "Done"
+  },
+  "chapter": {
+    "heading": "Choose Chapter",
+    "description": "Select questions by book chapter.",
+    "noQuestions": "No questions yet",
+    "questionCount": "{count} questions",
+    "emptyMessage": "No volumes are available in the subject map."
+  },
+  "random": {
+    "heading": "Random Practice",
+    "description": "Select the number of random questions.",
+    "all": "All",
+    "questions": "Questions",
+    "emptyMessage": "There are no questions available yet.",
+    "customAmount": "Custom amount",
+    "availableRange": "Enter a number between 1 and {count}.",
+    "enterAmount": "Number of questions",
+    "start": "Start",
+    "quickSelection": "Quick selection",
+    "enterValidNumber": "Please enter a valid number.",
+    "minimumQuestions": "Please select at least 1 question.",
+    "maximumQuestions": "You can select up to {count} questions."
+  },
+  "mock": {
+    "heading": "Mock Exam",
+    "description": "Select the years to include in your mock exam.",
+    "emptyMessage": "There are no questions available yet.",
+    "yearsSelected": "{selected} / {total} years selected",
+    "clearAll": "Deselect All",
+    "selectAll": "Select All",
+    "lastThree": "Last 3",
+    "questionCount": "{count} questions",
+    "availableQuestions": "{count} questions available from selected years",
+    "examInstruction": "The mock exam randomly selects 60 questions.",
+    "insufficientQuestions": "Select more years to reach at least 60 available questions.",
+    "startButton": "Start Mock Exam"
+  },
+  "messages": {
+    "noQuestions": "No questions are available for this practice mode.",
+    "noMatchingVolumeQuestions": "No matching questions were found in {volume}.",
+    "insufficientMockQuestions": "A Mock Exam requires 60 questions. Only {count} questions are available in the selected years.",
+    "unsupportedSession": "Only morning examinations are supported."
+  },
+  "history": {
+    "fullPractice": "Year Practice",
+    "chapterPractice": "Chapter Practice",
+    "randomPractice": "Random Practice",
+    "mockExam": "Mock Exam"
+  }
+}

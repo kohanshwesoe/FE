@@ -1,0 +1,2692 @@
+{
+  "exam": "ITPEC FE Morning",
+  "year": 2023,
+  "session": "Morning",
+  "questions": [
+    {
+      "id": 1,
+      "question": "Which of the following is a Venn diagram that represents the set below? \\((A \\cap \\overline{C}) \\cup (A \\cap \\overline{B} \\cap C) \\cup (\\overline{A} \\cap B \\cap C)\\)",
+      "options": [
+        {
+          "id": "A",
+          "type": "image",
+          "image": "images/q001_a.png"
+        },
+        {
+          "id": "B",
+          "type": "image",
+          "image": "images/q001_b.png"
+        },
+        {
+          "id": "C",
+          "type": "image",
+          "image": "images/q001_c.png"
+        },
+        {
+          "id": "D",
+          "type": "image",
+          "image": "images/q001_d.png"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 2,
+      "question": "When the hexadecimal value ABCD in a 32-bit register is logically shifted right by two bits, which of the following is the resulting value in hexadecimal?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "2AF3"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "6AF3"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "AF34"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "EAF3"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 3,
+      "question": "What is the probability that at least three coins land heads up when four unbiased coins are tossed simultaneously?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "1/4"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "5/16"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "3/8"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "5/8"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 4,
+      "question": "Random(n) is a function that returns an integer of 0 or more and less than n with a uniform probability. When the series of procedures below is run on the integer type variables A, B, and C, what is the probability that the value of C will be 0? A = Random(10) B = Random(10) C = A−B 1 1 1 1",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "\\(\\frac{1}{100}\\)"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "\\(\\frac{1}{20}\\)"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "\\(\\frac{1}{10}\\)"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "\\(\\frac{1}{5}\\)"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 5,
+      "question": "Which of the following matches the <variable-name> defined below in BNF? <number> :: = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 <letter> :: = A | B | C | D | E | F <letter-and-number> :: = <letter> | <number> | _ <variable-name> :: = <letter> | <variable-name><letter-and-number>",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "_B39"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "246"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "3E5"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "F5_1"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 6,
+      "question": "Which of the following is an error detection method where, on the sender side, the data sent accompanies a remainder of the data bit sequence divided by a specific generator polynomial, while on the receiver side, error detection is performed by checking if the received bit sequence is divisible by the same polynomial?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "CRC"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Hamming code"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Horizontal parity check"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Vertical parity check"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 7,
+      "question": "Which of the following is the pre-order traversal of the tree below? 9 3 10 1 6 14 4 7 13",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "1, 3, 4, 6, 7, 9, 10, 13, 14"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "1, 4, 7, 6, 3, 13, 14, 10, 9"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "9, 3, 1, 6, 4, 7, 10, 14, 13"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "9, 3, 10, 1, 6, 14, 4, 7, 13"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": "images/q007.png",
+      "content": []
+    },
+    {
+      "id": 8,
+      "question": "The operations for a queue are defined as below. ENQ n: This operation appends data n to the queue. DEQ: This operation removes data from the queue. On an empty queue, the operations ENQ 1, ENQ 2, ENQ 3, DEQ, ENQ 4, ENQ 5, DEQ, ENQ 6, DEQ, DEQ are performed. After that, when DEQ is performed, what is the value that is removed?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "6"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 9,
+      "question": "A five-digit number \\(a_1a_2a_3a_4a_5\\) needs to be stored in an array by means of hashing. When the hash function is mod \\((a_1+a_2+a_3+a_4+a_5, 13)\\) and the number is stored in the array element at the position corresponding to the calculated hash value, which of the following is the position where 54321 is stored in the array? Here, the value of mod (x, 13) is the remainder after dividing x by 13.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "7"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "11"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": [
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "Position",
+            "Array"
+          ],
+          "rows": [
+            [
+              "0",
+              ""
+            ],
+            [
+              "1",
+              ""
+            ],
+            [
+              "2",
+              ""
+            ],
+            [
+              "…",
+              "…"
+            ],
+            [
+              "11",
+              ""
+            ],
+            [
+              "12",
+              ""
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "question": "Which of the following is a program that achieves dynamic processing in a web environment and operates only on a web server?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "JavaScript"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Java applet"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Java servlet"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "VBScript"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 11,
+      "question": "When a CPU has a special register used in push and pop instructions, which of the following is an appropriate term for this register?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Instruction register"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Program counter"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Stack pointer"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Status register"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 12,
+      "question": "Which of the following is classified as an internal interrupt?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Interrupt caused by an abnormal power condition, such as a momentary loss of commercial power supply"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Interrupt caused by performing a divide-by-zero operation"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Interrupt caused by the completion of input or output"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Interrupt caused by the occurrence of a memory parity error"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 13,
+      "question": "Which of the following is the technique that minimizes the number of write operations to the main memory by updating the data only in the cache memory and updating into the main memory later?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Overlay"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Write back"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Write protected"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Write through"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 14,
+      "question": "Which of the following is an appropriate description of a 3D printer’s function?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It detects the shape of three-dimensional objects and produces output of 3D data."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It functions by pushing the pins of a high temperature printing head onto heat-sensitive paper."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It makes three-dimensional objects using methods such as fused filament fabrication."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It projects computer graphics onto uneven three-dimensional objects such as buildings and furniture."
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 15,
+      "question": "Which of the following is the RAID configuration for achieving the highest speed disk access at the cost of reliability?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "RAID 0"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "RAID 1"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "RAID 5"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "RAID 6"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 16,
+      "question": "When system availabilities of a cold standby system, a simplex system, and a dual system are compared, which of the following shows the order arranged from highest to lowest? Here a computer or computers that compose each system are all the same.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Cold standby system, dual system, simplex system"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Cold standby system, simplex system, dual system"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Dual system, cold standby system, simplex system"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Simplex system, cold standby system, dual system"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 17,
+      "question": "A printer prints 400 characters per second. The printer uses interrupt-driven I/O and each character printed requires an interrupt that takes 50 microseconds. What percentage of the printer's CPU is available to do other work during printing? Here, other overhead time for the CPU can be ignored.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "98"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "96"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "2"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 18,
+      "question": "In preemptive Shortest Remaining Time First (SRTF) scheduling, on arrival or completion of any process, the scheduler schedules processes from the list of available processes and running processes that have the least remaining CPU-burst time. The four processes, namely, P1, P2, P3, and P4, their corresponding CPU-burst time and arrival time are shown in the table below.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "3.0"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "4.75"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "5.5"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "10.25"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": [
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "Process",
+            "Arrival time in millisecond",
+            "CPU-burst time in millisecond"
+          ],
+          "rows": [
+            [
+              "P1",
+              "0",
+              "8"
+            ],
+            [
+              "P2",
+              "2",
+              "3"
+            ],
+            [
+              "P3",
+              "3",
+              "7"
+            ],
+            [
+              "P4",
+              "5",
+              "4"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Which of the following is the average waiting time in milliseconds for the processes to be executed in preemptive SRTF scheduling?"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "question": "Among the different types of backup methods, which of the following is incremental backup? Here, in the first backup, all files are backed up and the information that indicates a file update managed by the operating system is reset.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "All files are backed up regardless of information indicating a file update, and the information indicating a file update is left unchanged."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "All files are backed up regardless of information indicating a file update, and the information indicating a file update is reset."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Only files with information indicating a file update are backed up, and the information indicating a file update is left unchanged."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Only files with information indicating a file update are backed up, and the information indicating a file update is reset."
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 20,
+      "question": "Which of the following is the logic circuit that is equivalent to the logical expression \\(\\overline{A}BC + AC\\)?",
+      "options": [
+        {
+          "id": "A",
+          "type": "image",
+          "image": "images/q020_a.png"
+        },
+        {
+          "id": "B",
+          "type": "image",
+          "image": "images/q020_b.png"
+        },
+        {
+          "id": "C",
+          "type": "image",
+          "image": "images/q020_c.png"
+        },
+        {
+          "id": "D",
+          "type": "image",
+          "image": "images/q020_d.png"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 21,
+      "question": "Which of the following is the logic gate that is equivalent to the logic circuit shown below?",
+      "options": [
+        {
+          "id": "A",
+          "type": "image",
+          "image": "images/q021_a.png"
+        },
+        {
+          "id": "B",
+          "type": "image",
+          "image": "images/q021_b.png"
+        },
+        {
+          "id": "C",
+          "type": "image",
+          "image": "images/q021_c.png"
+        },
+        {
+          "id": "D",
+          "type": "image",
+          "image": "images/q021_d.png"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": "images/q021.png",
+      "content": []
+    },
+    {
+      "id": 22,
+      "question": "At the rising edge of the clock signal, the content of an 8-bit serial-in parallel-out shift register is shifted upward, while positive logic data is simultaneously read into the least significant bit. The value is fixed at the rising edge of a strobe. When the results of an observation of each signal’s waveform are as shown in the diagram below, which of the following is the value of the shift register after it is fixed? Here, numeric values are represented in hexadecimal.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "63"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "8D"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "B1"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "C6"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": "images/q022.png",
+      "content": []
+    },
+    {
+      "id": 23,
+      "question": "Which of the following is a case where outline fonts rather than bitmap fonts are suitable for use?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "To display characters as quickly as possible"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "To display characters in monospace"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "To display single-byte and double-byte characters at the same time"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "To enlarge characters by a given scale factor"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 24,
+      "question": "What is the approximate minimum required bandwidth for delivering a 30-frames/second video in 800 x 600 pixel and 24-bit full color? Here, the data is not compressed during communication.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "350 kbps"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "3.5 Mbps"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "35 Mbps"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "350 Mbps"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 25,
+      "question": "Which of the following is an appropriate explanation of a relational database?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It connects a parent record and a child record by using a pointer."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It represents data in the form of a two-dimensional table."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It represents the structure and meaning of data by using tags."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It retains data and procedures in an integrated (or encapsulated) form."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 26,
+      "question": "Which of the following is the key of a relation schema \\(R = (M, N, O, P, S, T)\\), when R has the functional dependencies shown below? O→T; S→M; OS→P; M→N.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "MO"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "MS"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "OP"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "OS"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 27,
+      "question": "Which of the following is an appropriate description of keys in a relational database?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A primary key can be assigned as a composite key and must contain a column that is defined as a foreign key."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "The values of the primary and foreign keys cannot be duplicated and cannot be null."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "The values of the primary key must be unique, and the values of the foreign key must match the values of the related table’s primary key and can be duplicated."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "The values of the primary key need to match the values of the related table’s primary key, but the values of the foreign key do not need to match the values of the related table’s primary key."
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 28,
+      "question": "Which of the following is the appropriate interpretation of the conceptual data model shown in the diagram in UML? Belongs to Department Employee 1..* 0..*",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A department cannot exist without any employees."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "An employee can belong to multiple departments at the same time."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "An employee does not have to belong to a department."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "The total number of employees and the total number of departments match."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": "images/q028.png",
+      "content": []
+    },
+    {
+      "id": 29,
+      "question": "An employees table contains fields in the order shown below. • emp_id is an integer value and is used as the primary key of the table. • emp_name can store up to 10 characters. • salary is a decimal value up to 4 digits. Which of the following is an appropriate INSERT statement to insert the data to the table? Here, NOT NULL constraint does not exist and the table does not have any records before the insert.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "INSERT INTO employees (emp_id, emp_name) VALUES (4, 'Hulk');"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "INSERT INTO employees (emp_id, salary, emp_name) VALUES (3, 'Taylor', 1700);"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "INSERT INTO employees (emp_id, salary, emp_name) VALUES (5, 1900, 'Bartholomew');"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "INSERT INTO employees VALUES (2, 'Harry', 15000);"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 30,
+      "question": "Which of the following is the purpose of setting an index in the columns of the table of a relational database by a user?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "To enable economization of disk space when a single large table is distributed and saved on several disks."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "To enable efficient access to the storage location of data in order to improve the search speed."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "To ensure that no value is duplicated in a column."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "To match the value of the foreign key column with the value of the primary key of another table."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 31,
+      "question": "Which of the following is a role of DNS in a TCP/IP network?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A private IP address is translated into a global IP address in order to access the Internet."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "A program in a server can be invoked only by its name without taking the server’s IP address into consideration."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Domain names, host names, and other such information are mapped to IP addresses."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "In response to an assignment request for an IP address from a PC or a printer, an unused address is chosen from the addresses registered in the server."
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 32,
+      "question": "In the same subnet, which of the following is the devices that will receive the data when the destination address is set to 255.255.255.255?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "All devices in the same subnet"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "All devices using the same DNS server"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Only the default gateway of the subnet"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Only the device sending the data to itself"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 33,
+      "question": "How many host addresses are there in the network 192.168.10.0/26?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "30"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "62"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "126"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "254"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 34,
+      "question": "In a TCP/IP network, which of the following is a protocol used to match the clocks of the server and the client?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "ARP"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "ICMP"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "NTP"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "RIP"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 35,
+      "question": "As for the use of e-mails over the Internet, which of the following is a standard that extends the header field and can handle not only text but also audio and images?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "HTML"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "MHS"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "MIME"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "SMTP"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 36,
+      "question": "Which of the following is malware that is activated by attackers to launch attacks on other computers?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Bot"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Rootkit"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Trojan Horse"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Worm"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 37,
+      "question": "Which of the following is considered a violation of confidentiality?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Denial of services to a website handling confidential information by generating fake heavy traffic in the network"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Destruction of server hardware storing personal information caused by high voltage due to failure of voltage stabilizer"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Disturbing communication by destroying ciphertext of confidential information"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Tricking a user into providing personal information to a fake website"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 38,
+      "question": "Which of the following is an appropriate description of “asymmetric encryption,” used for encrypting and decrypting messages for secure communication?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A ciphertext message is shorter than its original plaintext message."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "A message receiver’s public key is used to encrypt the message and his/her private key is used to decrypt the message."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "A message sender’s private key is open to everyone and is used to encrypt the message, and each message receiver’s public key is used to decrypt the message."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "A secret key needs to be shared among those who need to receive the message."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 39,
+      "question": "Which of the following is a method of social engineering used in a targeted e-mail attack?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "“Unsolicited advertising” is shown in the subject."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Content that appears to be related to the work of the recipient is shown in the subject or body text."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "In order to make the recipients access a bogus website, the sender pretends to be a financial institution and sends e-mails indiscriminately."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "In order to make the recipients transfer a fee that they do not need to pay, the sender pretends to be a collection agency and sends e-mails indiscriminately."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 40,
+      "question": "In information security, which of the following is a back door?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A LAN port that is incorporated into a switch in order to obtain network communication packets and inspect details of the communication"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "A tool that searches for an open TCP port on a server on the Internet, and identifies running services"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "A URL that enables access to a website without going through the official procedures such as password authentication that are normally required for access"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "An attack that causes a program to crash by entering a string with a length that exceeds the size of an area of memory acquired by the program, causing an overflow"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 41,
+      "question": "An asset valued at $200,000 has an exposure factor of 20% and an annual rate of occurrence of 0.5 for the risk of malware infection. How much (in dollars) is the annual loss expectancy of the asset due to malware infection?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "20,000"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "40,000"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "80,000"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "100,000"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 42,
+      "question": "Which of the following is residual risk?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Amount of risk that is reduced by implementing risk treatment"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Risk that exists prior to performing any risk management activities"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Risk that is identified prior to implementing risk treatment"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Risk that remains after implementing risk treatment"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 43,
+      "question": "Which of the following is a security measure that allows users to run potentially malicious programs on a system with the purpose of observing their behavior, while restricting the programs from accessing outside of the system?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Firewall"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Honeypot"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "IPS"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Sandbox"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 44,
+      "question": "A packet filtering firewall is installed at the connection point of an internal network and the Internet. Which of the following is the appropriate combination of filtering rules that enables PCs on the internal network to access a web server on the Internet (port number 80)?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Option A table"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Option B table"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Option C table"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Option D table"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": [
+        {
+          "type": "table",
+          "caption": "Option A",
+          "headers": [
+            "Source",
+            "Destination",
+            "Source port number",
+            "Destination port number"
+          ],
+          "rows": [
+            [
+              "PC",
+              "Web server",
+              "80",
+              "1024 or higher"
+            ],
+            [
+              "Web server",
+              "PC",
+              "80",
+              "1024 or higher"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Option B",
+          "headers": [
+            "Source",
+            "Destination",
+            "Source port number",
+            "Destination port number"
+          ],
+          "rows": [
+            [
+              "PC",
+              "Web server",
+              "80",
+              "1024 or higher"
+            ],
+            [
+              "Web server",
+              "PC",
+              "1024 or higher",
+              "80"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Option C",
+          "headers": [
+            "Source",
+            "Destination",
+            "Source port number",
+            "Destination port number"
+          ],
+          "rows": [
+            [
+              "PC",
+              "Web server",
+              "1024 or higher",
+              "80"
+            ],
+            [
+              "Web server",
+              "PC",
+              "80",
+              "1024 or higher"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Option D",
+          "headers": [
+            "Source",
+            "Destination",
+            "Source port number",
+            "Destination port number"
+          ],
+          "rows": [
+            [
+              "PC",
+              "Web server",
+              "1024 or higher",
+              "80"
+            ],
+            [
+              "Web server",
+              "PC",
+              "1024 or higher",
+              "80"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "question": "When a sender from domain A sends an e-mail to a recipient in domain B, which of the following is used by the mail server in domain A for authenticating the sender?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "APOP"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "POP3S"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "S/MIME"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "SMTP-AUTH"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 46,
+      "question": "The diagram below is an example of a DFD that is used in the structured analysis method. Which of the following is represented by a “” in the diagram below?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Activity"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Data flow"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Data store"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Process"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": "images/q046.png",
+      "content": []
+    },
+    {
+      "id": 47,
+      "question": "Among the definitions of software quality characteristics, which of the following characteristics refers to the ease of modifying a program for a certain computer so that it can run on a different architecture?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Changeability"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Interoperability"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Portability"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Usability"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 48,
+      "question": "In the error embedding method, when the number of embedded errors is S, the number of discovered errors from the embedded errors is m, the number of latent errors before the start of testing not including embedded errors is T, and the total number of discovered errors is n, which of the following expresses the relationship of S, T, m, and n?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "\\(\\frac{m}{S}=\\frac{n-m}{T}\\)"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "\\(\\frac{m}{S}=\\frac{T}{n-m}\\)"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "\\(\\frac{m}{S}=\\frac{n}{T}\\)"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "\\(\\frac{m}{S}=\\frac{T}{n}\\)"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 49,
+      "question": "Which of the following is an appropriate test case when a test is to be performed with decision condition coverage (branch coverage) on the section of a program shown in the figure below?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A=False, B=True"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "A=False, B=True; A=True, B=False"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "A=False, B=False; A=True, B=True"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "A=False, B=True; A=True, B=False; A=True, B=True"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": "images/q049.png",
+      "content": []
+    },
+    {
+      "id": 50,
+      "question": "Which of the following is the appropriate term for referring to activities such as creating a class diagram in UML from a program?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Backtracking"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Forward engineering"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Reengineering"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Reverse engineering"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 51,
+      "question": "As for software development activities, which of the following is refactoring?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "In order to improve the maintainability of a program, its internal structure is modified without any change to the external specifications."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "In order to improve the quality of a program, two programmers cooperate to perform the coding of a single program."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "In order to obtain feedback from users, the prototype of a program to be provided is created at an early stage."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "In order to promptly develop a program to be operated, test cases are set in advance and the program is then coded."
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 52,
+      "question": "Which of the following is an appropriate description of the stakeholders involved in a project?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Some stakeholders receive the project result advantageously and others disadvantageously."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "The stakeholders are individually identified people, such as project managers."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "The stakeholders belong within the organization and do not exist outside of it."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "The stakeholders participate directly in the project; they are not limited to indirect involvement."
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 53,
+      "question": "In project management, which of the following is the subject group that includes processes having Purpose 1 and those having Purpose 2? [Purposes] Purpose 1: To clarify the objectives, deliverables, requirements, and boundaries of the project Purpose 2: To maximize the positive impacts to the project and minimize the negative impacts, both of which occur as a result of changes in the objectives and deliverables of the project",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Communication"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Procurement"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Risk"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Scope"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 54,
+      "question": "A project was planned to be completed in six months. After six months, the project is behind schedule. The actual cost of Activity A is $100,000. The planned value of Activity A is $80,000. Activity A is only 75% complete. What is the schedule performance index and cost performance index of the project? Schedule performance index Cost performance index",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Schedule performance index: 0.6; Cost performance index: 0.75"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Schedule performance index: 0.75; Cost performance index: 0.6"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Schedule performance index: 0.75; Cost performance index: 1.25"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Schedule performance index: 1.25; Cost performance index: 0.75"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": [
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "",
+            "Schedule performance index",
+            "Cost performance index"
+          ],
+          "rows": [
+            [
+              "a)",
+              "0.6",
+              "0.75"
+            ],
+            [
+              "b)",
+              "0.75",
+              "0.6"
+            ],
+            [
+              "c)",
+              "0.75",
+              "1.25"
+            ],
+            [
+              "d)",
+              "1.25",
+              "0.75"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "question": "Which of the following is an appropriate explanation of the Function Point method for creating an estimate for software development?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It is a method for estimating the overall workload, where the development work is broken down into units of work items. The cumulative total of the workload for each item is then calculated based on a predefined standard value for the workload that is applied to each individual work item."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It is a method for estimating the person-hours and development duration, on the assumption that the development scale is known. It can be applied to all fields, not just to the business field."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It is a method for estimating the scale and person-hours of development based on some past experience of similar software, where similarities and differences of software are analyzed while past data is used for the similarities and past experience for the differences."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It is a method for estimating the scale of software, where the functions of the software are quantitatively measured using elements such as the number of I/O data items and the number of files, and an adjustment is performed based on the complexity."
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 56,
+      "question": "When an IT service is discontinued, it is important to comprehensively identify the assets that were used and appropriately remove or free surplus assets. Which of the following is an event that may occur due to mistaken removal of assets that should remain, but does not occur because of the removal of assets that should be removed?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Occurrence of incidents involving other IT services that share assets with the discontinued IT service"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Overpaying software or hardware maintenance charges"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Wasting money on software licenses"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Wasting space that becomes unused on magnetic disks"
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 57,
+      "question": "As for activities in capacity management to estimate a service’s capacity, capability, and performance, which of the following is trend analysis?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "As the first phase of modeling, creating a model that accurately reflects the current performance"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Generating simulated transactions and predicting the response time and throughput of a service"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Understanding the chronological usage of a specific resource and predicting usage changes in the future"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Using mathematical techniques, such as queueing theory, and predicting the response time and throughput of a service"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 58,
+      "question": "Which of the following is an appropriate description concerning system operation?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Disconnecting failed components to continue the system’s more important functions is called fall back operation."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Re-executing a program using data recorded at a checkpoint is called rebooting."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Recording transactions for the purpose of restoring a database to its condition prior to changes is called data logging."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Regularly saving files to another recording media for the purpose of restoration in the event of failure is called restoring."
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 59,
+      "question": "In the system design phase, when an audit is performed on the control to reduce the risk of user requirements not being met, which of the following is a point to be checked?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Whether programming is performed in accordance with the specified conventions and standards"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Whether the program specifications are created based on the system design documents"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Whether the test plan is created based on the system test requirements, and the manager’s approval of the system operations department is obtained"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Whether the user department participates in the review of the system design documents"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 60,
+      "question": "When an information system department enters data sheets issued by a business operations department, which of the following is an appropriate task executed by the information system department?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "The data sheets are retained in the information system department until the due date for processing, and the number of sheets received is checked and confirmed just before the due date."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "To enable the business operations department to check the processing results of each data sheet, the processing results list is sent to that department."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "To prevent unauthorized use or leakage of confidential information, data sheets are disposed of immediately after data entry is completed."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "When the data sheet contains an obvious error, the data sheet is corrected, and an entry is made at the discretion of the person in charge of data entry."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 61,
+      "question": "Which of the following is an example of RPA that is used to proceed with business innovation with the aim of resolving management issues, such as a shortage of staff members?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Deploying robots for assembly work instead of employees engaged in the assembly of components on the manufacturing line."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Processing standardized routine activities such as data input, and cross-checking of the business system by software instead of the clerical staff members."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Replacing manned stores with unmanned stores run by cameras and an electronic payment system for analysis of IC tags and images."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Replacing transfer of stored products through manual operations by using a forklift or something similar with an automated warehouse system where computer control has rendered human labor obsolete."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 62,
+      "question": "Which of the following is a system where the use of a state transition diagram is appropriate when the system is designed?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Electricity charge calculation system that calculates charges based on the amount of power usage from power meter readings."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Greenhouse control system that keeps the environment in a greenhouse optimal based on the data of an installed sensor."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Inventory control system that performs the collection and aggregation of inventory assets at the end of every month and at the time of settlement."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "System that measures the operational status of the system resources and creates a report."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 63,
+      "question": "Which of the following is an explanation of the digital divide?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It refers to an economic or social gap that occurs due to differences in abilities and opportunities to use PCs and communications."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It refers to communications and broadcast services that any citizen can access with standard charges, without any differences between regions."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It refers to the ability of citizens to participate directly in the policies of government and autonomous bodies by using the Internet."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It refers to the provision of all services in a single place for each event of the daily life of citizens or each field of corporate activity."
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 64,
+      "question": "Procurement is performed by using the comprehensive evaluation bidding method under the conditions shown below. When the bidding prices and technology points of Companies A to D are as shown in the table below, which of the following is the successful bidder?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Company A"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Company B"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Company C"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Company D"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": [
+        {
+          "type": "text",
+          "text": "[Conditions]"
+        },
+        {
+          "type": "text",
+          "text": "(1) The bidder with the highest comprehensive evaluation points obtained by summing up the price points and the technology points is the successful bidder. (2) The target price is 100,000 dollars. Any bids that exceed the target price are not evaluated. (3) The price points are calculated by the formula shown below. [1 − (Bidding price / Target price)] × 100"
+        },
+        {
+          "type": "text",
+          "text": "[Bidding price and technology points of Companies A to D]"
+        },
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "Company",
+            "Bidding price (1,000 dollars)",
+            "Technology points"
+          ],
+          "rows": [
+            [
+              "Company A",
+              "70",
+              "50"
+            ],
+            [
+              "Company B",
+              "80",
+              "65"
+            ],
+            [
+              "Company C",
+              "90",
+              "80"
+            ],
+            [
+              "Company D",
+              "110",
+              "100"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "question": "Which of the following is an explanation of green procurement (sustainable procurement)?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It refers to a certificate that enables commercial trading of green power that is generated from natural energy such as sunlight, biomass, wind power, and geothermal heat."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It refers to a mass promotion of environmental protection activities and fund raising from investors for the environmental protection"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It refers to a preferential purchase of products and services that exert a lower environmental burden."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It refers to international standards that employ labels to certify that a product contributes to environmental protection."
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 66,
+      "question": "Among the mechanisms that are utilized on the Internet, which of the following is an explanation of crowdfunding?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It refers to a company placing an order with a person who is judged to be qualified to outsource work to an unspecified number of people on the website through prior notification of business operations."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It refers to a web service for individuals that displays information on the account transactions of multiple financial institutions at once by a single authentication through prior registration of multiple account information."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It refers to payment from an advertiser to a website operator when a person who is browsing the website purchases a product from the EC site by using the link from the published advertisement."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It refers to raising money from an unspecified number of individuals who support a business project that is published on the website, and who expect to obtain products and rights in return."
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 67,
+      "question": "Which of the following is a characteristic of the maturity stage in the product life cycle?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Demand decreases and some companies start withdrawing. A company determines whether it can be a strong player in this stage and considers advancing into alternative markets."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Demand grows, and the product differentiation and segmentation of the market become evident. Competition intensifies, and it becomes important to add new models and reduce cost."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Demand is partial, and cultivation of new demand is the key to success or failure. It is necessary to persuade specific targets with conviction."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "The market begins to understand the value of a product. Both the product line and the channel must be expanded. Sales increase, but investment is also needed in this stage."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 68,
+      "question": "Which of the following is mostly tacit knowledge?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A list of countries and their capitals"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "An inventory of assets"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Contents of a washing machine manual"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "How to ride a bicycle"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 69,
+      "question": "Which of the following is an appropriate example of a core technology for the creation of competitive advantage?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It is a development technology that combines general components with the purpose of fast-track development and fast-track market introduction of products."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It is a device technology that employs the same CPU core as that of competitors and enhances the portability of software."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It is an idle reduction technology of an automobile engine that cannot be imitated by competitors."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It is an interface technology whose purpose is to create standard interfaces by forming an alliance and use them commonly."
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 70,
+      "question": "A product that is produced through four (4) processes of A, B, C, and D must be produced in a quantity of 1,000 units per month. The table below lists the manufacturing time per unit, number of machines owned, and monthly production capacity in hours per machine for each process.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "B"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "C"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "D"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": [
+        {
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "Process",
+            "Manufacturing time per unit (hours)",
+            "Number of machines owned (units)",
+            "Monthly production capacity (hours/machine)"
+          ],
+          "rows": [
+            [
+              "A",
+              "0.4",
+              "3",
+              "150"
+            ],
+            [
+              "B",
+              "0.3",
+              "2",
+              "160"
+            ],
+            [
+              "C",
+              "0.7",
+              "4",
+              "170"
+            ],
+            [
+              "D",
+              "1.2",
+              "7",
+              "180"
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "text": "Which of the following is a process that is lacking in capability?"
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "question": "Which of the following is an explanation of cryptocurrency mining that is enabled by block chain?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Making payments or settlements by using cryptocurrency in brick-and-mortar stores"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Obtaining capital gain by buying and selling cryptocurrency"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Obtaining cryptocurrency as a reward for participation in checking or record calculation of cryptocurrency transactions"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Transferring money to an individual or organization in cryptocurrency"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 72,
+      "question": "Which of the following is an explanation of a sharing economy?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It is a concept by which efficient management and operation of renewable energy and urban infrastructure are performed by using IT, which leads to an improvement in the quality of peoples’ lives and helps achieve continuous economic growth."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It is a concept by which the productivity of an entire economy increases as a result of utilizing IT, and the supply and demand gap is eliminated via the progress of SCM, which leads to sustainable growth free from inflation."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It is a mechanism by which sales both over-the-counter and through the Internet are combined in a business transaction, and the benefits of both are utilized and linked to expand overall sales."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It is a mechanism mainly between individuals by which the community function and other functions of social media are utilized to share, lend, or borrow unused assets owned by individuals."
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 73,
+      "question": "Which of the following is an appropriate explanation of digital signage?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A technology to embed identification information in data to prevent abuse"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "An economic or social gap among regions or individuals, arising from lack of opportunities and abilities to utilize information technology"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "An electronic billboard that displays information such as images and characters"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "An electronic signature that is used to ensure the validity of information"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 74,
+      "question": "Which of the following is an appropriate description of the constituent elements of IoT?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "They cover all items that can connect to the Internet or a closed network."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "They cover all tangible objects except humans and living things."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "They cover digital type devices, and do not cover analog type devices."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "They cover only devices that autonomously collect data and perform data analysis."
+        }
+      ],
+      "answer": "A",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 75,
+      "question": "Which of the following is a characteristic of OJT?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "A dedicated approach to education is possible outside of the workplace."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Because the boss or senior accosiates provide education in hands-on knowledge and technical skills by staying close to practical affairs, the required competency can be acquired."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Education that focuses on generalized knowledge and technology can be acquired."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Regardless of the ability of the boss or senior associates, occupational knowledge of a specific standard can be acquired."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 76,
+      "question": "To secure transparency in business administration, which of the following is a concept that supervises and monitors a company’s activities from the perspective of questions such as for whom the company runs its business, how top management is structured, and whether the organization has self-improvement capabilities?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Core competence"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Corporate governance"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Corporate identity"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Stakeholder analysis"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 77,
+      "question": "Which of the following is a description of the ABC analysis?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "It analyzes a region in more detail on the basis of various data (population, purchasing power, etc.) by dividing the region into a grid with multiple sections."
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "It arranges products in order of high sales or high gross profit, divides them into levels on the basis of the cumulative ratio, and then plans to increase the volume of product sales at high levels."
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "It classifies and aggregates multiple parts of the survey data by factor, and analyzes the sales capacity and status of purchasing the same products."
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "It repeatedly surveys the same panelist (respondent) many times. This data is used to understand regional trends or changes in the purchasers."
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 78,
+      "question": "There are several quality control tools that are used primarily for manufacturing and inspection departments. Which of the following is a graph where appropriate units or attributes for the data are set on the vertical and horizontal axes correspondingly and measured values are plotted accordingly?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "Control chart"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "Histogram"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "Pareto chart"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "Scatter diagram"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 79,
+      "question": "A company plans to provide a product with a fixed cost of $128,000, a variable cost per unit of $48, and a selling price per unit of $80. Which of the following is the point of sales (in dollars) to become break-even?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "240,000"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "320,000"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "480,000"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "560,000"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
+    {
+      "id": 80,
+      "question": "In developing new products that are expected to be employed by government agencies of WTO member countries, which of the following are the appropriate standards to be applied?",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "ANSI standards"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "FCC standards"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "IEEE standards"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "ISO standards"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": []
+    }
+  ]
+}

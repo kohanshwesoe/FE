@@ -1,0 +1,501 @@
+{
+  "version": 1,
+  "chapters": {
+    "assets/books/vol1_ch1.json": {
+      "1.1.1": [
+        {
+          "title": "History of Computers",
+          "youtubeUrl": "https://www.youtube.com/watch?v=K6RAtH5psSU"
+        }
+      ],
+      "1.1.2": [
+        {
+          "title": "Five Major Units of Computers",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.2.1": [
+        {
+          "title": "Data Representation",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.2.2": [
+        {
+          "title": "Radix and Radix Conversion",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.2.3.1": [
+        {
+          "title": "Character Data",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.2.3.2": [
+        {
+          "title": "Numeric Data",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.2.3.3": [
+        {
+          "title": "Error",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.2.3.4": [
+        {
+          "title": "Shift Operation",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.1": [
+        {
+          "title": "Configuration of CPU",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.2.1": [
+        {
+          "title": "Memory Devices",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.2.2": [
+        {
+          "title": "Components of Main Memory",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.2.3": [
+        {
+          "title": "Capacity Expansion of Main Memory",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.3.1": [
+        {
+          "title": "Types and Configuration of Instructions",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.3.2": [
+        {
+          "title": "Execution Sequence of Instructions",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.3.3": [
+        {
+          "title": "Addressing Mode",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.3.4": [
+        {
+          "title": "Interrupt",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.4.1": [
+        {
+          "title": "Logic Circuit",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.4.2": [
+        {
+          "title": "Arithmetic Operation Circuit",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.5.1": [
+        {
+          "title": "High Speed Memory Access",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.3.5.2": [
+        {
+          "title": "Speeding-up of Processor",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.4.1": [
+        {
+          "title": "Magnetic Disk",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.4.1.1": [
+        {
+          "title": "Storage Capacity of Magnetic Disk Drive",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.4.1.2": [
+        {
+          "title": "Recording Area in Magnetic Disk Drive",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.4.1.3": [
+        {
+          "title": "Average Access Time of Magnetic Disk Drive",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.4.2": [
+        {
+          "title": "Optical Disc",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.4.3": [
+        {
+          "title": "Semiconductor Memory",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.4.4": [
+        {
+          "title": "Other Auxiliary Storage Media and Drives",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.1.1": [
+        {
+          "title": "Devices for Entering Characters and Numbers by Using Signals",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.1.2": [
+        {
+          "title": "Device for Reading Data Written on Paper",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.1.3": [
+        {
+          "title": "Pointing Device",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.1.4": [
+        {
+          "title": "Other Input Devices",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.2.1": [
+        {
+          "title": "Display",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.2.2": [
+        {
+          "title": "Printer",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.2.3": [
+        {
+          "title": "Other Output Devices",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.3": [
+        {
+          "title": "Other Input/Output Units",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.4": [
+        {
+          "title": "Input/Output Control Methods",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.5.1": [
+        {
+          "title": "Classification of Input/Output Interfaces",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.5.2": [
+        {
+          "title": "Types of Input/Output Interfaces and their Characteristics",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ],
+      "1.5.5.3": [
+        {
+          "title": "Device Driver",
+          "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+        }
+      ]
+    },
+  "assets/books/vol1_ch2.json": {
+  "2.1.1": [
+    {
+      "title": "Non-interactive and Interactive Processing Systems",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.1.2.1": [
+    {
+      "title": "Batch Processing System Explained",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.1.2.2": [
+    {
+      "title": "Real-time Processing System Explained",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.1.3": [
+    {
+      "title": "Centralized and Distributed Processing Systems",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.1.3.1": [
+    {
+      "title": "Classification of Distributed Processing Systems",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.1.3.2": [
+    {
+      "title": "Parallel Processing System Explained",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.2.1": [
+    {
+      "title": "Series System, Simplex and Tandem Systems",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.2.2": [
+    {
+      "title": "Parallel System, Duplex and Dual Systems",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.2.3": [
+    {
+      "title": "Multiplexing System, Fault Tolerance and RAID",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.3.1.1": [
+    {
+      "title": "Evaluation of Overall System Performance",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.3.1.2": [
+    {
+      "title": "CPU Performance, MIPS and FLOPS Explained",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.3.1.3": [
+    {
+      "title": "Benchmarking and Performance Measurement Techniques",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.3.2.1": [
+    {
+      "title": "Fault Tolerance, Fault Avoidance and Fail-Safe Systems",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.3.2.2": [
+    {
+      "title": "RASIS, MTBF, MTTR and Availability Explained",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.3.2.3": [
+    {
+      "title": "System Availability, Failure Rate and Bathtub Curve",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.3.3": [
+    {
+      "title": "Total Cost of Ownership and Cost Efficiency",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.4.1": [
+    {
+      "title": "Human Interface, Usability and GUI",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.4.2.1": [
+    {
+      "title": "Screen Design, Form Design and Input Checks",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.4.2.2": [
+    {
+      "title": "Code Design and Check Digit Explained",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.4.2.3": [
+    {
+      "title": "Human Interface Techniques and Universal Design",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.4.2.4": [
+    {
+      "title": "Usability Evaluation Techniques",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.5.1.1": [
+    {
+      "title": "Multimedia, Hypermedia and Streaming Explained",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.5.1.2": [
+    {
+      "title": "Sound Processing, PCM and Audio Formats",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.5.1.3": [
+    {
+      "title": "Still Image Processing and Image File Formats",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.5.1.4": [
+    {
+      "title": "Moving Image Processing and Video Formats",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.5.1.5": [
+    {
+      "title": "Lossless and Lossy Compression Explained",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ],
+  "2.5.2": [
+    {
+      "title": "Computer Graphics, Multimedia Applications, VR and AR",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+  "assets/books/vol1_ch3.json": {
+  "3.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+"assets/books/vol1_ch4.json": {
+  "4.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+"assets/books/vol1_ch5.json": {
+  "5.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+"assets/books/vol1_ch6.json": {
+  "6.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+"assets/books/vol1_ch7.json": {
+  "7.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+"assets/books/vol2_ch1.json": {
+  "1.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+"assets/books/vol2_ch2.json": {
+  "2.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+"assets/books/vol2_ch3.json": {
+  "3.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+"assets/books/vol2_ch4.json": {
+  "4.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+"assets/books/vol2_ch5.json": {
+  "5.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+"assets/books/vol2_ch6.json": {
+  "6.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+},
+"assets/books/vol2_ch7.json": {
+  "7.1.1": [
+    {
+      "title": "Explainer Video",
+      "youtubeUrl": "https://www.youtube.com/watch?v=YOUR_VIDEO_ID"
+    }
+  ]
+}
+  }
+}

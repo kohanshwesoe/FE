@@ -1,0 +1,81 @@
+{
+  "tabBar": {
+    "chapter": "Chapter",
+    "outline": "Outline",
+    "reading": "Reading",
+    "search": "Search"
+  },
+  "chapter": {
+    "explorePrompt": "What shall we explore today?"
+  },
+  "outline": {
+    "noChapterSelected": "No chapter selected.",
+    "loadErrorPrefix": "Failed to load "
+  },
+  "search": {
+    "hint": "Search all chapters...",
+    "hintQuestions": "Search all questions...",
+    "clearTooltip": "Clear search",
+    "loading": "Preparing search index...",
+    "indexErrorPrefix": "Unable to load the search index.\n",
+    "retry": "Try again",
+    "emptyPromptPrefix": "Type to search across all ",
+    "emptyPromptSuffix": " chapters.",
+    "emptyPromptQuestionsPrefix": "Type to search across all ",
+    "emptyPromptQuestionsSuffix": " questions.",
+    "noMatchesPrefix": "No matches for \"",
+    "noMatchesSuffix": "\".",
+    "matchSingular": "match",
+    "matchPlural": "matches",
+    "across": "across",
+    "chapterSingular": "chapter",
+    "chapterPlural": "chapters",
+    "questionSingular": "question",
+    "questionPlural": "questions",
+    "found": "found",
+    "chaptersTab": "Chapters",
+    "questionsTab": "Questions",
+    "noQuestionsAvailable": "No questions available yet.",
+    "close": "Close",
+    "optionsPreview": "Answer choices",
+    "cancel": "Cancel",
+    "practise": "Practise"
+  },
+  "reader": {
+    "gotIt": "Got it",
+    "review": "Review",
+    "previous": "PREV",
+    "next": "NEXT",
+    "highlightPrefix": "Highlight: ",
+    "loadErrorPrefix": "Could not load chapter: ",
+    "noReadableSections": "No readable sections.",
+    "watchVideo": "Watch",
+    "chapterCompleteTitle": "Chapter complete!",
+    "chapterCompleteMessage": "You marked every section in this chapter as Got it. Great work!",
+    "chapterCompleteDone": "Continue"
+  },
+  "review": {
+    "title": "Quick Review",
+    "emptyMessage": "No items in this review queue.",
+    "autoOn": "Auto-advance: On",
+    "autoOff": "Auto-advance: Off",
+    "openReader": "Home",
+    "gotIt": "Got it",
+    "again": "Review",
+    "previous": "PREV",
+    "next": "NEXT",
+    "finish": "FINISH",
+    "done": "Done",
+    "mascotGotIt": "Nice work! You understand this one.",
+    "mascotAgain": "Take your time. You can revisit this.",
+    "mascotNone": "One section at a time. You’ve got this!",
+    "summaryTitle": "Session Summary",
+    "summaryAllGotIt": "Amazing work! You understood every section.",
+    "summaryAllAgain": "Keep going! Every review brings you closer.",
+    "summaryMixed": "Great effort! Every step forward counts.",
+    "updatedPrefix": "Updated ",
+    "itemSingular": " item",
+    "itemPlural": " items",
+    "contentUnavailable": "Section content unavailable."
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "ROOT": {
+    "title": "Chapter 3: Software",
+    "text": "",
+    "children": [
+      "3.1",
+      "3.2",
+      "3.3",
+      "3.4"
+    ]
+  },
+  "3.1": {
+    "title": "1 Classification of Software",
+    "text": "",
+    "children": [
+      "3.1.1",
+      "3.1.2"
+    ]
+  },
+  "3.1.1": {
+    "title": "1-1 Systematic Classification of Software",
+    "text": "<strong>System Software vs. Application Software</strong><br>Hardware စွမ်းဆောင်ရည်ကို ထိရောက်စွာ အသုံးချစေသည့် <strong>system software</strong> (hardware ကို အဓိကထားသည်) နှင့် အသုံးပြုသူ၏ ရည်ရွယ်ချက်အလိုက် လုပ်ဆောင်ချက်များ ပေးစွမ်းသည့် <strong>application software</strong> (လူကို အဓိကထားသည်) ဟူ၍ အဓိက ခွဲခြားနိုင်ပြီး hardware အရင်းအမြစ်များကို စီမံခန့်ခွဲပြီး ကွန်ပျူတာကို ထိန်းချုပ်သည့် <strong>OS (Operating System)</strong> ကို အဓိပ္ပာယ်ဖွင့်ဆိုချက်အရ broadly defined OS နှင့် narrowly defined OS ဟူ၍ ခွဲခြားနိုင်ပါတယ်။<br><br><strong>Control Program, Service Program, Language Processor &amp; Middleware</strong><br>Narrowly defined OS ဖြစ်ပြီး <strong>kernel</strong> ကို အခြေခံကာ user mode နှင့် kernel (supervisor) mode အကြား ပြောင်းလဲလျက် memory/process စီမံသည့် <strong>microkernel</strong> နှင့် I/O/file စီမံမှုများစွာ ပါဝင်သော <strong>monolithic kernel</strong> ရှိကာ ပါဝါဖွင့်ချိန် IPL ဖြင့် boot လုပ်ရန် bootstrap/bootloader (ROM၊ flash bootloader၊ multiboot၊ network boot) အသုံးပြုသည့် <strong>control program</strong>၊ archiver သို့မဟုတ် disk defragmentation ကဲ့သို့ ပုံမှန်အထောက်အကူပြု <strong>service (utility) program</strong>၊ source program ကို machine language (object program) အဖြစ် ဘာသာပြန်ပေးသည့် compiler စသော <strong>language processor</strong> (linkage editor ဖြင့် load module တည်ဆောက်ရသည်) နှင့် OS နှင့် application ကြားတွင် ဘုံအခြေခံလုပ်ဆောင်ချက်များ ပေးစွမ်းသော <strong>middleware</strong> (DBMS၊ TP monitor၊ shell/redirect၊ API/Web API၊ source/object/load/DLL library၊ JavaBeans/ActiveX/CORBA componentware၊ development framework) တို့ ပါဝင်ပါတယ်။<br><br><strong>Application Software &amp; OS Examples</strong><br>တစ်ဦးချင်း/ကုမ္ပဏီသီးသန့် လိုအပ်ချက်အတွက် သီးသန့်ဖန်တီးသော <strong>individual application software</strong> နှင့် ဘုံလုပ်ငန်းများအတွက် သုံးကာ လိုအပ်သလို ပြင်ဆင်နိုင်သော (customization) <strong>common application software</strong> (word processing — fixed-width/proportional/bitmap/outline font၊ tab၊ macro၊ merge print၊ line breaking rule —၊ spreadsheet၊ plug-in/extension/add-in၊ database၊ DTP — PDL၊ WYSIWYG —၊ graphics၊ presentation — lumens —၊ groupware) တို့ ပါဝင်ပြီး OS ဥပမာများအနေဖြင့် <strong>MVS/z/OS</strong>၊ <strong>Windows</strong>၊ <strong>UNIX</strong>၊ <strong>Linux</strong>၊ <strong>Mac OS</strong> နှင့် hard real-time အတွက် သုံးသော <strong>Windows CE</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.1.2": {
+    "title": "1-2 Classification by Software License",
+    "text": "<strong>License Types, Freeware/Shareware/PDS &amp; OSS</strong><br>Software အသုံးပြုရာတွင် လိုက်နာရမည့် ခွင့်ပြုချက်၊ တားမြစ်ချက်နှင့် အခြေအနေများကို ဖော်ပြသော စာရွက်စာတမ်းမှာ <strong>software license</strong> ဖြစ်ပြီး စီးပွားဖြစ်ရောင်းချသော <strong>packaged software</strong>၊ ကွန်ရက်မှ အခမဲ့ ဖြန့်ဝေသော်လည်း copyright ကြောင့် ပြင်ဆင်/ပြန်လည်ဖြန့်ဝေမှု ကန့်သတ်ချက်ရှိနိုင်သော <strong>freeware</strong>၊ စမ်းသပ်ကာလ အခမဲ့သုံးပြီး ဆက်သုံးလိုပါက အခကြေးငွေ ပေးရသော <strong>shareware</strong>၊ မူလအားဖြင့် copyright စွန့်လွှတ်ထားသော <strong>PDS (Public Domain Software)</strong> နှင့် OSI/OSD စံအရ source code ရယူနိုင်မှု၊ ပြင်ဆင်/ပြန်လည်ဖြန့်ဝေခွင့် စသော အချက် ၁၀ ချက်နှင့် ကိုက်ညီသော <strong>OSS (Open Source Software)</strong> (ဥပမာ <strong>Linux</strong>၊ BSD-family ဖြစ်သော <strong>FreeBSD / NetBSD / OpenBSD</strong>၊ <strong>IRIX</strong>၊ <strong>Apache HTTP Server</strong>၊ <strong>BIND</strong>၊ <strong>sendmail</strong>၊ <strong>Firefox</strong>၊ <strong>Chrome</strong>၊ <strong>MySQL</strong>၊ <strong>PostgreSQL</strong>၊ <strong>PHP / Perl / Python / Ruby</strong>၊ <strong>CPAN / PEAR / jQuery</strong> နှင့် <strong>LAMP / LAPP</strong>) တို့ ပါဝင်ပါတယ်။<br><br><strong>OSS Licenses &amp; Usage Precautions</strong><br>ပြန်လည်ထုတ်ဝေခြင်း/ပြင်ဆင်ခြင်းကို ခွင့်ပြုပြီး derivative work များတွင်လည်း တူညီသော license ထည့်သွင်းရသည့် <strong>copyleft</strong> အခြေခံ <strong>GPL / LGPL</strong> (FSF) နှင့် <strong>MPL</strong>၊ copyright နှင့် disclaimer ထည့်သွင်းပါက လွတ်လပ်စွာ အသုံးပြု/ပြင်ဆင်နိုင်ပြီး အခြေအနေအရ source code မထုတ်ပြန်ဘဲ ပြန်လည်ဖြန့်ဝေခွင့် ရှိနိုင်သော <strong>BSDL</strong>၊ BSD ပုံစံ ဖြစ်ပြီး ဗားရှင်းအလိုက် GPL နှင့် တွဲဖက်သုံးနိုင်သော <strong>Apache license</strong> (ဥပမာ Tomcat) တို့အပြင် <strong>dual license</strong> လည်း ရှိကာ OSS သုံးစွဲရာတွင် ယုံကြည်စိတ်ချရမှု/လုံခြုံရေး အာမခံချက် အမြဲမရှိခြင်း၊ အမြဲအခမဲ့ မဖြစ်နိုင်ခြင်းနှင့် ပြင်ဆင်ပြီး ပြန်မဖြန့်ဝေပါက ပြင်ဆင်သည့် source code ကို ထုတ်ပြန်ရန် မလိုအပ်ခြင်း စသည်တို့ကို သတိပြုရပါတယ်။",
+    "children": []
+  },
+  "3.2": {
+    "title": "2 OS (Operating System)",
+    "text": "",
+    "children": [
+      "3.2.1",
+      "3.2.2"
+    ]
+  },
+  "3.2.1": {
+    "title": "2-1 Functions and Configurations of OS",
+    "text": "<strong>Main Aims of OS</strong><br>OS အသုံးပြုခြင်း၏ အဓိကရည်ရွယ်ချက် ၃ ခုမှာ (1) <strong>effective use of resources</strong> (hardware၊ software နှင့် human resource များကို ထိရောက်စွာ သုံးစွဲခြင်းဖြစ်ပြီး <strong>multiprogramming</strong> ဖြင့် throughput တိုးစေပြီး response time တိုစေသည်)၊ (2) <strong>RASIS improvement</strong> (fault ဖြစ်စေသော instruction ကို ပြန်လည်စမ်းသပ်ခြင်းဖြင့် MTBF တိုးစေပြီး fault အခြေအနေ မှတ်တမ်းတင်ခြင်းဖြင့် MTTR လျှော့ချခြင်း) နှင့် (3) <strong>providing usability</strong> (အသုံးပြုသူ၏ ဝန်ထုပ်ဝန်ပိုး လျှော့ချရန် operability မြှင့်တင်ခြင်းနှင့် <strong>serial processing</strong> ဖြင့် operator ၏ လက်ဖြင့် ထပ်ခါတလဲလဲ လုပ်ဆောင်ရမှုကို လျှော့ချခြင်း) တို့ ဖြစ်ပါတယ်။<br><br><strong>OS Management Functions</strong><br>အဆိုပါ ရည်ရွယ်ချက်များ ပြည့်မီစေရန် <strong>job management</strong> (user ရှုထောင့်မှ အလုပ်များ လည်ပတ်မှု စီမံခန့်ခွဲခြင်း)၊ <strong>task management</strong> (machine ရှုထောင့်မှ task များ လည်ပတ်မှု စီမံခန့်ခွဲခြင်း)၊ <strong>memory management</strong> (memory နေရာ ထိရောက်စွာ သုံးစွဲခြင်း)၊ <strong>data management</strong> (auxiliary storage ရှိ data ရယူမှု စီမံခြင်း)၊ <strong>input/output management</strong> (I/O device များ ရယူမှု စီမံခြင်း)၊ <strong>network management</strong> (network ထိန်းချုပ်မှု စီမံခြင်း)၊ <strong>operations management</strong> (လုပ်ငန်းလည်ပတ်မှု ရိုးရှင်း/ပြောင်းလွယ်ပြင်လွယ်ရှိမှု စီမံခြင်း)၊ <strong>user management</strong> (user အချက်အလက်နှင့် ထိန်းချုပ်မှုများ စီမံခြင်း)၊ <strong>security management</strong> (လုံခြုံရေး အချက်အလက်နှင့် ထိန်းချုပ်မှုများ စီမံခြင်း) နှင့် <strong>fault management</strong> (fault ရှာဖွေခြင်း၊ မှတ်တမ်းတင်ခြင်းနှင့် ကိုင်တွယ်ဖြေရှင်းခြင်း) ဟူသော စီမံခန့်ခွဲမှုလုပ်ဆောင်ချက်များ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.2.2": {
+    "title": "2-2 Management Functions of OS",
+    "text": "",
+    "children": [
+      "3.2.2.1",
+      "3.2.2.2",
+      "3.2.2.3",
+      "3.2.2.4"
+    ]
+  },
+  "3.2.2.1": {
+    "title": "2-2-1 Job Management",
+    "text": "<strong>Job Execution Procedure</strong><br>User ရှုထောင့်မှ လုပ်ငန်းယူနစ်ဖြစ်သော <strong>job</strong> (ခွဲခြားထားသော အလုပ်တစ်ခုဖြစ်သည့် <strong>job step</strong> များ စုပေါင်းထားခြင်း) ကို စီမံခန့်ခွဲခြင်းဖြစ်ပြီး (1) user က JCL ဖြင့် terminal စသည်မှ job ထည့်သွင်းရာ <strong>reader</strong> က ဖတ်ယူ၍ <strong>input spool</strong> တွင် ယာယီသိမ်းဆည်းခြင်း၊ (2) input spool မှ job ကို ရွေးချယ်၍ <strong>initiator</strong> က resource ခွဲဝေခြင်းစသော ပြင်ဆင်မှုပြုလုပ်ပြီး CPU တွင် execute လုပ်ခြင်း၊ (3) ပြီးစီးချိန် <strong>terminator</strong> က resource ပြန်လွှတ်ခြင်းစသော နောက်ဆက်တွဲလုပ်ငန်းလုပ်ပြီး ရလဒ်များကို <strong>output spool</strong> တွင် သိမ်းဆည်းခြင်း၊ (4) <strong>writer</strong> က output spool မှ ရလဒ်ကို printer စသော output device သို့ ပို့ပေးခြင်း ဟူသော အဆင့်များဖြင့် လည်ပတ်ပါတယ်။<br><br><strong>Spooling, Job Scheduler &amp; Master Scheduler</strong><br>Main memory နှင့် speed နှေးသော I/O device ကြား high-speed auxiliary storage (spool) မှတစ်ဆင့် data ပို့လွှတ်၍ CPU ကို စောင့်ဆိုင်းချိန်မှ ကင်းလွတ်စေပြီး throughput မြှင့်တင်ပေးသော <strong>spooling</strong> (memory buffer ဖြင့် speed မတူသော device များကြား data ပို့ခြင်းကို <strong>buffering</strong> ဟု ယေဘုယျခေါ်သည်)၊ စောင့်ဆိုင်းနေသော job များကို ရွေးချယ်၍ အလိုအလျောက် execute လုပ်ပေးသည့် <strong>job scheduler</strong> (<strong>priority scheduling</strong> — interactive ကို ဦးစားပေးနိုင်သော်လည်း CPU-bound job ကြောင့် CPU ကို လွှမ်းမိုးခံရနိုင်သည် —၊ <strong>time slice</strong> — သတ်မှတ်အချိန်ပိုင်းဖြင့် အတင်းအကျပ် ပြောင်းလဲလည်ပတ်စေခြင်း —၊ <strong>FCFS / FIFO</strong> — ရောက်ရှိသည့်အစဉ်အတိုင်း လုပ်ဆောင်ခြင်း —) နှင့် user နှင့် computer ကြား interface (JCL နှင့် message များ ပို့ဆောင်ခြင်း) ကို စီမံသော <strong>master scheduler</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.2.2.2": {
+    "title": "2-2-2 Task Management",
+    "text": "<strong>Task Execution &amp; State Transitions</strong><br>Machine ရှုထောင့်မှ လုပ်ငန်းယူနစ်ဖြစ်သော <strong>task (process)</strong> များကို <strong>multitasking</strong> (<strong>multiprogramming</strong> ကို အကောင်အထည်ဖော်ခြင်း) ဖြင့် CPU အလဟဿ မဖြစ်စေဘဲ ခွဲဝေလည်ပတ်စေခြင်းဖြစ်ပြီး task generation မှ <strong>ready state</strong> (CPU မှလွဲ၍ အခြား resource များ ခွဲဝေပြီး execute လုပ်ရန် အသင့်ဖြစ်ခြင်း)၊ <strong>running state</strong> (CPU ခွဲဝေရရှိပြီး လည်ပတ်နေခြင်း)၊ <strong>waiting state</strong> (I/O စသော resource တောင်းဆို၍ ရရှိချိန်အထိ ရပ်နားစောင့်ဆိုင်းနေခြင်း — SVC interrupt ဖြင့် ဝင်ရောက်ပြီး I/O ပြီးချိန် I/O interrupt ဖြင့် ready state သို့ ပြန်သွားသည်) နှင့် task termination တို့အကြား interrupt များဖြင့် ကူးပြောင်းကာ priority ပိုမြင့်သော task ရောက်လာခြင်း သို့မဟုတ် time quantum ကုန်ဆုံးခြင်းတို့တွင် ready state သို့ ပြန်လည်ပို့ဆောင်ပါတယ်။<br><br><strong>Dispatcher, Task Scheduling, Semaphore &amp; Threads</strong><br>Ready state ရှိ task များမှ execute လုပ်မည့် task ကို ရွေးချယ်ပေးသော <strong>dispatcher</strong> တွင် OS ထိန်းချုပ်မှုအောက်တွင် လည်ပတ်နေသော task ကို ယာယီရပ်နားနိုင်သည့် <strong>preemptive</strong> (<strong>priority scheduling</strong> — static priority နှင့် ကြာရှည်စောင့်ဆိုင်းနေသော low-priority task ၏ <strong>starvation</strong> ကို ကာကွယ်ရန် priority ကို တဖြည်းဖြည်း မြှင့်တင်ပေးသည့် <strong>aging</strong> ပါဝင်သော dynamic priority ဟူသော event-driven နည်းများ၊ မျှော်မှန်း processing time တိုသော task ကို ဦးစားပေးသည့် <strong>shortest processing time first</strong>၊ queue အစဉ်လိုက် time quantum သတ်မှတ်ချိန်အလိုက် ခွဲဝေသည့် time slice နည်း ဖြစ်သော <strong>round robin</strong>) နှင့် OS က အတင်းအကျပ် ရပ်နားခြင်း မပြုသည့် <strong>non-preemptive</strong> (<strong>first-come first-served</strong>) တို့ ပါဝင်ပြီး၊ shared resource များကို exclusive control ဖြင့် ထိန်းညှိရန် resource တောင်းဆိုချိန် (variable &gt; 0 ဖြစ်ပါက 1 နှုတ်၍ ရယူပြီး 0 ဖြစ်ပါက စောင့်ဆိုင်းစေသည့်) <strong>P operation</strong> နှင့် ပြန်လွှတ်ချိန် (စောင့်ဆိုင်းနေသော task ရှိပါက ခွဲဝေပေးပြီး variable တွင် 1 ပေါင်းထည့်သည့်) <strong>V operation</strong> တို့ကို အသုံးပြုသည့် <strong>semaphore</strong> (တစ်ခုတည်းသော resource အတွက် 0 သို့မဟုတ် 1 သာ ရှိနိုင်သော <strong>binary semaphore</strong>) နှင့် CPU resource သာ သီးခြားခွဲဝေရရှိပြီး ကျန် resource များကို မူလ task ၏ အတိုင်း မျှဝေသုံးစွဲသော lightweight process ဖြစ်သည့် <strong>thread</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.2.2.3": {
+    "title": "2-2-3 Memory Management",
+    "text": "<strong>Real Memory Management (Partitioning, Overlay, Swapping &amp; Memory Pool)</strong><br>Main memory နေရာကို ထိရောက်စွာ အသုံးပြုရန် <strong>real memory management</strong> တွင် memory ကို ပုံသေအရွယ်အစား ပိုင်းခြား၍ လိုအပ်ချိန် auxiliary storage မှ <strong>roll-in</strong> နှင့် မလိုအပ်ချိန် <strong>roll-out</strong> ပြုလုပ်သော <strong>fixed partitioning method</strong> (program တစ်ခုတည်းသုံး၍ ထိန်းချုပ်ရလွယ်သော်လည်း အသုံးမပြုသော နေရာများသော <strong>single fixed partitioning</strong> နှင့် program များစွာ သိမ်းဆည်းနိုင်သော်လည်း partition ထက် ကြီးသော program ကို မထည့်သွင်းနိုင်သော <strong>multiple fixed partitioning</strong>)၊ program လိုအပ်သည့် ပမာဏအတိုင်း ပိုင်းခြားသော်လည်း ပြီးစီးချိန် သေးငယ်သော နေရာလွတ်များ ကျန်ရစ်သည့် <strong>fragmentation</strong> ဖြစ်ပေါ်နိုင်ပြီး ၎င်းကို စုစည်းပေးသည့် <strong>garbage collection (memory compaction)</strong> ဖြင့် <strong>memory leak</strong> ဖြစ်နိုင်ခြေကိုလည်း လျှော့ချပေးနိုင်သော <strong>variable partitioning method</strong>၊ memory block များကို ကြိုတင်သိမ်းဆည်း ခွဲဝေသည့် fixed-length / variable-length <strong>memory pool</strong>၊ main memory ထက် ကြီးသော program ကို တစ်ပြိုင်နက် မလည်ပတ်သည့် segment များအဖြစ် ခွဲ၍ auxiliary storage နှင့် အပြန်အလှန် ကူးပြောင်းသည့် <strong>overlay (segment) method</strong> နှင့် priority မြင့်သော process လုပ်ဆောင်ရန် လက်ရှိ program ကို auxiliary storage သို့ <strong>swap-out</strong> လုပ်ပြီး ပြန်လည်ရယူသည့် <strong>swap-in</strong> (အကြိမ်များပါက overhead များ၍ ထိရောက်မှု ကျဆင်းသည်) ဟူသော <strong>swapping</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Virtual Memory Management, Address Conversion &amp; Page Replacement</strong><br>Main memory ထက် ကြီးမားသော logical (virtual) memory space ကို ဖန်တီး၍ လိုအပ်သော အပိုင်းကို main memory သို့ load လုပ်ကာ လည်ပတ်စေသော <strong>virtual memory management</strong> တွင် fixed-size <strong>page</strong> များဖြင့် စီမံ၍ <strong>page-in / page-out</strong> လုပ်သည့် <strong>paging</strong>၊ အဓိပ္ပာယ်ရှိသော <strong>segment</strong> များဖြင့် စီမံသည့် <strong>segment</strong> နှင့် page များကို segment အဖြစ် စုစည်းစီမံသည့် <strong>paged segment</strong> တို့ ရှိပြီး virtual (logical) address မှ physical address သို့ ပြောင်းလဲခြင်းကို <strong>DAT (Dynamic Address Translator)</strong> hardware က segment address table (base address method) သို့မဟုတ် <strong>page address table</strong> (page number + displacement within page) ကို ကိုးကား၍ လုပ်ဆောင်ကာ main memory တွင် မရှိသော page ကို ညွှန်းဆိုမိပါက <strong>page fault</strong> interrupt ဖြစ်ပေါ်ပြီး page fault များလွန်းပါက <strong>thrashing</strong> ဖြစ်ပေါ်နိုင်သဖြင့် referral ဖြစ်နိုင်ခြေ နည်းသော page ကို ရွေးချယ်၍ page-out လုပ်ရန် <strong>FIFO</strong> (အကြာဆုံး ရှိနေသော page)၊ <strong>LRU</strong> (နောက်ဆုံး ညွှန်းဆိုပြီး အချိန်အကြာဆုံး ဖြစ်သော page) နှင့် <strong>LFU</strong> (အနည်းဆုံး ညွှန်းဆိုခံရသော page) ဟူသော <strong>page replacement algorithm</strong> များကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "3.2.2.4": {
+    "title": "2-2-4 Other Management Functions",
+    "text": "<strong>Data, I/O, Network &amp; Operations Management</strong><br>Auxiliary storage ရှိ data ကို ရုပ်ပိုင်းဆိုင်ရာ အသေးစိတ်ကို သိစရာမလိုဘဲ file organization format နှင့် access method များဖြင့် ရယူသုံးစွဲစေသော <strong>data management</strong>၊ SVC interrupt ဖြင့် I/O တောင်းဆိုမှုကို လက်ခံ၍ (ဥပမာ channel control တွင် channel program ပို့ခြင်း) device driver စသည်ဖြင့် ထိန်းချုပ်ကာ ပြီးစီးချိန် I/O interrupt ဖြင့် အကြောင်းကြားသော <strong>input/output management</strong>၊ LAN/WAN ချိတ်ဆက်မှု၊ OSI/TCP/IP စသော <strong>protocol control</strong> နှင့် data transaction အစဉ်အလိုက် စီမံသည့် <strong>message control</strong> ကို လုပ်ဆောင်သော <strong>network management</strong> နှင့် system startup (OS initialization) မှ shutdown အထိ လည်ပတ်မှုအခြေအနေ၊ operation scheduling နှင့် resource/billing မှတ်တမ်းများကို စီမံခန့်ခွဲသော <strong>operations management</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>User, Security &amp; Fault Management</strong><br>User ID ထုတ်ပေးခြင်း၊ <strong>profile function</strong> နှင့် <strong>account management</strong> (system/file access/terminal rights များ သတ်မှတ်/ပြောင်းလဲ/ဖျက်သိမ်းခြင်း — administrator/root <strong>superuser</strong>၊ general user နှင့် temporary <strong>guest</strong> အပြင် <strong>LDAP</strong> အသုံးပြုသော <strong>directory service</strong> ဖြင့် မျှဝေခြင်း) တို့ ပါဝင်သော <strong>user management</strong>၊ confidentiality၊ integrity နှင့် availability ကို ထိန်းသိမ်းရန် access control၊ encryption၊ intrusion ရှာဖွေ/တားဆီးမှုများနှင့် accountability အတွက် <strong>logging</strong> နှင့် <strong>audit</strong> ကို အသုံးပြုသော <strong>security management</strong> နှင့် hardware/software fault များကို စောင့်ကြည့်၍ သက်ဆိုင်ရာ အပိုင်းကို ခွဲထုတ်ပြန်လည်တည်ဆောက်ခြင်း သို့မဟုတ် restart လုပ်ခြင်းနှင့် fault မှတ်တမ်းများဖြင့် <strong>MTTR</strong> လျှော့ချပေးသော <strong>fault management</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.3": {
+    "title": "3 Programming Languages and Language Processors",
+    "text": "",
+    "children": [
+      "3.3.1",
+      "3.3.2",
+      "3.3.3"
+    ]
+  },
+  "3.3.1": {
+    "title": "3-1 Classification of Programming Languages",
+    "text": "<strong>Low-Level vs. High-Level Languages</strong><br>ကွန်ပျူတာသည် 0 နှင့် 1 ကိုသာ နားလည်သဖြင့် အစောပိုင်းတွင် 0 နှင့် 1 ပေါင်းစပ်ထားသော <strong>machine language</strong> ကို သုံးခဲ့ပြီး လူများရေးသားရလွယ်ကူစေရန် 0/1 ပေါင်းစပ်မှုများကို symbol များဖြင့် ကိုယ်စားပြုသော <strong>assembly (symbolic) language</strong> ပေါ်ပေါက်လာခဲ့ရာ ၎င်းတို့နှစ်မျိုးကို hardware အသေးစိတ် နားလည်ရန်လိုအပ်သော <strong>low-level languages</strong> ဟု ခေါ်ပြီး လူ၏ တွေးခေါ်မှုပုံစံအတိုင်း အလွယ်တကူ ရေးသားနိုင်ရန် တီထွင်ထားသော ဘာသာရပ်များကို <strong>high-level languages</strong> ဟု ခေါ်ပါတယ်။<br><br><strong>Classification of High-Level Languages</strong><br>လုပ်ဆောင်ချက်/အယ်လ်ဂိုရစ်သမ် အဆင့်ဆင့်ကို ဖော်ပြသော <strong>procedural language</strong>၊ input data ကို function များဖြင့် ပြုပြင်၍ output data ရယူသည့် <strong>functional language</strong>၊ ပြဿနာ၏ ဆက်နွယ်မှုနှင့် အခြေအနေများကို logical expression များဖြင့် ဖော်ပြဖြေရှင်းသော <strong>logic language</strong>၊ data နှင့် procedure များကို ပေါင်းစည်းထားသော object ယူနစ်များဖြင့် ဖော်ပြသည့် <strong>object-oriented language</strong> နှင့် ရိုးရှင်းသော program (script) များကို ရေးသားဖော်ပြသည့် <strong>script language</strong> ဟူ၍ ခွဲခြားထားပါတယ်။",
+    "children": [
+      "3.3.1.1",
+      "3.3.1.2",
+      "3.3.1.3",
+      "3.3.1.4",
+      "3.3.1.5"
+    ]
+  },
+  "3.3.1.1": {
+    "title": "3-1-1 Assembly Language",
+    "text": "<strong>Assembly Language &amp; CASL II</strong><br>Assembly language သည် machine language နှင့် အနီးစပ်ဆုံး ဘာသာရပ်ဖြစ်ပြီး assembly instruction တစ်ခုသည် machine instruction တစ်ခုနှင့် ကိုက်ညီကာ ကွန်ပျူတာပေါ်မူတည်၍ ဖွဲ့စည်းပုံနှင့် သဒ္ဒါ ကွဲပြားပါတယ်။<br>Fundamental Information Technology Engineer Examination တွင် အသုံးပြုပြီး COMET II virtual computer ပေါ်တွင် လည်ပတ်သော assembly language ကို <strong>CASL II</strong> ဟု ခေါ်ပါတယ်။",
+    "children": []
+  },
+  "3.3.1.2": {
+    "title": "3-1-2 Procedural Language",
+    "text": "<strong>Procedural Languages &amp; Compilation/Interpretation</strong><br>Procedure ကို အခြေခံယူနစ်အဖြစ် အသုံးပြု၍ algorithm များကို ဖော်ပြသော ဘာသာရပ်များဖြစ်ပြီး source program တစ်ခုလုံးကို မလည်ပတ်မီ object program (machine language) အဖြစ် ဘာသာပြန်သည့် <strong>compilation</strong> နည်းကို အများဆုံး အသုံးပြုပါတယ်။<br><br><strong>Typical Procedural Languages</strong><br>သိပ္ပံနှင့် နည်းပညာတွက်ချက်မှုအတွက် အသုံးပြုပြီး ကျယ်ကျယ်ပြန့်ပြန့် သုံးစွဲခဲ့သော ပထမဆုံး high-level language ဖြစ်သည့် <strong>Fortran</strong>၊ စီးပွားရေးလုပ်ငန်းများအတွက် သုံးပြီး graphics အခြေပြု program များအတွက် မသင့်လျော်သော <strong>COBOL</strong>၊ Fortran နှင့် COBOL တို့၏ ဂုဏ်သတ္တိများကို ပေါင်းစပ်ထားသော general-purpose language ဖြစ်သည့် <strong>PL/I</strong>၊ programming ပညာရေးအတွက် တီထွင်ခဲ့ပြီး နောက်ပိုင်း ဘာသာရပ်များကို လွှမ်းမိုးမှုရှိခဲ့သော <strong>Pascal</strong>၊ အစပြုသူများအတွက် conversational language ဖြစ်ပြီး တစ်ကြောင်းချင်း ဘာသာပြန်လည်ပတ်သည့် <strong>interpreter</strong> နည်းကိုလည်း ပံ့ပိုးသော <strong>BASIC</strong> နှင့် UNIX OS အတွက် Bell Labs မှ တီထွင်ခဲ့ပြီး portability မြင့်မားကာ workstation/PC system ဖွံ့ဖြိုးရေးတွင် ကျယ်ပြန့်စွာ အသုံးပြုသော <strong>C</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.3.1.3": {
+    "title": "3-1-3 Object-Oriented Language",
+    "text": "<strong>Object Orientation Concepts &amp; Languages</strong><br>Data နှင့် data processing (procedure/method) တို့ကို <strong>object</strong> ဟုခေါ်သော ပေါင်းစည်းယူနစ်တစ်ခုအဖြစ် သတ်မှတ်၍ လုပ်ဆောင်ချက်အဆင့်ဆင့်ထက် ပြုပြင်မည့် data ကို အဓိကထား ဖန်တီးသော ဘာသာရပ်များဖြစ်ပြီး C++ ၏ သဘောတရားများ ပါဝင်ကာ general-purpose နှင့် reusability မြင့်မားသော <strong>C++</strong>၊ C++ ကို အခြေခံ၍ Sun Microsystems မှ တီထွင်ခဲ့ပြီး <strong>JVM (Java Virtual Machine)</strong> ရှိပါက hardware သို့မဟုတ် OS မတူညီသော်လည်း multi-platform အဖြစ် လည်ပတ်နိုင်ကာ လက်ရှိတွင် runtime compiler (<strong>JIT compiler</strong>) ဖြင့် ဘာသာပြန်ခြင်း အသုံးများသော <strong>Java</strong> (server တွင် လည်ပတ်သည့် <strong>Java Servlet</strong>၊ client သို့ download လုပ်၍ လည်ပတ်သည့် <strong>Java Applet</strong> နှင့် application component အဖြစ် သတ်မှတ်သည့် <strong>JavaBeans</strong>)၊ Microsoft မှ တီထွင်ခဲ့ပြီး window/toolbox visual environment ဖြင့် ဖန်တီးနိုင်ကာ Excel/Word/Access တို့နှင့် ချိတ်ဆက်နိုင်သည့် <strong>VBA (VB for Application)</strong> ကို ပံ့ပိုးသော <strong>VB (Visual BASIC)</strong> နှင့် application အတွင်း သတ်မှတ်လုပ်ဆောင်ချက်များကို အလိုအလျောက် လုပ်ဆောင်စေသည့် (လုပ်ဆောင်ပုံ မှတ်တမ်းယူခြင်း သို့မဟုတ် macro language ဖြင့် ရေးသားခြင်းတို့ဖြင့် ဖန်တီးနိုင်သော) <strong>macro</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.3.1.4": {
+    "title": "3-1-4 Script Language",
+    "text": "<strong>Script Languages &amp; CLI</strong><br>End user များက ရိုးရှင်းသော program (script) များကို အလွယ်တကူ ရေးသားနိုင်သော ဘာသာရပ်များဖြစ်ပြီး web browser တွင် လည်ပတ်သည့် object-oriented script language ဖြစ်သော <strong>JavaScript</strong> (Ecma International မှ စံသတ်မှတ်ထားသော <strong>ECMAScript</strong>)၊ web page တွင် VB လုပ်ဆောင်ချက်အချို့ကို သုံးနိုင်သည့် <strong>VBScript</strong>၊ Adobe Systems မှ တီထွင်ခဲ့ပြီး DTP software များတွင် ပုံနှိပ်ရန် စာမျက်နှာအလိုက် ဖော်ပြသည့် page description language ဖြစ်သည့် <strong>PostScript</strong> နှင့် browser ၏ တောင်းဆိုချက်အရ web server က application program (CGI program) ကို <strong>CGI (Common Gateway Interface)</strong> ဖြင့် လည်ပတ်စေရာတွင် သုံးပြီး text processing စွမ်းရည်ကောင်းမွန်သော <strong>Perl / PHP / Python / Ruby</strong> တို့အပြင် high-level language မျိုးစုံဖြင့် ရေးသားထားသော application များကို မတူညီသော system environment များတွင် ပြန်လည်မရေးသားဘဲ common platform ပေါ်၌ လည်ပတ်စေနိုင်သည့် (မူလ Microsoft .NET Framework အတွက် ဖြစ်ခဲ့ပြီး ယခု ISO/IEC 23271 / JIS X 3016 ဖြင့် စံသတ်မှတ်ထားသော) <strong>CLI (Common Language Infrastructure)</strong> လည်း ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.3.1.5": {
+    "title": "3-1-5 Markup Language",
+    "text": "<strong>SGML, HTML &amp; DHTML</strong><br>စာသားများကို tag များဖြင့် ဝန်းရံ၍ attribute နှင့် စာရွက်စာတမ်းဖွဲ့စည်းပုံကို သတ်မှတ်ဖော်ပြသည့် ဘာသာရပ်ဖြစ်ပြီး ISO စံ ဖြစ်ကာ <strong>DTD (Document Type Definition)</strong> ဖြင့် ဖွဲ့စည်းပုံ သတ်မှတ်သည့် <strong>SGML</strong>၊ SGML ကို တိုးချဲ့၍ စာသားသာမက ပုံ၊ ရုပ်ရှင်စသည်တို့ကို ချိတ်ဆက်ဖော်ပြနိုင်ကာ <strong>CSS (Cascading Style Sheets)</strong> ဖြင့် layout ကို သီးခြားခွဲထုတ် သတ်မှတ်နိုင်သည့် <strong>HTML</strong> နှင့် HTML တွင် JavaScript သို့မဟုတ် VBScript ထည့်သွင်း၍ user လုပ်ဆောင်ချက်အလိုက် ဒိုင်းနမစ်ဖန်တီးမှုနှင့် input စစ်ဆေးမှုများ ပြုလုပ်နိုင်သော <strong>DHTML (Dynamic HTML)</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>XML, Related Technologies &amp; XHTML</strong><br>SGML/HTML မှ ဆင်းသက်လာပြီး နှစ်လမ်းသွား ချိတ်ဆက်မှု (bidirectional linking) ပြုလုပ်နိုင်ကာ DTD သို့မဟုတ် <strong>XML Schema</strong> ဖြင့် tag များ သတ်မှတ်နိုင်ပြီး <strong>XSL</strong> ကို style sheet အဖြစ် သုံးနိုင်သည့် <strong>XML</strong> (tree အခြေပြု <strong>DOM</strong> နှင့် အပေါ်မှအောက်သို့ အစဉ်လိုက် ဖတ်သည့် <strong>SAX</strong> ပါဝင်သော <strong>XML parser</strong>၊ XML အခြေပြု message/service ခေါ်ဆိုမှု <strong>SOAP</strong>၊ XML အခြေပြု 2D vector graphic <strong>SVG</strong>၊ web service ဖော်ပြချက် <strong>SDL / WSDL</strong> နှင့် asynchronous XML ပို့လွှတ်၍ မျက်နှာပြင် ပြန်ဆွဲပေးသည့် <strong>Ajax</strong> တို့ ပါဝင်သည်) နှင့် HTML ကို XML ဖြင့် ပြန်လည်အဓိပ္ပာယ်ဖွင့်ဆိုထားပြီး tag မချန်ရစေရန် စည်းကမ်းပိုတင်းကျပ်ကာ ဖုန်း/PDA အတွက် <strong>XHTML Basic</strong> ပါဝင်သည့် <strong>XHTML</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.3.2": {
+    "title": "3-2 Language Processor",
+    "text": "<strong>Language Processors, Source &amp; Object Programs</strong><br>Programming language (machine language မှလွဲ၍ အခြားဘာသာရပ်) ဖြင့် ရေးသားထားသော program များကို machine language သို့မဟုတ် intermediate language (machine language နှင့် high-level language ကြားဘာသာရပ်) အဖြစ် ဘာသာပြန်ပေးသည့် software ဖြစ်ပြီး ဘာသာမပြန်မီ မူရင်း program ကို <strong>source program</strong> နှင့် ဘာသာပြန်ပြီးစီးသော program ကို <strong>object program</strong> ဟု ခေါ်ပါတယ်။",
+    "children": [
+      "3.3.2.1",
+      "3.3.2.2"
+    ]
+  },
+  "3.3.2.1": {
+    "title": "3-2-1 Types of Language Processors",
+    "text": "<strong>Assembler &amp; Compiler (Translation Procedure &amp; Types)</strong><br>Assembly language မှ object program သို့ ဘာသာပြန်ပေးသည့် <strong>assembler</strong> (<strong>assembling</strong>) နှင့် high-level language (ဥပမာ COBOL၊ C) မှ object program သို့ ဘာသာပြန်ပေးသည့် <strong>compiler</strong> (<strong>compiling</strong>) တို့ ပါဝင်ပြီး compiler ၏ ဘာသာပြန်အဆင့်များမှာ (1) character sequence ကို token များအဖြစ် ပိုင်းခြားသည့် <strong>lexical analysis</strong> (formal language၊ context-free grammar၊ regular expression နှင့် finite automaton/state transition table/diagram အသုံးပြုသည်)၊ (2) grammar အရ token များကို ပိုင်းခြား၍ syntax tree / abstract tree ဖန်တီးသည့် <strong>syntax analysis</strong> (BNF notation နှင့် syntax diagram အသုံးပြုသည်)၊ (3) အဓိပ္ပာယ်ကို စစ်ဆေး၍ quadruple format သို့မဟုတ် reverse Polish / Polish notation ပါဝင်သော intermediate code ဖန်တီးသည့် <strong>semantic analysis</strong>၊ (4) loop-invariant code motion၊ loop unrolling၊ inline function expansion၊ common subexpression elimination၊ constant folding၊ constant propagation နှင့် dead code elimination တို့ဖြင့် ထိရောက်မှု မြှင့်တင်သည့် <strong>optimization</strong> နှင့် (5) object code (machine language သို့မဟုတ် byte code / CIL စသော intermediate code) ထုတ်လုပ်သည့် <strong>code generation</strong> တို့ ဖြစ်ကာ <strong>precompiler (preprocessor)</strong>၊ <strong>optimization compiler</strong>၊ <strong>cross compiler</strong> (cross assembler နှင့် နှိုင်းယှဉ်နိုင်သည်) နှင့် <strong>runtime compiler (JIT compiler)</strong> ဟူ၍ အမျိုးအစားများ ရှိပါတယ်။<br><br><strong>Interpreter, Generator &amp; Translator</strong><br>High-level language source program ကို တစ်ကြောင်းချင်း ဘာသာပြန်၍ တိုက်ရိုက် execute လုပ်ပေးကာ object program မထုတ်လုပ်ဘဲ interactive processing အတွက် သင့်လျော်သော <strong>interpreter</strong> (object program ထုတ်လုပ်ပြီး တစ်ပြိုင်နက် ဘာသာပြန်ကာ execution speed ပိုမြန်ပြီး batch processing အတွက် သင့်လျော်သော compiler နှင့် ကွဲပြားသည်)၊ input/output သတ်မှတ်ချက်နှင့် လုပ်ငန်းအခြေအနေ parameter များပေး၍ object program ထုတ်ပေးသည့် (non-procedural language ဟုလည်း ခေါ်သော) <strong>generator</strong> နှင့် program တစ်ခုကို အခြား programming language သို့ ပြောင်းလဲပေးသည့် (compiler/assembler ပါဝင်ပြီး interpreter မပါဝင်သော) <strong>translator</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.3.2.2": {
+    "title": "3-2-2 Service Programs",
+    "text": "<strong>Linker (Linkage Editor) &amp; Loader</strong><br>Object module များစွာကို ပေါင်းစည်း၍ load module အဖြစ် တည်ဆောက်ပေးကာ unresolved address များ ဖြေရှင်းခြင်းနှင့် load library မှ module များ ထည့်သွင်းခြင်းတို့ကို လုပ်ဆောင်ပြီး execution မတိုင်မီ OS က DLL မှ ထည့်သွင်းသည့် dynamic linking နှင့် ကွဲပြားသော static linking ပြုလုပ်သည့် <strong>linker (linkage editor)</strong> နှင့် load module များကို main memory တွင် သိမ်းဆည်း၍ execute လုပ်ပေးသည့် <strong>loader</strong> (object module ကို load module အဖြစ် ပြောင်းလဲကာ main memory တွင် သိမ်းဆည်းပေးသည့် <strong>linking loader</strong> ပါဝင်သည်) တို့ ပါဝင်ပါတယ်။<br><br><strong>Editor, Emulator, Simulator &amp; Sort/Merge Programs</strong><br>Program ထည့်သွင်းခြင်းနှင့် ပြင်ဆင်ခြင်းတို့တွင် အထောက်အကူပြုသည့် text editor၊ graphical editor နှင့် structure editor များ ပါဝင်သော <strong>editor</strong>၊ အခြား OS/machine program များ လည်ပတ်နိုင်ရန် pseudo environment ဖန်တီးပေးသည့် <strong>emulator</strong> (microprogram/hardware ဖွံ့ဖြိုးရေးတွင် debugging/testing tool အဖြစ် သုံးသည့် <strong>ICE (In-Circuit Emulator)</strong> ပါဝင်သည်)၊ သဘာဝသိပ္ပံဖြစ်စဉ်များ သို့မဟုတ် program အပြုအမူများကို စမ်းသပ်သရုပ်ဖော်ပေးသည့် <strong>simulator</strong> နှင့် data များကို စီစဉ်ပေးသည့် sort program နှင့် sorted data များစွာကို တစ်ခုတည်းအဖြစ် ပေါင်းစည်းပေးသည့် merge program တို့ ပါဝင်သော <strong>sort/merge programs</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.3.3": {
+    "title": "3-3 Program Attributes",
+    "text": "<strong>Relocatable &amp; Reusable Programs</strong><br>Loader ဖြင့် memory ထဲသို့ ဖတ်ယူ၍ မည်သည့် address တွင်မဆို execute လုပ်နိုင်ပြီး (လည်ပတ်နေစဉ် address ပြောင်းလဲနိုင်ပါက dynamic relocatable program ဟုခေါ်သည်) load နေရာအလိုက် address အချက်အလက်များကို ပြုပြင်ပေးရသော <strong>relocatable program</strong> နှင့် တစ်ကြိမ် load လုပ်ပြီးနောက် ထပ်ခါတလဲလဲ reload လုပ်စရာမလိုဘဲ အကြိမ်များစွာ ပြန်လည်အသုံးပြုနိုင်သော်လည်း process consistency ထိန်းသိမ်းရန် variable initialization စသည်များ ပြုလုပ်ရသဖြင့် task များစွာက တစ်ပြိုင်နက် အသုံးမပြုနိုင်သော <strong>reusable program</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Reentrant &amp; Recursive Programs</strong><br>Reusable ဂုဏ်သတ္တိ ရှိရမည်ဖြစ်ပြီး variable part နှင့် procedure part ဟူ၍ ခွဲခြားထားကာ procedure part ကို မျှဝေသုံးစွဲ၍ task တစ်ခုချင်းစီအတွက် variable part သီးခြားခွဲဝေပေးခြင်းဖြင့် task များစွာက တစ်ပြိုင်နက် သုံးစွဲသော်လည်း မှန်ကန်သော ရလဒ်ရရှိစေသည့် <strong>reentrant program</strong> နှင့် program လည်ပတ်နေစဉ် မိမိကိုယ်ကို ပြန်လည်ခေါ်ဆိုနိုင်ပြီး လုပ်ဆောင်နေစဉ် အခြေအနေများကို LIFO (Last-In First-Out) နည်းဖြင့် မှတ်တမ်းတင်၍ မူလအခြေအနေသို့ ပြန်သွားနိုင်သော်လည်း အခြား task မှ ခေါ်ဆိုနိုင်မည်ဟု အာမမခံနိုင်သဖြင့် reentrant program ဖြစ်ချင်မှ ဖြစ်မည့် <strong>recursive program</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.4": {
+    "title": "4 Files",
+    "text": "",
+    "children": [
+      "3.4.1",
+      "3.4.2",
+      "3.4.3",
+      "3.4.4",
+      "3.4.5"
+    ]
+  },
+  "3.4.1": {
+    "title": "4-1 Files and Records",
+    "text": "<strong>Units of Information in a Computer</strong><br>ကွန်ပျူတာတွင် အချက်အလက်များကို 0 သို့မဟုတ် 1 မှတ်တမ်းတင်သည့် အသေးငယ်ဆုံး memory ယူနစ်ဖြစ်သော <strong>bit</strong>၊ character code ကို များသောအားဖြင့် 8-bit ဖြင့် ဖော်ပြသဖြင့် character တစ်လုံးကို ကိုယ်စားပြုနိုင်သော 8-bit စုစည်းမှု <strong>byte</strong>၊ character များစွာ ပါဝင်ပြီး အဓိပ္ပာယ်တစ်ခုရှိသော ယူနစ်ဖြစ်သည့် <strong>item</strong>၊ ဆက်စပ်သော item များစွာ ပါဝင်ပြီး data အဖြစ် ပြုပြင်လုပ်ဆောင်သည့် <strong>record</strong> နှင့် ပုံစံတူ record များစွာ ပါဝင်၍ data ကို စီမံခန့်ခွဲသည့် ယူနစ်ဖြစ်သော <strong>file</strong> ဟူ၍ အဆင့်ဆင့် ဖွဲ့စည်းထားပါတယ်။",
+    "children": [
+      "3.4.1.1",
+      "3.4.1.2"
+    ]
+  },
+  "3.4.1.1": {
+    "title": "4-1-1 Classification of Records",
+    "text": "<strong>Physical Records vs. Logical Records</strong><br>Auxiliary storage ရှိ record များကို ရယူရာတွင် record တစ်ခုချင်းစီအလိုက် I/O လုပ်ဆောင်ခြင်းထက် record များစွာ စုစည်းထားသော <strong>block</strong> (I/O unit) ဖြင့် လုပ်ဆောင်ခြင်းက ပိုမိုထိရောက်သဖြင့် ရုပ်ပိုင်းဆိုင်ရာ ကိုင်တွယ်သည့် block ကို <strong>physical record</strong> ဟုခေါ်ပြီး processing unit အဖြစ် ကိုင်တွယ်သည့် record ကို <strong>logical record</strong> ဟု ခွဲခြားသတ်မှတ်ပါတယ်။<br><br><strong>Record Formats</strong><br>Record အားလုံး၏ အရွယ်အစား (byte အရေအတွက်) တူညီပြီး block အဖြစ် ဖွဲ့စည်းရလွယ်ကူသော <strong>fixed length record</strong>၊ record တစ်ခုချင်းစီ၏ အရှည် ကွဲပြားသော်လည်း record အစတွင် record size အချက်အလက်ကို ထည့်သွင်းထားသဖြင့် block အဖြစ် ဖွဲ့စည်းနိုင်သော <strong>variable length record</strong> နှင့် record အရှည် ကွဲပြားပြီး size အချက်အလက် မပါဝင်သဖြင့် block အဖြစ် ဖွဲ့စည်း၍ မရသော <strong>undefined length record</strong> ဟူ၍ ခွဲခြားထားပါတယ်။",
+    "children": []
+  },
+  "3.4.1.2": {
+    "title": "4-1-2 Classification of Files",
+    "text": "<strong>Purpose of Usage &amp; Storage/Usage Period</strong><br>အသုံးပြုရသည့် ရည်ရွယ်ချက်အလိုက် လုပ်ငန်း၏ အဓိကအချက်အလက်များ (ဥပမာ ထုတ်ကုန်/ဖောက်သည် အချက်အလက်) ကို မှတ်တမ်းတင်သည့် <strong>master file</strong>၊ master file ကို update ပြုလုပ်ရန် စသည်တို့ကို မှတ်တမ်းတင်သည့် <strong>transaction file</strong>၊ လုပ်ငန်းစဉ် မှတ်တမ်းကို သိမ်းဆည်း၍ fault ကာကွယ်မှုအတွက် အဓိကသုံးသည့် <strong>historical (journal / log) file</strong>၊ အရေးကြီး file ၏ တိကျသော မိတ္တူဖြစ်ပြီး fault ကာကွယ်မှုအတွက် အဓိကသုံးသည့် <strong>backup file</strong> နှင့် လုပ်ငန်းစဉ် လုပ်ဆောင်နေစဉ် ယာယီဖန်တီးသည့် <strong>working (work) file</strong> တို့ ရှိပြီး သိုလှောင်/အသုံးပြုသည့် ကာလအလိုက် master file ကဲ့သို့ ကာလရှည် ဆက်တိုက်အသုံးပြုမည့် <strong>archived (saved / permanent) file</strong> နှင့် transaction file/working file ကဲ့သို့ လိုအပ်သလို ယာယီသုံးပြီး ပြီးလျှင် ဖျက်ပစ်လေ့ရှိသည့် <strong>temporary file</strong> ဟူ၍ ခွဲခြားထားပါတယ်။<br><br><strong>Users</strong><br>အသုံးပြုသူအလိုက် OS ကို ဖွဲ့စည်းထားသော program များကဲ့သို့ system လည်ပတ်မှုနှင့် စီမံခန့်ခွဲမှုအတွက် အသုံးပြုသည့် <strong>system file</strong> နှင့် user အသုံးပြုသည့် program သို့မဟုတ် data များကို မှတ်တမ်းတင်ထားသည့် <strong>user file</strong> ဟူ၍ ခွဲခြားထားပါတယ်။",
+    "children": []
+  },
+  "3.4.2": {
+    "title": "4-2 File Access Methods",
+    "text": "<strong>Sequential, Direct &amp; Dynamic Access</strong><br>File ရှိ record များကို ဖတ်ရှုခြင်းနှင့် ရေးသားခြင်းအတွက် file အစမှ အစဉ်အလိုက် ရယူသုံးစွဲကာ record အားလုံးကို အစဉ်လိုက် ဖတ်ရှုရန် ကောင်းမွန်ပြီး နောက်ဆုံး record နောက်တွင် ဆက်ထည့်ရေးသားသဖြင့် နေရာအလဟဿ မဖြစ်သော်လည်း အလယ်တွင် record ထည့်လိုပါက file ကို ပြန်လည်တည်ဆောက်ရသော <strong>sequential access</strong>၊ record အစဉ်နှင့် မသက်ဆိုင်ဘဲ သတ်မှတ် record တစ်ခုတည်းကို တိုက်ရိုက်ရယူသုံးစွဲနိုင်သော <strong>direct (random) access</strong> နှင့် direct access နှင့် sequential access တို့ကို ပေါင်းစပ်၍ (ဥပမာ S ဖြင့် စသော အမည်များကို direct access ဖြင့် ရှာပြီး ဆက်တိုက် record များကို sequential access ဖြင့် ဆက်ဖတ်ခြင်း) တစ်ပြိုင်နက် အသုံးပြုနိုင်သော <strong>dynamic access</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.4.3": {
+    "title": "4-3 File Organization Formats",
+    "text": "",
+    "children": [
+      "3.4.3.1",
+      "3.4.3.2",
+      "3.4.3.3",
+      "3.4.3.4",
+      "3.4.3.5",
+      "3.4.3.6"
+    ]
+  },
+  "3.4.3.1": {
+    "title": "4-3-1 Sequential Organization",
+    "text": "<strong>Characteristics, Storage Media &amp; Buffering</strong><br>Sequential access အတွက် သီးသန့်ဖွဲ့စည်းထားသော ဖိုင်ပုံစံဖြစ်ပြီး storage media ပေါ်တွင် record များကို အစဉ်လိုက် ရေးသားသဖြင့် သိုလှောင်မှု ထိရောက်သော်လည်း ဖိုင်အလယ်တွင် record ထည့်သွင်း၍ မရနိုင်ဘဲ buffer အသုံးပြု၍ record များကို ကြိုတင်ဖတ်ရှုခြင်း (read in advance) က ထိရောက်ကာ DASD ပါဝင်သော storage media အားလုံးတွင် သုံးနိုင်သော်လည်း magnetic tape တွင်မူ sequential organization ကိုသာ အသုံးပြုနိုင်ပါတယ်။",
+    "children": []
+  },
+  "3.4.3.2": {
+    "title": "4-3-2 Relative Organization",
+    "text": "<strong>Sequential Writing &amp; Relative Addressing</strong><br>Relative organization file သည် sequential organization file ကဲ့သို့ record များကို အစဉ်လိုက် ရေးသားပြီး record တစ်ခုချင်းစီကို အစမှစ၍ relative number (relative address) သတ်မှတ်ပေးသည့် ဖိုင်ပုံစံဖြစ်ကာ အစဉ်လိုက် ရေးသားသဖြင့် storage media ကို ထိရောက်စွာ အသုံးပြုနိုင်ပြီး record ၏ relative number ဖြင့် direct access ပြုလုပ်နိုင်ပါတယ်။",
+    "children": []
+  },
+  "3.4.3.3": {
+    "title": "4-3-3 Indexed Sequential Organization",
+    "text": "<strong>Structure &amp; Areas</strong><br>Data သိမ်းဆည်းသည့် area နှင့် သတ်မှတ် record တစ်ခုကို တိုက်ရိုက်ရယူရန် index အချက်အလက် သိမ်းဆည်းသည့် area ဟူ၍ နှစ်ပိုင်းပါဝင်ပြီး သိုလှောင်မှု ထိရောက်ကာ ဖိုင်ကြီးများ ဖန်တီးနိုင်သည့် ဖိုင်ပုံစံဖြစ်ပြီး logical ascending order ဖြင့် record များ သိမ်းဆည်း၍ sequential access ရနိုင်သော <strong>prime area</strong>၊ record key နှင့် record address ကို တွဲစပ်ထားသော index record များ (master index၊ cylinder index နှင့် track index များ) သိမ်းဆည်းသည့် <strong>index area</strong> နှင့် prime area မှ ထွက်လာသော record များကို သိမ်းဆည်းကာ များလာပါက access ထိရောက်မှု ကျဆင်းသဖြင့် reorganization လိုအပ်ပြီး cylinder overflow area နှင့် independent overflow area များ ပါဝင်သော <strong>overflow area</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.4.3.4": {
+    "title": "4-3-4 Partitioned Organization",
+    "text": "<strong>Members, Directory &amp; Program Library</strong><br>ဖိုင်တစ်ခုကို member ဟုခေါ်သော ယူနစ်များစွာအဖြစ် ခွဲခြားသိမ်းဆည်းပြီး member တစ်ခုချင်းစီ၏ အချက်အလက်ကို directory ဖြင့် စီမံခန့်ခွဲသည့် ဖိုင်ပုံစံဖြစ်ကာ member များသည် sequential organization ကို ခွဲခြားထားသော subfile များဖြစ်၍ member အလိုက် update ပြုလုပ်နိုင်သော်လည်း member ဖျက်လျှင် directory မှသာ ဖယ်ရှားပြီး memory နေရာတွင် ကျန်ရှိနေသဖြင့် အသုံးမပြုသည့် waste area များ များလာကာ storage efficiency ကျဆင်းသဖြင့် memory area ကို ပုံမှန် reorganize လုပ်ပေးရပြီး ယေဘုယျအားဖြင့် program library အဖြစ် အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "3.4.3.5": {
+    "title": "4-3-5 Direct Organization",
+    "text": "<strong>Direct &amp; Indirect Addressing (Hashing)</strong><br>Address သတ်မှတ်၍ သတ်မှတ် record တစ်ခုကို တိုက်ရိုက်ရယူနိုင်သော direct access အတွက် သီးသန့်ဖိုင်ပုံစံဖြစ်ပြီး record များကို အစဉ်လိုက် မထားသဖြင့် storage media ထိရောက်မှု မရှိဘဲ hard disk ကဲ့သို့ DASD တွင်သာ အသုံးပြုနိုင်ကာ record key ဖြင့် address တွက်ချက်ရန် record key တန်ဖိုးကို record address အဖြစ် တိုက်ရိုက်သုံးသည့် (တွက်ချက်မှု မလိုသော်လည်း key အလိုက် address ကွဲပြားမှု များနိုင်၍ လက်တွေ့တွင် အသုံးနည်းပြီး record အနည်းငယ်အတွက်သာ correspondence table ဖြင့် သုံးနိုင်သော) <strong>direct addressing</strong> နှင့် စည်းမျဉ်း (<strong>hash function</strong>) အတိုင်း key ကို ပြောင်းလဲ (<strong>hashing</strong>) ၍ address တွက်ချက်သောကြောင့် hash organization file ဟုလည်း ခေါ်သည့် <strong>indirect addressing</strong> (record အရေအတွက် 100 နှင့် အနီးစပ်ဆုံး prime number ဖြစ်သော 97 ဖြင့် စား၍ အကြွင်းကို ယူသည့် <strong>division</strong> ဥပမာ $123456 \\div 97 = 1272\\dots 72 \\Rightarrow 72$၊ key ကို အပိုင်းခွဲ၍ ပေါင်းထည့်သည့် <strong>superposition</strong> ဥပမာ $123 + 456 = 579$ နှင့် decimal မဟုတ်သော radix ဥပမာ ternary သို့ ပြောင်းလဲသည့် <strong>radix conversion</strong> ဥပမာ $1\\times 3^{5} + 2\\times 3^{4} + 3\\times 3^{3} + 4\\times 3^{2} + 5\times 3^{1} + 6\times 3^{0} = 543$ တို့ ပါဝင်သည်) တို့ ပါဝင်ပါတယ်။<br><br><strong>Synonyms &amp; Collision Handling</strong><br>Indirect addressing တွင် key မတူညီသော်လည်း တူညီသော record address သို့ ပြောင်းလဲသွားခြင်းကို <strong>occurrence of a synonym</strong> ဟုခေါ်ပြီး အသုံးပြုနိုင်သော record ကို <strong>home record</strong> နှင့် အသုံးမပြုနိုင်သော record ကို <strong>synonym record</strong> ဟုခေါ်ကာ access time တိုးလာစေသဖြင့် address များ uniform distribution နှင့် နီးစပ်ရန် လိုအပ်ပြီး synonym ကို ဖြေရှင်းရန် တွက်ချက်ရရှိသော address နှင့် နီးစပ်သည့် နေရာလွတ်တွင် သိမ်းဆည်းသည့် <strong>sequential method</strong> နှင့် သီးခြား memory နေရာတွင် သိမ်းဆည်း၍ pointer ဖြင့် ညွှန်ပြသည့် <strong>chain method</strong> တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "3.4.3.6": {
+    "title": "4-3-6 VSAM Organization",
+    "text": "<strong>Virtual Memory, Data Sets &amp; Structure</strong><br>Virtual memory system အသုံးပြုသော OS တွင် သမားရိုးကျ file organization format များကို virtual အဖြစ် အကောင်အထည်ဖော်သည့် ဖိုင်ပုံစံဖြစ်ပြီး file ကို <strong>data set</strong> ဟုခေါ်ကာ sequential organization file နှင့် သက်ဆိုင်သော <strong>ESDS (Entry Sequence Data Set)</strong>၊ indexed sequential organization file နှင့် သက်ဆိုင်သော <strong>KSDS (Key Sequence Data Set)</strong> နှင့် direct organization file / relative organization file နှင့် သက်ဆိုင်သော <strong>RRDS (Relative Record Data Set)</strong> တို့ ပါဝင်ပြီး ဖွဲ့စည်းပုံတွင် ပိုင်းခြားထားသော memory area များကို စီမံခန့်ခွဲသည့် logical control area ဖြစ်သော <strong>CA (Control Area)</strong> နှင့် logical record များစွာကို စုစည်းထားသော logical I/O unit ဖြစ်သော <strong>CI (Control Interval)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.4.4": {
+    "title": "4-4 File Management in Small Computers",
+    "text": "",
+    "children": [
+      "3.4.4.1",
+      "3.4.4.2",
+      "3.4.4.3",
+      "3.4.4.4",
+      "3.4.4.5"
+    ]
+  },
+  "3.4.4.1": {
+    "title": "4-4-1 File Systems",
+    "text": "<strong>FAT &amp; NTFS (Windows)</strong><br>Hard disk ကဲ့သို့ auxiliary storage media ပေါ်ရှိ ဖိုင်များကို စီမံခန့်ခွဲသည့် ယန္တရားဖြစ်ပြီး OS တစ်ခုစီတွင် file system မတူညီဘဲ Windows OS များတွင် <strong>FAT (File Allocation Tables)</strong> ကို အသုံးပြုကာ hard disk ကို <strong>volume</strong> ဟုခေါ်ပြီး <strong>cluster</strong> များအဖြစ် ပိုင်းခြား၍ I/O ကို cluster အလိုက် batch လုပ်ဆောင်ကာ 32-bit cluster identifier ဖြင့် $2^{32}$ clusters ခွဲခြားသည့် <strong>FAT32</strong> နှင့် HDD ကြီးမားလာသဖြင့် maximum volume size ကြီးမားစွာ ဒီဇိုင်းထုတ်ထားသော <strong>NTFS (NT File System)</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>UFS &amp; HFS</strong><br>Windows မဟုတ်သော အခြား OS များအတွက် UNIX-family တွင် partition များအဖြစ် ပိုင်းခြားအသုံးပြုသည့် <strong>UFS (Unix File System)</strong> နှင့် Mac OS (iPod များတွင် HFS+ ကိုလည်း သုံးသည်) တွင် အသုံးပြုသည့် <strong>HFS (Hierarchical File System)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "3.4.4.2": {
+    "title": "4-4-2 Directory Management",
+    "text": "<strong>Hierarchical Tree, Current Directory &amp; Paths</strong><br>Small computer OS သည် ဖိုင်များကို tree structure ဖြင့် hierarchical စီမံခန့်ခွဲပြီး (UNIX တွင် file system တစ်ခုလုံးကို single tree အဖြစ် စီမံသည်) အမြင့်ဆုံးအဆင့်ရှိ <strong>root directory</strong> အောက်တွင် ဆက်စပ်ဖိုင်များကို စုစည်းရန် <strong>subdirectory</strong> များ ဖန်တီးကာ လက်ရှိအသုံးပြုနေသော <strong>current directory</strong> အောက်ရှိ အရာများကိုသာ မြင်ရသဖြင့် path (reference information) ဖြင့် ညွှန်ပြရာတွင် root directory မှ လမ်းကြောင်းကို ဖော်ပြသော <strong>absolute path</strong> (ဥပမာ current directory က D2 ဖြစ်ချိန်တွင် F3 အတွက် <strong>\\D1\\F3</strong>) နှင့် current directory မှ လမ်းကြောင်းကို ဖော်ပြသော <strong>relative path</strong> (<strong>.</strong> သည် parent directory ဖြစ်ပြီး <strong>..\\F3</strong> ဟု ဖော်ပြသည်) တို့ ပါဝင်ပါတယ်။<br><br><strong>Home &amp; Desktop Directories</strong><br>Multi-user computer များတွင် အသုံးပြုသူတစ်ဦးချင်းစီအတွက် OS စတင်ပြီး login ဝင်ချိန်တွင် စတင်သော current directory ဖြစ်ပြီး general user များ ဖိုင်သိမ်းဆည်းခြင်းစသည် ပြုလုပ်နိုင်သည့် အမြင့်ဆုံးအဆင့် <strong>home directory</strong> နှင့် user login ဝင်ချိန်တွင် ပြသသော သီးခြား desktop ၏ စီမံခန့်ခွဲမှု အချက်အလက်များကို သိမ်းဆည်းထားသည့် <strong>desktop directory</strong> တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "3.4.4.3": {
+    "title": "4-4-3 File Sharing",
+    "text": "<strong>Shared Files, NAS &amp; Search</strong><br>အသုံးပြုသူများစွာက ဖိုင်တစ်ခုတည်းကို အသုံးပြုနိုင်စေသည့် ယန္တရားဖြစ်ပြီး file server သို့မဟုတ် <strong>NAS (Network Attached Storage)</strong> ပေါ်ရှိ ဖိုင်များအတွက် <strong>file reference permission</strong> သတ်မှတ်ပေးခြင်းဖြင့် <strong>shared file</strong> အဖြစ် အသုံးပြုနိုင်ကာ NAS storage တွင် protocol များစွာကို ပံ့ပိုးပေးသည့် file system များ ထည့်သွင်းထားသဖြင့် OS ကွဲပြားမှုများ သို့မဟုတ် server အမျိုးအစား ကွဲပြားမှုများကြားတွင် ဖိုင်မျှဝေမှုကို လွယ်ကူစွာ ပြုလုပ်နိုင်ပြီး OS သို့မဟုတ် software ၏ search function ဖြင့် ဖိုင်အမည်တစ်စိတ်တစ်ပိုင်း သို့မဟုတ် နောက်ဆုံးပြင်ဆင်သည့် ရက်စွဲကို သတ်မှတ်ရုံဖြင့် shared file များ အပါအဝင် လိုချင်သော ဖိုင်များကို ရှာဖွေနိုင်ပါတယ်။",
+    "children": []
+  },
+  "3.4.4.4": {
+    "title": "4-4-4 Symbolic Links",
+    "text": "<strong>UNIX Symbolic Links, Windows Shortcuts &amp; Mac OS Aliases</strong><br>Unix-family OS ၏ file system တွင် ဖိုင် သို့မဟုတ် directory တစ်ခုအတွက် အခြားအမည်တစ်ခု သတ်မှတ်ပေးသည့် လုပ်ဆောင်ချက်ဖြစ်ပြီး user သို့မဟုတ် application ဘက်မှ မူလဖိုင်ကို ကိုင်တွယ်သကဲ့သို့ပင် တူညီစွာ ကိုင်တွယ်အသုံးပြု၍ ဖိုင် သို့မဟုတ် directory ကို ရယူနိုင်စေကာ Windows တွင် <strong>shortcut</strong> နှင့် Mac OS တွင် <strong>alias</strong> တို့ဖြင့် အလားတူ လုပ်ဆောင်ချက်ကို ပံ့ပိုးပေးပါတယ်။",
+    "children": []
+  },
+  "3.4.4.5": {
+    "title": "4-4-5 Folders",
+    "text": "<strong>GUI File Management &amp; Sharing</strong><br>Windows-family OS များတွင် GUI environment မှတစ်ဆင့် ဖိုင်များကို path အဖြစ် သတ်မှတ်မည့်အစား icon ရွေးချယ်၍ ကိုင်တွယ်ကြပြီး directory အစား <strong>folder</strong> ဟူသော အမည်ကို အသုံးပြုကာ folder ထဲတွင် folder ထပ်မံဖန်တီးနိုင်သဖြင့် လိုချင်သော ဖိုင်ပေါ်လာသည်အထိ folder များကို ရွေးချယ်၍ window ပြောင်းခြင်းဖြင့် current directory ကို ပြောင်းလဲကာ folder များကိုလည်း ဖိုင်များကဲ့သို့ပင် မျှဝေ (share) အသုံးပြုနိုင်ပါတယ်။",
+    "children": []
+  },
+  "3.4.5": {
+    "title": "4-5 Backup",
+    "text": "<strong>Purpose, Media &amp; Backup Types</strong><br>Fault စသည်တို့ ဖြစ်ပွားပါက ဖိုင်များကဲ့သို့ data များကို auxiliary storage device ပေါ်တွင် သိမ်းဆည်းခြင်းဖြစ်ပြီး reliability နှင့် availability ကို မြှင့်တင်ရန် DDS (Digital Data Streamer) ကဲ့သို့ streamer များကို မကြာခဏ အသုံးပြုကာ data အားလုံးကို ကူးယူသဖြင့် အချိန်ကြာသော်လည်း နောက်ဆုံး full backup data တစ်ခုတည်းဖြင့် ပြန်လည်ရယူ (restore) နိုင်သော <strong>full backup</strong>၊ ယခင် full backup နောက်ပိုင်း update ဖြစ်ထားသော data အားလုံးကို ကူးယူသဖြင့် incremental backup ထက် restore လုပ်ရန် အလုပ်နည်းသော <strong>differential backup</strong> နှင့် ယခင် backup (full သို့မဟုတ် incremental) နောက်ပိုင်း update ဖြစ်ထားသော data ကိုသာ ကူးယူသဖြင့် အချိန်တိုသော်လည်း restore လုပ်ရာတွင် နောက်ဆုံး full backup နှင့် incremental backup အားလုံး လိုအပ်သော <strong>incremental backup</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Points for Attention in Backup Operations</strong><br>Schedule ချမှတ်၍ အထူးသဖြင့် လူများစွာ ပါဝင်ပါက အလုပ်ချိန်ပြင်ပတွင် လုပ်ဆောင်နိုင်ရန် စီစဉ်ခြင်း၊ လူ၏ အမှားအယွင်း သို့မဟုတ် မေ့လျော့မှု မဖြစ်စေရန် အတတ်နိုင်ဆုံး automate ပြုလုပ်ခြင်း၊ HDD တူညီနေပါက fault ဖြစ်ချိန်တွင် ဖတ်မရနိုင်သဖြင့် storage များစွာပါဝင်သော သီးခြား storage media ရွေးချယ်ခြင်း၊ မီးလောင်မှု သို့မဟုတ် အခြားဘေးအန္တရာယ်များတွင် မူလဖိုင်နှင့်အတူ ဆုံးရှုံးနိုင်ခြင်း သို့မဟုတ် ဝင်/ထွက် ထိန်းချုပ်မှု မရှိပါက ပြင်ပမှ ရယူသွားနိုင်ခြင်းကြောင့် သိမ်းဆည်းမည့် နေရာကို အလေးထား စဉ်းစားခြင်း၊ ဘေးအန္တရာယ်များမှ ကာကွယ်ရန် main နှင့် secondary နှစ်ကြိမ် ကူးယူ၍ ပထဝီဝင်အရ ဝေးကွာသော နေရာတွင် သိမ်းဆည်းသည့် <strong>multiple backup</strong> ပြုလုပ်ခြင်းနှင့် backup ဖိုင်များတွင် generation အချက်အလက် (ဥပမာ version number) ထည့်သွင်း၍ တတ်နိုင်သမျှ generation များစွာ စီမံခန့်ခွဲခြင်းတို့ကို ဂရုပြုရပါတယ်။",
+    "children": []
+  }
+}

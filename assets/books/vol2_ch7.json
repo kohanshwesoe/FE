@@ -1,0 +1,59 @@
+{
+  "ROOT": {
+    "title": "Chapter 7: System Audit and Internal Control",
+    "text": "",
+    "children": [
+      "7.1",
+      "7.2"
+    ]
+  },
+  "7.1": {
+    "title": "1 System Audit",
+    "text": "",
+    "children": [
+      "7.1.1",
+      "7.1.2"
+    ]
+  },
+  "7.1.1": {
+    "title": "1-1 Purpose and Concept of Audit",
+    "text": "<strong>Types of Audits</strong><br>အဖွဲ့အစည်း၏ လုပ်ငန်းစဉ်များနှင့် စနစ်များကို လွတ်လပ်သော ရှုထောင့်မှ စစ်ဆေးအတည်ပြုသည့် စနစ်ဖြစ်ပြီး၊ ဘဏ္ဍာရေး အစီရင်ခံစာ မှန်ကန်မှုကို စစ်ဆေးသော <strong>Accounting audit</strong>၊ လုပ်ငန်း ထိရောက်မှုကို စစ်ဆေးသော <strong>Business operations audit</strong>၊ လုံခြုံရေး မူဝါဒ လိုက်နာမှုကို စစ်ဆေးသော <strong>Information security audit</strong>၊ <strong>Personal information protection audit</strong> နှင့် ဥပဒေ လိုက်နာမှုကို စစ်ဆေးသော <strong>Compliance audit</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Audit Classifications</strong><br>ဥပဒေအရ မဖြစ်မနေ ပြုလုပ်ရသော <strong>Statutory audit</strong> နှင့် အဖွဲ့အစည်း၏ ဆန္ဒအရ ပြုလုပ်သော <strong>Voluntary audit</strong> ဟူ၍လည်းကောင်း၊ ပြင်ပ စာရင်းစစ်က ပြုလုပ်သော <strong>External audit</strong> နှင့် အတွင်းအဖွဲ့အစည်းက ပြုလုပ်သော <strong>Internal audit</strong> ဟူ၍လည်းကောင်း ခွဲခြားနိုင်ပါတယ်။",
+    "children": []
+  },
+  "7.1.2": {
+    "title": "1-2 Purpose and Implementation Procedure of System Audits",
+    "text": "",
+    "children": [
+      "7.1.2.1",
+      "7.1.2.2"
+    ]
+  },
+  "7.1.2.1": {
+    "title": "1-2-1 Purpose of System Audits",
+    "text": "<strong>Purpose & IT Governance</strong><br>သတင်းအချက်အလက် စနစ်များ၏ စွန့်စားရမှု စီမံခန့်ခွဲမှု (Risk control) သင့်လျော်စွာ တည်ဆောက် လည်ပတ်နေခြင်း ရှိမရှိကို လွတ်လပ်သော အကဲဖြတ်စစ်ဆေးမှု ပြုလုပ်၍ အာမခံချက် (Assurance) သို့မဟုတ် အကြံပြုချက် (Advice) ပေးကာ <strong>IT governance</strong> ရရှိစေရန် ထောက်ပံ့ပေးပါတယ်။<br><br><strong>Auditability & Auditor Qualifications</strong><br>စနစ်၏ မှန်ကန်မှုကို စစ်ဆေးနိုင်စွမ်းရှိသည့် <strong>Auditability</strong> (Log ထိန်းသိမ်းခြင်း စသည်) ရှိရမည်ဖြစ်ပြီး၊ System auditor တွင် <strong>Apparent independence</strong> (ပြင်ပ လွတ်လပ်မှု)၊ <strong>Psychological independence</strong> (စိတ်ပိုင်းဆိုင်ရာ ဘက်မလိုက်မှု)၊ <strong>Professional ethics</strong>၊ <strong>Professional skills</strong> နှင့် <strong>Quality management</strong> စသည့် အရည်အချင်းများ ပြည့်ဝရပါတယ်။",
+    "children": []
+  },
+  "7.1.2.2": {
+    "title": "1-2-2 Implementation Procedure of System Audits",
+    "text": "<strong>Audit Planning & Implementation Steps</strong><br>စနစ်စစ်ဆေးမှုကို <strong>Medium- and long-term plan</strong> (၃-၅ နှစ်)၊ <strong>Basic plan</strong> (နှစ်စဉ်) နှင့် <strong>Individual plan</strong> ဟူ၍ စံစီမံကိန်းများ ရေးဆွဲပြီး၊ <strong>Preparation</strong> → <strong>Preliminary audit</strong> (ကနဦး စုံစမ်းစစ်ဆေးမှု) → <strong>Main audit</strong> (ပင်မ စစ်ဆေးမှု) → <strong>Reporting</strong> (အစီရင်ခံစာ တင်ပြခြင်း) → <strong>Follow-up</strong> (ပြုပြင်ပြောင်းလဲမှု အကြံပြုခြင်း) အဆင့်များအတိုင်း ဆောင်ရွက်ပါတယ်။<br><br><strong>CAAT & Audit Trail</strong><br>စနစ်စစ်ဆေးရာတွင် <strong>CAAT (Computer-Assisted Audit Techniques)</strong> နည်းလမ်းများဖြစ်သည့် Audit module၊ ITF (Integrated Test Facility)၊ Parallel simulation၊ Code comparison တို့ကို အသုံးပြုပြီး၊ လုပ်ဆောင်ချက် အားလုံးကို ခြေရာခံနိုင်သည့် <strong>Audit trail</strong> (Transaction/Access trail) နှင့် <strong>Audit working paper</strong> များဖြင့် အထောက်အထား (Audit evidence) စုဆောင်းပါတယ်။",
+    "children": []
+  },
+  "7.2": {
+    "title": "2 Internal Control",
+    "text": "",
+    "children": [
+      "7.2.1",
+      "7.2.2"
+    ]
+  },
+  "7.2.1": {
+    "title": "2-1 What is Internal Control?",
+    "text": "<strong>Objectives & Basic Components</strong><br>အဖွဲ့အစည်း၏ ရည်မှန်းချက်များ အောင်မြင်စေရန် အဖွဲ့အစည်းဝင် အားလုံး ပါဝင်ဆောင်ရွက်သည့် လုပ်ငန်းစဉ် ဖြစ်ပြီး၊ ရည်မှန်းချက် ၄ ခု (<strong>Business efficiency</strong>၊ <strong>Financial reliability</strong>၊ <strong>Compliance</strong>၊ <strong>Safeguarding of assets</strong>) နှင့် အခြေခံ အစိတ်အပိုင်း ၆ ခု (<strong>Control environment</strong>၊ <strong>Risk assessment & response</strong>၊ <strong>Control activities</strong>၊ <strong>Information & communication</strong>၊ <strong>Monitoring</strong>၊ <strong>Response to IT</strong>) တို့ဖြင့် ဖွဲ့စည်းထားပါတယ်။<br><br><strong>Control Types, J-SOX & Limitations</strong><br>မှားယွင်းမှု မဖြစ်မီ တားဆီးသည့် <strong>Preventive control</strong> နှင့် ဖြစ်ပွားပြီးမှ ရှာဖွေသည့် <strong>Detective control</strong> တို့ ရှိပြီး၊ <strong>J-SOX (Financial Instruments and Exchange Act)</strong> အရ ဘဏ္ဍာရေး အစီရင်ခံစာများ၏ ပြည်တွင်း ထိန်းချုပ်မှုကို တင်ပြရကာ၊ ပူးပေါင်း ကြံစည်မှု (Collusion) သို့မဟုတ် စီမံခန့်ခွဲသူ၏ ကျော်လွန် ဆောင်ရွက်မှုများ ကြောင့် Internal control တွင် အကန့်အသတ် (Limitations) ရှိနိုင်ပါတယ်။",
+    "children": []
+  },
+  "7.2.2": {
+    "title": "2-2 IT Governance",
+    "text": "<strong>IT Governance & Alignment</strong><br>ကုမ္ပဏီ၏ IT မဟာဗျူဟာ ရေးဆွဲခြင်းနှင့် အကောင်အထည်ဖော်ခြင်းကို စီမံကွပ်ကဲ၍ အဖွဲ့အစည်း၏ လမ်းကြောင်းမှန်သို့ ဦးတည်စေသော <strong>IT governance</strong> ကို စီမံအုပ်ချုပ်မှု အခြေခံစနစ်အဖြစ် ကျင့်သုံးပါတယ်။<br><br><strong>Management Initiatives</strong><br>IT governance အောင်မြင်စေရန် <strong>CIO (Chief Information Officer)</strong> ၏ ဦးဆောင်မှုဖြင့် IT-based internal control (IT control)၊ System audit၊ Information security audit နှင့် Software asset management စသည့် လုပ်ဆောင်ချက်များကို ပေါင်းစပ် ဆောင်ရွက်ပါတယ်။",
+    "children": []
+  }
+}

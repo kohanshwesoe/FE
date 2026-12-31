@@ -1,0 +1,70 @@
+{
+  "tabs": {
+    "gotIt": "Got it",
+    "review": "Review",
+    "marked": "Marked",
+    "wrong": "Wrong",
+    "none": "None"
+  },
+  "actions": {
+    "startReview": "Start Review",
+    "startPractice": "Start Practice",
+    "clear": "Clear",
+    "cancel": "Cancel",
+    "reviewAll": "Review All",
+    "markReviewed": "Mark as reviewed"
+  },
+  "empty": {
+    "gotItTitle": "No got it items yet.",
+    "gotItMessage": "Sections you mark as Got it will appear here.",
+    "reviewTitle": "No review items yet.",
+    "reviewMessage": "Nothing to review right now. Keep up the good work!",
+    "markedTitle": "No marked questions yet.",
+    "markedMessage": "Questions you bookmark during practice will appear here.",
+    "wrongTitle": "No wrong answers!",
+    "wrongMessage": "Questions you answer incorrectly during practice will appear here. Answer them correctly to remove them from this list."
+  },
+  "dialogs": {
+    "clearStatusTitle": "Clear {label}?",
+    "clearStatusMessage": "Remove {count} saved {item} from {label}.",
+    "clearMarkedTitle": "Clear Marked Questions?",
+    "clearMarkedMessage": "Remove all {count} marked {question}?",
+    "markReviewedTitle": "Mark as reviewed?",
+    "markReviewedMessage": "This question will be removed from Wrong Answers and counted as correct in your stats."
+  },
+  "cards": {
+    "practiceQuestion": "Practice question",
+    "tapToPractise": "Tap to practise",
+    "removeBookmark": "Remove bookmark",
+    "markReviewed": "Mark reviewed",
+    "showExplanation": "Show explanation",
+    "hideExplanation": "Hide explanation",
+    "readOnlyTitle": "Review"
+  },
+  "words": {
+    "item": "item",
+    "items": "items",
+    "question": "question",
+    "questions": "questions"
+  },
+  "review": {
+    "title": "Review Wrong Answers",
+    "progressLabel": "Reviewed",
+    "done": "Done",
+    "doneWithCount": "Done — {count} marked reviewed",
+    "emptyTitle": "Nothing to review!",
+    "emptyMessage": "Your wrong-answer list is empty.",
+    "seenChip": "Needs review",
+    "practiceQuestion": "Practice question",
+    "correctAnswerLabel": "Correct answer",
+    "explanation": "Explanation",
+    "imageUnavailable": "Image unavailable",
+    "iKnowThis": "I know this now",
+    "gotItState": "Got it",
+    "stillWrong": "Still need review"
+  },
+  "messages": {
+    "reviewedCountSnackbar": "Marked {count} {item} as reviewed.",
+    "markReviewedFailed": "Could not mark the question as reviewed."
+  }
+}

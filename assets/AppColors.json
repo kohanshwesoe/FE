@@ -1,0 +1,225 @@
+
+{
+  "themes": {
+    "default": {
+      "colors": {
+        "accent_blue": "#1F5F8B",
+        "accent_red": "#7A1C32",
+        "accent_green": "#1D6356",
+        "accent_blue_night": "#7CC4F2",
+        "accent_red_night": "#FF8DA1",
+        "accent_green_night": "#79D9B9",
+        "outer_background_day": "#F0F2F4",
+        "outer_background_night": "#181818",
+        "sheet_background_day": "#FFFFFF",
+        "sheet_background_night": "#222222",
+        "pill_fill_day": "#F2F4F6",
+        "pill_fill_night": "#303030",
+        "border_day": "#E0E3E6",
+        "border_night": "#3A3A3A",
+        "text_primary_day": "#000000",
+        "text_primary_night": "#E0E0E0",
+        "text_secondary_day": "#626B73",
+        "text_secondary_night": "#A5A5A5"
+      }
+    },
+    "gray": {
+      "colors": {
+        "accent_blue": "#365F7D",
+        "accent_red": "#75404B",
+        "accent_green": "#3C6257",
+        "accent_blue_night": "#91B8D4",
+        "accent_red_night": "#E3A0AD",
+        "accent_green_night": "#92C4B2",
+        "outer_background_day": "#D5D5D5",
+        "outer_background_night": "#353535",
+        "sheet_background_day": "#E0E0E0",
+        "sheet_background_night": "#444444",
+        "pill_fill_day": "#D4D4D4",
+        "pill_fill_night": "#505050",
+        "border_day": "#C5C5C5",
+        "border_night": "#5C5C5C",
+        "text_primary_day": "#222222",
+        "text_primary_night": "#C6C6C6",
+        "text_secondary_day": "#626262",
+        "text_secondary_night": "#A0A0A0"
+      }
+    },
+    "sepia": {
+      "colors": {
+        "accent_blue": "#355E78",
+        "accent_red": "#853F38",
+        "accent_green": "#4D6240",
+        "accent_blue_night": "#8DBCD5",
+        "accent_red_night": "#E6A092",
+        "accent_green_night": "#B2C58B",
+        "outer_background_day": "#E9DFC5",
+        "outer_background_night": "#29251F",
+        "sheet_background_day": "#F1E8D0",
+        "sheet_background_night": "#342E25",
+        "pill_fill_day": "#E9DFC5",
+        "pill_fill_night": "#40382D",
+        "border_day": "#D9CCAD",
+        "border_night": "#514638",
+        "text_primary_day": "#5B4636",
+        "text_primary_night": "#FFD595",
+        "text_secondary_day": "#806B56",
+        "text_secondary_night": "#C5AD83"
+      }
+    },
+    "meadow": {
+      "colors": {
+        "accent_blue": "#365C70",
+        "accent_red": "#82443A",
+        "accent_green": "#506334",
+        "accent_blue_night": "#8FBFD2",
+        "accent_red_night": "#E8A397",
+        "accent_green_night": "#B7C77C",
+        "outer_background_day": "#C9CFAC",
+        "outer_background_night": "#292C22",
+        "sheet_background_day": "#D7DBBD",
+        "sheet_background_night": "#333627",
+        "pill_fill_day": "#C9D0AE",
+        "pill_fill_night": "#414432",
+        "border_day": "#B6BE99",
+        "border_night": "#515541",
+        "text_primary_day": "#232C16",
+        "text_primary_night": "#D8DEBA",
+        "text_secondary_day": "#586344",
+        "text_secondary_night": "#AEBB8C"
+      }
+    },
+    "rose": {
+      "colors": {
+        "accent_blue": "#52617F",
+        "accent_red": "#85384D",
+        "accent_green": "#42675F",
+        "accent_blue_night": "#A9B9E0",
+        "accent_red_night": "#F19AAF",
+        "accent_green_night": "#91C9B9",
+        "outer_background_day": "#E8C5CA",
+        "outer_background_night": "#38282B",
+        "sheet_background_day": "#F0D1D5",
+        "sheet_background_night": "#462F32",
+        "pill_fill_day": "#E7C5CA",
+        "pill_fill_night": "#543B3E",
+        "border_day": "#DAB1B8",
+        "border_night": "#62484B",
+        "text_primary_day": "#4E1609",
+        "text_primary_night": "#E5C4C8",
+        "text_secondary_day": "#80534F",
+        "text_secondary_night": "#BE9DA2"
+      }
+    },
+    "azure": {
+      "colors": {
+        "accent_blue": "#304F91",
+        "accent_red": "#803B59",
+        "accent_green": "#32656B",
+        "accent_blue_night": "#8CA9F5",
+        "accent_red_night": "#E89BB8",
+        "accent_green_night": "#83CBD0",
+        "outer_background_day": "#BFCFE8",
+        "outer_background_night": "#22283D",
+        "sheet_background_day": "#CEDEF5",
+        "sheet_background_night": "#282E47",
+        "pill_fill_day": "#C0D1EB",
+        "pill_fill_night": "#353D59",
+        "border_day": "#AFC2DF",
+        "border_night": "#454E6A",
+        "text_primary_day": "#262D48",
+        "text_primary_night": "#BABEE1",
+        "text_secondary_day": "#596583",
+        "text_secondary_night": "#9299C0"
+      }
+    },
+    "dawn": {
+      "colors": {
+        "accent_blue": "#17647A",
+        "accent_red": "#9B4C3C",
+        "accent_green": "#36705F",
+        "accent_blue_night": "#78C4D9",
+        "accent_red_night": "#F29B85",
+        "accent_green_night": "#85CDB3",
+        "outer_background_day": "#F1ECD9",
+        "outer_background_night": "#00232C",
+        "sheet_background_day": "#FDF6E3",
+        "sheet_background_night": "#002B36",
+        "pill_fill_day": "#F1EBD8",
+        "pill_fill_night": "#073641",
+        "border_day": "#E3DCC8",
+        "border_night": "#19434C",
+        "text_primary_day": "#586E75",
+        "text_primary_night": "#93A1A1",
+        "text_secondary_day": "#7A898B",
+        "text_secondary_night": "#718B91"
+      }
+    },
+    "ocean": {
+      "colors": {
+        "accent_blue": "#17627E",
+        "accent_red": "#9A4850",
+        "accent_green": "#287063",
+        "accent_blue_night": "#7BC8E5",
+        "accent_red_night": "#F19DA7",
+        "accent_green_night": "#79D3BE",
+        "outer_background_day": "#D0E9EA",
+        "outer_background_night": "#202B30",
+        "sheet_background_day": "#E0F7FA",
+        "sheet_background_night": "#263238",
+        "pill_fill_day": "#D0E9EA",
+        "pill_fill_night": "#34444A",
+        "border_day": "#B9DADD",
+        "border_night": "#45565D",
+        "text_primary_day": "#0A4D4D",
+        "text_primary_night": "#B2DFDB",
+        "text_secondary_day": "#467675",
+        "text_secondary_night": "#83B7B2"
+      }
+    },
+    "mist": {
+      "colors": {
+        "accent_blue": "#50528B",
+        "accent_red": "#873C65",
+        "accent_green": "#416B64",
+        "accent_blue_night": "#A9A9F1",
+        "accent_red_night": "#EEA0CD",
+        "accent_green_night": "#8CC9BC",
+        "outer_background_day": "#E8D9ED",
+        "outer_background_night": "#332B45",
+        "sheet_background_day": "#F3E5F5",
+        "sheet_background_night": "#3A3150",
+        "pill_fill_day": "#E8D9ED",
+        "pill_fill_night": "#493E60",
+        "border_day": "#DCC9E2",
+        "border_night": "#584C6C",
+        "text_primary_day": "#4A148C",
+        "text_primary_night": "#C7B6DD",
+        "text_secondary_day": "#795A8D",
+        "text_secondary_night": "#A99AC3"
+      }
+    },
+    "amoled": {
+      "colors": {
+        "accent_blue": "#1F5F8B",
+        "accent_red": "#7A1C32",
+        "accent_green": "#1D6356",
+        "accent_blue_night": "#7CC4F2",
+        "accent_red_night": "#FF8DA1",
+        "accent_green_night": "#79D9B9",
+        "outer_background_day": "#F0F2F4",
+        "outer_background_night": "#000000",
+        "sheet_background_day": "#FFFFFF",
+        "sheet_background_night": "#000000",
+        "pill_fill_day": "#F2F4F6",
+        "pill_fill_night": "#111111",
+        "border_day": "#E0E3E6",
+        "border_night": "#262626",
+        "text_primary_day": "#000000",
+        "text_primary_night": "#FFFFFF",
+        "text_secondary_day": "#626B73",
+        "text_secondary_night": "#AAAAAA"
+      }
+    }
+  }
+}

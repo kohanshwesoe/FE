@@ -1,0 +1,201 @@
+{
+  "ROOT": {
+    "title": "Chapter 4: Database",
+    "text": "<p>Covers relational model foundations, ER diagrams, normalization rules, SQL queries, and DBMS transaction processing.</p>",
+    "children": [
+      "4.1",
+      "4.2",
+      "4.3"
+    ]
+  },
+  "4.1": {
+    "title": "1 Outline of Database",
+    "text": "",
+    "children": [
+      "4.1.1",
+      "4.1.2",
+      "4.1.3"
+    ]
+  },
+  "4.1.1": {
+    "title": "1-1 Difference Between Database and File",
+    "text": "<strong>Overlapping &amp; Inconsistency</strong><br>Program တစ်ခုချင်းစီအတွက် ဖိုင်များ ဖန်တီးပါက <strong>overlapping of data items</strong> (ဥပမာ address file နှင့် age file တို့တွင် student number နှင့် name ထပ်နေခြင်း) နှင့် <strong>data inconsistency</strong> (ဥပမာ address file တွင် name ပြင်ပြီး age file တွင် မပြင်မိသဖြင့် ကွဲလွဲခြင်း) တို့ ဖြစ်ပွားနိုင်သောကြောင့် data ကို ပေါင်းစည်းစီမံသည့် <strong>database</strong> ကို အသုံးပြုကြပါတယ်။<br><br><strong>Required Database Functions</strong><br>Database တစ်ခုတွင် အသုံးပြုသူများစွာက တူညီသော data ကို ရယူနိုင်သည့် <strong>data sharing function</strong>၊ data ပြင်ဆင်မှုက program ကို မထိခိုက်စေသည့် <strong>data independence function</strong>၊ data မှန်ကန်မှု/ပဋိပက္ခမရှိမှုကို ထိန်းသိမ်းသည့် <strong>data maintenance function</strong>၊ fault များကို လျင်မြန်စွာ ဖြေရှင်းနိုင်သည့် <strong>data fault countermeasures function</strong> နှင့် access rights သတ်မှတ်၍ ကာကွယ်သည့် <strong>data security protection function</strong> တို့ လိုအပ်ပါတယ်။",
+    "children": []
+  },
+  "4.1.2": {
+    "title": "1-2 Database Design",
+    "text": "",
+    "children": [
+      "4.1.2.1",
+      "4.1.2.2",
+      "4.1.2.3",
+      "4.1.2.4",
+      "4.1.2.5"
+    ]
+  },
+  "4.1.2.1": {
+    "title": "1-2-1 Data Model",
+    "text": "<strong>Modeling Viewpoints</strong><br>လက်တွေ့ကမ္ဘာရှိ data များ၏ ဆက်နွယ်မှုကို ကွန်ပျူတာတွင် ကိုင်တွယ်နိုင်ရန် ပုံဖော်ခြင်းဖြစ်ပြီး သီးခြား database ကို မစဉ်းစားဘဲ မည်သည့် data အမျိုးအစားကို ကိုင်တွယ်မည်ကို သတ်မှတ်သည့် <strong>conceptual data model</strong>၊ သီးခြား database ကို ထည့်သွင်းစဉ်းစား၍ data အချင်းချင်း ဆက်နွယ်မှုကို logical အရ ဖော်ပြသည့် <strong>logical data model (external model)</strong> နှင့် သီးခြား database product ကို ထည့်သွင်းစဉ်းစား၍ data type စသော internal structure ကို physical အရ ဖော်ပြသည့် <strong>physical data model (internal model)</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Logical Data Models &amp; Structured Databases</strong><br>Logical data model များတွင် parent နှင့် child တို့ one-to-many ဆက်နွယ်မှုရှိပြီး <strong>HDB (Hierarchical DataBase)</strong> အဖြစ် အကောင်အထည်ဖော်သည့် <strong>hierarchical model</strong>၊ parent နှင့် child တို့ many-to-many ဆက်နွယ်မှုရှိပြီး <strong>NDB (Network DataBase)</strong> အဖြစ် အကောင်အထည်ဖော်သည့် <strong>network model</strong> နှင့် two-dimensional table ဖြင့် ဖော်ပြပြီး <strong>RDB (Relational DataBase)</strong> အဖြစ် အကောင်အထည်ဖော်သည့် <strong>relational model</strong> တို့ ပါဝင်ကာ HDB နှင့် NDB ကဲ့သို့သော database များကို logical layout ကို သိရှိနိုင်သည့် <strong>structured database</strong> ဟု ခေါ်ဆိုပါတယ်။",
+    "children": []
+  },
+  "4.1.2.2": {
+    "title": "1-2-2 Relational Model",
+    "text": "<strong>Terminology, Domains &amp; Relations</strong><br>Data များ၏ ဆက်နွယ်မှုကို two-dimensional table ပုံစံဖြင့် ဖော်ပြသည့် data model ဖြစ်ပြီး table တစ်ခုလုံးကို <strong>relation</strong>၊ row များကို <strong>tuple</strong>၊ column များကို <strong>attribute (field)</strong>၊ မှတ်တမ်းတင်ထားသော တန်ဖိုးများကို <strong>occurrence (instance)</strong> နှင့် attribute တစ်ခု ယူနိုင်သော တန်ဖိုးအစုအဝေး (data type နှင့် constraint များ ပါဝင်နိုင်သည်) ကို <strong>domain</strong> ဟု ခေါ်ကာ relation ကို domain များ၏ <strong>direct product</strong> (ပေါင်းစပ်မှုအားလုံးကို ရယူသော set operation) မှ ရရှိသော <strong>subset</strong> အဖြစ် သတ်မှတ်ပါတယ်။<br><br><strong>Relational Operations, Set Operations &amp; Manipulations</strong><br>သတ်မှတ်ချက်နှင့် ကိုက်ညီသော tuple များကို ထုတ်ယူသည့် <strong>Selection</strong>၊ သတ်မှတ် attribute များကို ထုတ်ယူသည့် <strong>Projection</strong>၊ table များစွာကို ပေါင်းစပ်သည့် <strong>Join</strong> နှင့် အခြား table ရှိ tuple အားလုံးနှင့် တူညီသော tuple များကို ထုတ်ယူသည့် <strong>Division</strong> ဟူသော relational operation များအပြင် ထပ်နေသည်များကို ဖယ်၍ tuple အားလုံး ထုတ်ယူသည့် <strong>Union</strong> ($R \\cup S$)၊ အခြား table တွင် ပါဝင်သော tuple များကို ဖယ်ထုတ်သည့် <strong>Difference</strong> ($R - S$)၊ table နှစ်ခုတွင် တူညီစွာ ပါဝင်သော tuple များကို ထုတ်ယူသည့် <strong>Product</strong> ($R \\cap S$) နှင့် tuple အားလုံးကို ပေါင်းစပ်သည့် <strong>Direct product</strong> ($R \\times T$) ဟူသော set operation များနှင့် <strong>Insert</strong>၊ <strong>Update</strong>၊ <strong>Delete</strong> တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "4.1.2.3": {
+    "title": "1-2-3 Conceptual Design of Databases",
+    "text": "<strong>Data Analysis, DD/D &amp; E-R Model</strong><br>Conceptual data model ဖန်တီးသည့် လုပ်ငန်းစဉ်ဖြစ်ပြီး လိုအပ်သော data ကို ခွဲခြားသတ်မှတ်၍ အဓိပ္ပာယ်နှင့် ဆက်နွယ်မှုကို စိစစ်ကာ naming convention ဖြင့် စံသတ်မှတ်ပြီး synonym/homonym မဖြစ်စေရန် metadata များကို <strong>DD/D (Data Dictionary/Directory)</strong> တွင် မှတ်တမ်းတင်ကာ <strong>entity</strong> (စီမံခန့်ခွဲသည့် အရာ၊ rectangle ဖြင့် ပြသည်)၊ <strong>relationship</strong> (entity အချင်းချင်း ဆက်နွယ်မှု၊ rhombus ဖြင့် ပြသည်) နှင့် <strong>attribute</strong> (ဂုဏ်သတ္တိ၊ ellipse ဖြင့် ပြသည်) တို့ဖြင့် ဖွဲ့စည်းသော <strong>E-R model (E-R diagram)</strong> ကို အသုံးပြုပါတယ်။<br><br><strong>Cardinality &amp; Notation</strong><br>Relationship ၏ <strong>cardinality (multiplicity)</strong> တွင် <strong>one-to-one</strong>၊ <strong>one-to-many</strong> နှင့် <strong>many-to-many</strong> တို့ ပါဝင်ပြီး Many ကို <strong>*</strong>၊ <strong>M</strong> သို့မဟုတ် <strong>N</strong> ဟု ဖော်ပြနိုင်သကဲ့သို့ entity နှစ်ခုကို မျဉ်းဖြင့် တိုက်ရိုက်ဆက်သွယ်ရာတွင် မြှားပါပါက Many ကို ဆိုလိုပါတယ်။",
+    "children": []
+  },
+  "4.1.2.4": {
+    "title": "1-2-4 Logical Design of Databases",
+    "text": "<strong>Keys, Constraints &amp; Functional Dependency</strong><br>အကောင်အထည်ဖော်မည့် database အလိုက် logical data model ဖန်တီးခြင်းဖြစ်ပြီး (structured database တွင် file/record/field၊ RDB တွင် table/tuple/attribute) tuple တစ်ခုချင်းစီကို သီးခြားခွဲခြားသတ်မှတ်သည့် <strong>primary key</strong> (composite key ဖြစ်နိုင်ပြီး <strong>non-NULL constraint</strong> နှင့် <strong>unique constraint</strong> ရှိသည်)၊ အခြား table ၏ primary key ကို ညွှန်ပြသည့် <strong>foreign key</strong> (<strong>referential constraint</strong> ရှိပြီး အားလုံးကို <strong>consistency constraint</strong> ဟု ခေါ်သည်) နှင့် attribute တစ်ခု သိရှိလျှင် အခြား attribute ကို တိကျစွာ သတ်မှတ်နိုင်သည့် <strong>functional dependency</strong> တို့ကို ထည့်သွင်းစဉ်းစားပါတယ်။<br><br><strong>Normalization (1NF, 2NF &amp; 3NF)</strong><br>UNF မှစ၍ <strong>1st normal form</strong> (ထပ်နေသော/iterative field နှင့် derived field များကို ဖယ်ရှားခြင်း)၊ <strong>2nd normal form</strong> (composite primary key ၏ အစိတ်အပိုင်းတစ်ခုခုကိုသာ မှီခိုနေသော <strong>partial functional dependency</strong> ကို ခွဲထုတ်ခြင်း) နှင့် <strong>3rd normal form</strong> (primary key မဟုတ်သော field ကို မှီခိုနေသော <strong>transitive functional dependency</strong> ကို ခွဲထုတ်၍ <strong>full functional dependency</strong> ရရှိစေခြင်း—ဥပမာ Voucher မှ Voucher၊ Details၊ Product၊ Customer သို့ ခွဲခြင်း) တို့အထိ အဆင့်ဆင့် ပြုလုပ်သော်လည်း လုပ်ငန်းဆောင်ရွက်မှု ထိရောက်မှုအရ 3NF ကို အမြဲမသုံးဘဲ derived field ကို ထိန်းသိမ်းထားနိုင်ပါတယ်။",
+    "children": []
+  },
+  "4.1.2.5": {
+    "title": "1-2-5 Physical Design of Databases",
+    "text": "<strong>Data Types, Storage Mapping &amp; Indexing</strong><br>အကောင်အထည်ဖော်မည့် database product အလိုက် physical data model ဖန်တီးသည့် လုပ်ငန်းစဉ်ဖြစ်ပြီး attribute တစ်ခုစီအတွက် အသင့်တော်ဆုံး <strong>data type</strong> ရွေးချယ်ခြင်း၊ memory format နှင့် hard disk ပေါ်ရှိ mapping ကို စိစစ်ခြင်း၊ မျှော်မှန်း data ပမာဏအလိုက် လိုအပ်သော disk capacity ခန့်မှန်းခြင်းနှင့် processing/access efficiency စသည်တို့ကို အကဲဖြတ်ခြင်းတို့ ပါဝင်ကာ ရှာဖွေမှုတွင် မကြာခဏ သုံးသော attribute များအတွက် <strong>index (search key)</strong> သတ်မှတ်ခြင်းဖြင့် search efficiency ကို သိသိသာသာ တိုးတက်စေနိုင်သော်လည်း index သိမ်းဆည်းရန် disk capacity လိုအပ်ပြီး update လုပ်ရာတွင် ပုံမှန်ထက် အချိန်ပိုကြာပါတယ်။",
+    "children": []
+  },
+  "4.1.3": {
+    "title": "1-3 DBMS (DataBase Management System)",
+    "text": "",
+    "children": [
+      "4.1.3.1",
+      "4.1.3.2",
+      "4.1.3.3"
+    ]
+  },
+  "4.1.3.1": {
+    "title": "1-3-1 Database Definition Function",
+    "text": "<strong>Three-Schema Architecture</strong><br>Database ၏ logical structure၊ storage structure နှင့် physical structure တို့ကို ဖော်ပြသည့် <strong>schema</strong> ကို သတ်မှတ်ပေးသည့် လုပ်ဆောင်ချက်ဖြစ်ပြီး ယေဘုယျအားဖြင့် <strong>conceptual schema (schema)</strong> (database တစ်ခုလုံး၏ logical structure နှင့် အမည်ကို သတ်မှတ်ပြီး <strong>DDL</strong> ဖြင့် ရေးသားသည်)၊ <strong>external schema (subschema)</strong> (အသုံးပြုသူ၏ ရှုထောင့်မှ လိုအပ်သော အပိုင်းကိုသာ ဖော်ပြပြီး <strong>DDL</strong> နှင့် <strong>DML</strong> ဖြင့် သတ်မှတ်သည်) နှင့် <strong>internal schema (storage schema)</strong> (storage area နှင့် organization method စသော physical structure ကို သတ်မှတ်ပြီး <strong>DSDL</strong> ဖြင့် ရေးသားသည်) ဟူသော three-schema architecture ဖြင့် သတ်မှတ်ပါတယ်။",
+    "children": []
+  },
+  "4.1.3.2": {
+    "title": "1-3-2 Database Manipulation Function",
+    "text": "<strong>Host Language &amp; Independent Language Systems</strong><br>DBMS မှ ပံ့ပိုးပေးသော database language (ဥပမာ RDB တွင် <strong>SQL</strong>) အသုံးပြုမှု ပတ်ဝန်းကျင်ကို ဖန်တီးပေးသည့် လုပ်ဆောင်ချက်ဖြစ်ပြီး high-level language ဖြင့် SQL ကို execute လုပ်သော <strong>host language system</strong> (program ထဲတွင် ထည့်ရေးသည့် <strong>embedded SQL</strong> နှင့် external module အဖြစ် ဖန်တီးခေါ်ယူသည့် <strong>module language system</strong>) နှင့် သီးခြား execute လုပ်သော <strong>independent language system</strong> (command line မှ ရိုက်ထည့်သည့် <strong>interactive SQL</strong>၊ parameter ပါ command ဖြင့် ခေါ်ယူသည့် <strong>command-driven method</strong> နှင့် PC DBMS များတွင် form မှ သတ်မှတ်ချက်ထည့်၍ <strong>query</strong> အဖြစ် ပြောင်းလဲလုပ်ဆောင်ခြင်း) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "4.1.3.3": {
+    "title": "1-3-3 Database Control Function",
+    "text": "<strong>Maintenance, Exclusive Control &amp; Deadlock</strong><br>Database ၏ data integrity ကို ထိန်းသိမ်းရန် <strong>double update</strong> (program နှစ်ခုက data တစ်ခုတည်းကို တစ်ပြိုင်နက် update လုပ်သဖြင့် overwrite ဖြစ်ခြင်း) ကဲ့သို့သော ပြဿနာများကို <strong>exclusive control</strong> (ဥပမာ <strong>lock system</strong> ရှိ ဖတ်ရန်သာ ခွင့်ပြုသော <strong>shared lock</strong> နှင့် ဖတ်ခြင်း/ရေးခြင်း နှစ်မျိုးလုံး ပိတ်ပင်သော <strong>exclusive lock</strong>၊ သို့မဟုတ် <strong>semaphore system</strong>) ဖြင့် ဖြေရှင်းပြီး lock ကြောင့် program များစွာ ရပ်တန့်သွားသော <strong>deadlock</strong> ဖြစ်နိုင်ခြေကို lock granularity လျှော့ချခြင်းဖြင့် လျှော့ချနိုင်ပါတယ်။<br><br><strong>Security Protection, Failure Recovery &amp; ACID</strong><br>လုံခြုံရေးအတွက် <strong>encryption</strong>၊ <strong>access rights setting</strong> (connect၊ search၊ new registration၊ delete၊ update)၊ <strong>password setting</strong> နှင့် <strong>journal file (log file)</strong> မှတ်တမ်းတင်ခြင်းတို့ကို အသုံးပြုပြီး failure ဖြစ်ပွားပါက <strong>backup file</strong>၊ <strong>commit</strong> နှင့် <strong>checkpoint</strong> များကို အသုံးပြု၍ physical failure အတွက် <strong>rollforward (redo)</strong>၊ logical fault အတွက် <strong>rollback (undo)</strong>၊ <strong>warm start</strong>၊ <strong>cold start</strong> နှင့် <strong>reorganization</strong> တို့ဖြင့် ပြန်လည်ရယူကာ transaction များတွင် <strong>ACID</strong> (<strong>Atomicity</strong>၊ <strong>Consistency</strong>၊ <strong>Isolation</strong>၊ <strong>Durability</strong>) ဂုဏ်သတ္တိများ ရှိရပါတယ်။",
+    "children": []
+  },
+  "4.2": {
+    "title": "2 SQL",
+    "text": "<strong>Overview &amp; Reference Tables</strong><br>Relational database အသုံးပြုရန် database language ဖြစ်ပြီး data ကို သတ်မှတ်သည့် <strong>DDL</strong>၊ data ကို ကိုင်တွယ်သည့် <strong>DML</strong> စသည်တို့ ပါဝင်ကာ primary key များ သတ်မှတ်ထားသော <strong>Student</strong> (<strong>StudentNumber</strong>၊ <strong>Name</strong>၊ <strong>Gender</strong>)၊ <strong>Subject</strong> (<strong>SubjectNumber</strong>၊ <strong>SubjectName</strong>) နှင့် <strong>Score</strong> (<strong>StudentNumber</strong>၊ <strong>SubjectNumber</strong>၊ <strong>Score</strong>၊ <strong>ExaminationDate</strong>) table များဖြင့် အခြေခံအသုံးပြုပုံကို ရှင်းပြထားပါတယ်။",
+    "children": [
+      "4.2.1",
+      "4.2.2"
+    ]
+  },
+  "4.2.1": {
+    "title": "2-1 Data Definition",
+    "text": "",
+    "children": [
+      "4.2.1.1",
+      "4.2.1.2",
+      "4.2.1.3",
+      "4.2.1.4",
+      "4.2.1.5"
+    ]
+  },
+  "4.2.1.1": {
+    "title": "2-1-1 Definition of Database",
+    "text": "<strong>CREATE DATABASE Statement</strong><br>Database တစ်ခုကို သတ်မှတ်ရန် <strong>CREATE DATABASE name</strong> statement ကို အသုံးပြုပြီး ဥပမာအားဖြင့် Performance ManagementDB ကို <strong>CREATE DATABASE PerformanceManagementDB</strong> ဟု သတ်မှတ်ပါတယ်။",
+    "children": []
+  },
+  "4.2.1.2": {
+    "title": "2-1-2 Definition of Tables",
+    "text": "<strong>CREATE TABLE, Data Types &amp; Constraints</strong><br>Table တစ်ခုကို သတ်မှတ်ရန် <strong>CREATE TABLE</strong> statement ကို အသုံးပြုပြီး character type များဖြစ်သည့် <strong>CHAR</strong> (1 byte)၊ <strong>NCHAR</strong> (2 bytes)၊ numeric type များဖြစ်သည့် <strong>INT</strong>၊ <strong>DEC</strong> နှင့် date type <strong>DATE</strong> တို့ကို သတ်မှတ်နိုင်ကာ <strong>PRIMARY KEY</strong> (non-NULL + unique)၊ <strong>FOREIGN KEY</strong> (referential constraint)၊ <strong>NOT NULL</strong>၊ <strong>UNIQUE</strong> နှင့် <strong>CHECK</strong> constraint များကို column constraint သို့မဟုတ် table constraint အဖြစ် ထည့်သွင်းနိုင်ပါတယ်။<br><br><strong>Example &amp; ALTER TABLE</strong><br>ဥပမာ <strong>Score</strong> table တွင် <strong>Score &gt;= 0</strong> check constraint၊ <strong>ExaminationDate NOT NULL</strong>၊ composite <strong>PRIMARY KEY (StudentNumber, SubjectNumber)</strong> နှင့် <strong>Student</strong>/<strong>Subject</strong> သို့ ညွှန်ပြသော <strong>FOREIGN KEY</strong> များကို သတ်မှတ်ထားပြီး ဖွဲ့စည်းပုံပြင်ဆင်ရန် <strong>ALTER TABLE</strong> (ဥပမာ <strong>ADD</strong>၊ <strong>MODIFY</strong>) ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "4.2.1.3": {
+    "title": "2-1-3 Definition of View",
+    "text": "<strong>Virtual Tables, CREATE VIEW &amp; Update Constraints</strong><br>မူလ base table များမှ virtual အဖြစ် သတ်မှတ်ထားပြီး external schema နှင့် ကိုက်ညီသော table ဖြစ်ကာ <strong>CREATE VIEW Name AS SELECT ...</strong> (ဥပမာ <strong>CREATE VIEW Name AS SELECT StudentNumber, Name FROM Student</strong>) ဖြင့် သတ်မှတ်၍ အသုံးပြုမှုအတိုင်းအတာကို ကန့်သတ်နိုင်သဖြင့် security protection နှင့် maintenance အတွက် အထောက်အကူပြုကာ table အသစ် မဖန်တီးဘဲ view ကို update လုပ်ပါက မူလ table တွင်လည်း ရောင်ပြန်ဟပ်သောကြောင့် set function သုံးသော view ကဲ့သို့ 1:1 ဆက်နွယ်မှု မရှိသည့် view များကို update မလုပ်နိုင်ပါ။",
+    "children": []
+  },
+  "4.2.1.4": {
+    "title": "2-1-4 Definition of Access Right",
+    "text": "<strong>GRANT, Privileges &amp; REVOKE</strong><br>Security protection အတွက် အသုံးပြုသူတစ်ဦးချင်းစီ၏ ခွင့်ပြုချက်ကို သတ်မှတ်ရန် <strong>GRANT Privilege 1, Privilege 2, ... ON TableName TO Identifier</strong> ကို အသုံးပြုပြီး <strong>SELECT</strong> (refer)၊ <strong>INSERT</strong> (add)၊ <strong>DELETE</strong> (delete)၊ <strong>UPDATE</strong> (update)၊ <strong>REFERENCES</strong> (redefine) နှင့် <strong>ALL PRIVILEGES</strong> တို့ကို သတ်မှတ်နိုင်ကာ (ဥပမာ <strong>GRANT SELECT, UPDATE ON Student TO EducationAffairsoffice</strong>) ခွင့်ပြုထားသော အခွင့်အရေးကို ပြန်လည်ရုပ်သိမ်းရန် <strong>REVOKE</strong> statement ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "4.2.1.5": {
+    "title": "2-1-5 Data Storage",
+    "text": "<strong>Tuple Insertion &amp; Storage Programs</strong><br>Database အသုံးပြုရန် ပြင်ဆင်မှုအနေဖြင့် table ထဲသို့ data ထည့်သွင်းခြင်းဖြစ်ပြီး data ပမာဏနည်းချိန်တွင် သင့်လျော်သော <strong>INSERT</strong> statement (<strong>INSERT INTO Table name VALUES (Data 1, Data 2, ...)</strong>၊ ဥပမာ <strong>INSERT INTO Subject VALUES ('K11', 'English I')</strong>) ဖြင့် tuple (record) အလိုက် ထည့်သွင်းခြင်းနှင့် data ပမာဏများချိန်တွင် ပိုမိုထိရောက်သော host language system သို့မဟုတ် utility program ရှိ <strong>data storage program</strong> ကို အသုံးပြုခြင်းဟူသော နည်းလမ်းနှစ်မျိုး ရှိပါတယ်။",
+    "children": []
+  },
+  "4.2.2": {
+    "title": "2-2 Data Manipulation",
+    "text": "",
+    "children": [
+      "4.2.2.1",
+      "4.2.2.2",
+      "4.2.2.3",
+      "4.2.2.4",
+      "4.2.2.5",
+      "4.2.2.6",
+      "4.2.2.7"
+    ]
+  },
+  "4.2.2.1": {
+    "title": "2-2-1 Reference without Specifying Conditions",
+    "text": "<strong>Projection, SELECT &amp; Modifiers</strong><br>သတ်မှတ်ချက်မထည့်ဘဲ data ထုတ်ယူခြင်းသည် relational operation ဖြစ်သည့် <strong>Projection</strong> နှင့် ကိုက်ညီပြီး <strong>SELECT Column name 1, Column name 2, ... FROM Table name</strong> ကို အသုံးပြုကာ column နေရာတွင် <strong>*</strong> ထည့်ပါက column အားလုံးကို ထုတ်ယူပြီး <strong>DISTINCT</strong> ထည့်ပါက ထပ်နေသော ရလဒ်များကို ဖယ်ရှားပေးပါတယ် (ဥပမာ <strong>SELECT * FROM Student</strong>၊ <strong>SELECT Gender FROM Student</strong> နှင့် <strong>SELECT DISTINCT Gender FROM Student</strong>).",
+    "children": []
+  },
+  "4.2.2.2": {
+    "title": "2-2-2 Reference with Specifying Conditions",
+    "text": "<strong>Selection, WHERE Clause &amp; Operators</strong><br>သတ်မှတ်ချက်ထည့်သွင်း၍ data ထုတ်ယူခြင်းသည် relational operation ဖြစ်သည့် <strong>Selection</strong> နှင့် ကိုက်ညီပြီး <strong>SELECT ... FROM ... WHERE ...</strong> ကို အသုံးပြုကာ comparison operator များ (<strong>=</strong>၊ <strong>&lt;&gt;</strong>၊ <strong>&lt;</strong>၊ <strong>&lt;=</strong>၊ <strong>&gt;</strong>၊ <strong>&gt;=</strong>)၊ logical operator များ (<strong>AND</strong>၊ <strong>OR</strong>၊ <strong>NOT</strong>) နှင့် အထူးအခြေအနေများ (<strong>BETWEEN ... AND ...</strong>၊ <strong>LIKE</strong> wildcard <strong>%</strong> နှင့် <strong>_</strong>၊ <strong>IS NULL</strong>) တို့ဖြင့် စစ်ထုတ်နိုင်ပြီး <strong>AND</strong> နှင့် <strong>OR</strong> ရောသုံးချိန်တွင် evaluation order မှန်ကန်စေရန် ကွင်းစကွင်းပိတ် <strong>()</strong> ထည့်ရန် လိုအပ်ပါတယ်။",
+    "children": []
+  },
+  "4.2.2.3": {
+    "title": "2-2-3 Grouping of Data",
+    "text": "<strong>GROUP BY, Set Functions &amp; HAVING</strong><br>Attribute တစ်ခုတွင် တူညီသောတန်ဖိုးရှိသည့် tuple များကို စုစည်းကိုင်တွယ်ရန် <strong>GROUP BY</strong> clause ကို အသုံးပြုပြီး <strong>set functions (aggregate functions)</strong> များဖြစ်သည့် <strong>SUM</strong>၊ <strong>AVG</strong>၊ <strong>MIN</strong>၊ <strong>MAX</strong> နှင့် <strong>COUNT</strong> (<strong>COUNT(*)</strong>၊ <strong>COUNT(DISTINCT Column name)</strong>) တို့ဖြင့် တွက်ချက်ကာ <strong>AS</strong> ဖြင့် column အမည်သစ် သတ်မှတ်နိုင်ပြီး aggregate condition များအတွက် <strong>HAVING</strong> ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "4.2.2.4": {
+    "title": "2-2-4 Sorting of Data",
+    "text": "<strong>ORDER BY, ASC/DESC &amp; Column Position</strong><br>ထုတ်ယူရရှိသော ရလဒ်များကို သတ်မှတ်ထားသော attribute အလိုက် ပြန်လည်စီရန် <strong>ORDER BY</strong> clause ကို အသုံးပြုပြီး <strong>ASC</strong> (ascending၊ default) နှင့် <strong>DESC</strong> (descending) တို့ဖြင့် စီနိုင်ကာ တန်ဖိုးတူ record များအတွက် မူလမှတ်တမ်းတင်ထားသည့် အစီအစဉ်ကို ယေဘုယျအားဖြင့် ထိန်းသိမ်းထားပြီး ဘယ်ဘက်မှစ၍ မည်မျှမြောက် column ဖြစ်ကြောင်း ဂဏန်းဖြင့်လည်း သတ်မှတ်နိုင်ပါတယ် (ဥပမာ <strong>ORDER BY Score DESC</strong> နှင့် <strong>GROUP BY StudentNumber ORDER BY 2</strong>).",
+    "children": []
+  },
+  "4.2.2.5": {
+    "title": "2-2-5 Joining the Tables",
+    "text": "<strong>Cross Join, Equijoin &amp; Correlation Names</strong><br>Table နှစ်ခု သို့မဟုတ် ထို့ထက်ပိုသော table များကို ပေါင်းစပ်ရန် <strong>FROM</strong> clause တွင် ထည့်သွင်းခြင်းဖြင့် tuple အားလုံး၏ direct product ဖြစ်သည့် <strong>cross join</strong> (<strong>SELECT * FROM α, β</strong>) ရရှိပြီး သက်ဆိုင်ရာ column တန်ဖိုးတူညီသော tuple များကို <strong>WHERE</strong> ဖြင့် ထုတ်ယူခြင်းကို <strong>equijoin</strong> (<strong>WHERE α.Y = β.Y</strong>) ဟု ခေါ်ကာ correlation name (ဥပမာ <strong>Score X, Subject Y</strong>) သုံးခြင်းဖြင့် ရေးသားပုံကို ပိုမိုရှင်းလင်းစေနိုင်ပါတယ်။<br><br><strong>JOIN Specification</strong><br><strong>JOIN</strong> specification ဖြင့် <strong>CROSS JOIN</strong> (direct product)၊ <strong>INNER JOIN</strong> (joining condition ပါ equijoin၊ <strong>ON</strong> clause ဖြင့်) နှင့် <strong>OUTER JOIN</strong> (condition မကိုက်ညီလျှင်ပင် priority table ၏ tuple အားလုံး ထုတ်ယူသည့် <strong>LEFT OUTER JOIN</strong> နှင့် <strong>RIGHT OUTER JOIN</strong>) တို့ကို လုပ်ဆောင်နိုင်ပါတယ်။",
+    "children": []
+  },
+  "4.2.2.6": {
+    "title": "2-2-6 Sub Reference (Subquery)",
+    "text": "<strong>Independent Subquery &amp; Predicates</strong><br>Table တစ်ခု၏ ရှာဖွေရလဒ်ကို အခြေခံ၍ အခြား table တစ်ခုကို ရှာဖွေခြင်းဖြစ်ပြီး ကွင်းစကွင်းပိတ် <strong>()</strong> အတွင်းရှိ <strong>subquery statement</strong> ကို သီးခြား execute လုပ်၍ <strong>main query statement</strong> ၏ condition အဖြစ် သုံးနိုင်ကာ <strong>IN</strong> (<strong>= ANY</strong> နှင့်တူညီ)၊ <strong>ANY</strong> နှင့် <strong>ALL</strong> predicate များကို အသုံးပြုပါတယ်။<br><br><strong>Correlated Subquery, EXISTS &amp; NOT</strong><br>Main query မှ table item ကို condition အဖြစ် သုံးသော <strong>correlation subquery</strong> ကို သီးခြား execute မလုပ်နိုင်ဘဲ main query ၏ tuple များကို တစ်ကြောင်းချင်း ယူ၍ စစ်ဆေးကာ row တစ်ခု သို့မဟုတ် ထို့ထက်ပို၍ ထွက်မထွက်ကို <strong>EXISTS</strong> ဖြင့် ဆုံးဖြတ်ပြီး <strong>NOT IN</strong> နှင့် <strong>NOT EXISTS</strong> တို့ဖြင့်လည်း တွဲဖက်အသုံးပြုနိုင်ပါတယ်။",
+    "children": []
+  },
+  "4.2.2.7": {
+    "title": "2-2-7 Other Methods of Using SQL",
+    "text": "<strong>DML Statements</strong><br>Table ထဲသို့ tuple အသစ်ထည့်ရန် <strong>INSERT INTO Table name VALUES (Data 1, Data 2, ...)</strong>၊ ရှိပြီးသား data ကို ပြင်ဆင်ရန် <strong>UPDATE Table name SET Column name = Updated value WHERE ...</strong> နှင့် tuple များကို ဖျက်ရန် <strong>DELETE FROM Table name WHERE ...</strong> statement များကို အသုံးပြုပါတယ်။<br><br><strong>Cursor &amp; Dynamic SQL</strong><br>Host language (embedded SQL) သည် record အလိုက် ကိုင်တွယ်ပြီး SQL သည် set အလိုက် ကိုင်တွယ်သောကြောင့် row တစ်ကြောင်းချင်း ဖတ်ယူပေးရန် <strong>cursor</strong> ကို အသုံးပြုကာ <strong>DECLARE CURSOR</strong>၊ <strong>OPEN</strong>၊ <strong>FETCH ... INTO ...</strong> နှင့် <strong>CLOSE</strong> statement များဖြင့် စီမံခန့်ခွဲပြီး execution အချိန်တွင် <strong>PREPARE</strong> ဖြင့် <strong>SELECT</strong> statement ကို ပြင်ဆင်သည့် <strong>Dynamic SQL</strong> လည်း ရရှိနိုင်ပါတယ်။",
+    "children": []
+  },
+  "4.3": {
+    "title": "3 Various Databases",
+    "text": "",
+    "children": [
+      "4.3.1",
+      "4.3.2",
+      "4.3.3"
+    ]
+  },
+  "4.3.1": {
+    "title": "3-1 Distributed Database",
+    "text": "<strong>Architecture, Transparency &amp; Consistency</strong><br>နေရာများစွာတွင် ခွဲဝေတည်ဆောက်ထားသော database များကို တစ်ခုတည်းအဖြစ် ကိုင်တွယ်သည့် နည်းပညာဖြစ်ပြီး central database ၏ fault ကြောင့် စနစ်တစ်ခုလုံး ထိခိုက်ခြင်းနှင့် network congestion တို့ကို လျှော့ချပေးကာ <strong>RDA (Remote Database Access)</strong> ဖြင့် <strong>transparency</strong> ရရှိသော်လည်း security management နှင့် data duplication ကြောင့် consistency ပျက်စီးနိုင်ခြေ ရှိပါတယ်။<br><br><strong>Two-Phase Commitment &amp; Replication</strong><br>ချက်ချင်း update လိုအပ်ချိန်တွင် <strong>two-phase commitment</strong> (1st phase တွင် update ဖြစ်နိုင်ခြေ စစ်ဆေးပြီး 2nd phase တွင် အားလုံးအဆင်ပြေပါက <strong>commit</strong>၊ တစ်ခုခုမရပါက <strong>rollback</strong>؛ စစ်ဆေးမှုမပါဘဲ ညွှန်ကြားခြင်းမှာ one-phase commitment) ကို သုံးပြီး ချက်ချင်း update မလိုအပ်ချိန်တွင် သတ်မှတ်အချိန်အလိုက် copy သို့ update ထင်ဟပ်စေသော <strong>replication</strong> ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "4.3.2": {
+    "title": "3-2 Data Warehouse",
+    "text": "<strong>OLAP, ETL &amp; Data Mining</strong><br>ကုမ္ပဏီတစ်ခုလုံး၏ ဆုံးဖြတ်ချက်အတွက် <strong>OLTP</strong> မှ data များကို ထုတ်ယူ၍ <strong>OLAP</strong> ဖြင့် ခွဲခြမ်းစိတ်ဖြာသည့် multi-dimensional database ဖြစ်ပြီး raw data ကို ပြုပြင်ထည့်သွင်းသည့် <strong>ETL (Extract/Transform/Load)</strong>၊ ထပ်နေမှုနှင့် notation မညီညွတ်မှုများကို ဖယ်ရှားသည့် <strong>data cleansing</strong> နှင့် ဝယ်ယူမှုပုံစံများကဲ့သို့ regularity များကို ရှာဖွေသည့် <strong>data mining</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Star Schema, Cluster Analysis &amp; Data Mart</strong><br>ခွဲခြမ်းစိတ်ဖြာမှုအတွက် radial ပုံစံဖြင့် ဖွဲ့စည်းထားသော <strong>star schema</strong>၊ similarity တိုင်းတာ၍ အုပ်စုဖွဲ့ပြီး dendrogram ဖြင့် ပြသသည့် <strong>cluster analysis</strong> နှင့် <strong>big data</strong> ခေတ်တွင် သီးခြားဌာနအတွက် လိုအပ်သော data ကိုသာ ထုတ်ယူထားသည့် အသေးစား <strong>data mart</strong> တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "4.3.3": {
+    "title": "3-3 Other Related Techniques",
+    "text": "<strong>IRDS &amp; Special Databases</strong><br>Data ၏ attribute၊ အဓိပ္ပာယ်နှင့် သိုလှောင်ရာနေရာ စသည့် metadata များကို DD/D တွင် စီမံသည့် <strong>IRDS</strong> နှင့်အတူ အခပေး <strong>commercial database</strong> (thesaurus search ပါဝင်)၊ data နှင့် procedure ကို encapsulate လုပ်ထားသည့် <strong>OODB</strong>၊ image/audio ကိုင်တွယ်နိုင်သည့် <strong>multimedia database</strong>၊ keyword ဖြင့် ရှာဖွေနိုင်သော <strong>hypertext/hypermedia database</strong> နှင့် tag/structure ကို မူလအတိုင်း ထိန်းသိမ်းသည့် <strong>XML database</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Database Integration Techniques</strong><br>မတူညီသော application သို့မဟုတ် DBMS များအကြား data ကို ချိတ်ဆက်ရန် <strong>data mapping</strong> (data map table) နှင့် Java မှ DBMS သီးခြားမခွဲခြားဘဲ database များကို ချိတ်ဆက်အသုံးပြုနိုင်သည့် <strong>JDBC</strong> API တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  }
+}

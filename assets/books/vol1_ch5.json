@@ -1,0 +1,227 @@
+{
+  "ROOT": {
+    "title": "Chapter 5: Network",
+    "text": "",
+    "children": [
+      "5.1",
+      "5.2",
+      "5.3",
+      "5.4",
+      "5.5"
+    ]
+  },
+  "5.1": {
+    "title": "1 Network Mechanism",
+    "text": "",
+    "children": [
+      "5.1.1",
+      "5.1.2",
+      "5.1.3",
+      "5.1.4",
+      "5.1.5"
+    ]
+  },
+  "5.1.1": {
+    "title": "1-1 Types and Characteristics of Networks",
+    "text": "<strong>LAN, WAN, Connections &amp; Billing</strong><br>ကုမ္ပဏီတွင်းကဲ့သို့ ကျဉ်းသောနယ်ပယ်တွင် private line ဖြင့် တည်ဆောက်သော <strong>LAN</strong> နှင့် Internet ကဲ့သို့ ကျယ်ဝန်းသော <strong>WAN</strong> ဟူ၍ ရှိပြီး wired (leased line၊ public telephone network၊ <strong>PLC</strong>) သို့မဟုတ် wireless (sensor network၊ ubiquitous computing) ဖြစ်နိုင်ကာ <strong>ISP</strong> မှတစ်ဆင့် ချိတ်ဆက်ရာတွင် <strong>metered-rate system</strong>၊ <strong>flat-rate system</strong> နှင့် <strong>two-part tariff system</strong> ဟူသော billing စနစ်များကို အသုံးပြုပါတယ်။<br><br><strong>Quality Indicators, Capacity Planning &amp; QoS</strong><br>အရည်အသွေးကို <strong>line speed/line capacity</strong> (bps၊ <strong>Effective line speed = Line speed × Line utilization rate</strong> ဖြင့် <strong>capacity planning</strong> တွက်ချက်)၊ <strong>bit error rate</strong> (ဥပမာ $10^{-4}$) နှင့် <strong>traffic density</strong> (erlang) / <strong>lost-call rate</strong> တို့ဖြင့် တိုင်းတာပြီး <strong>QoS</strong> (bandwidth control၊ priority control ဖြင့် minimum speed အာမခံသော guarantee-type) နှင့် <strong>best effort-type</strong> ဟူ၍ ခွဲခြားနိုင်ပါတယ်။",
+    "children": []
+  },
+  "5.1.2": {
+    "title": "1-2 Basic Configuration of a Network",
+    "text": "<strong>DTE, Communication Lines &amp; DCE</strong><br>Data processing system ဖြစ်သော <strong>DTE</strong> (terminal နှင့် host computer၊ <strong>CCU</strong>၊ <strong>PBX</strong>/<strong>CTI</strong>၊ <strong>MDF</strong>/<strong>IDF</strong>) နှင့် physical transmission path ဖြစ်သော <strong>communication line</strong> (analog၊ digital) တို့ကို ချိတ်ဆက်ပေးသည့် <strong>DCE</strong> များတွင် <strong>MODEM</strong> (analog)၊ <strong>DSU</strong> (digital)၊ <strong>NCU</strong> (dial)၊ <strong>TA</strong> (ISDN) နှင့် splitter ပါသော <strong>ADSL modem</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>Terminal Interfaces (ITU-T)</strong><br>DTE နှင့် DCE အကြား connector နှင့် signal စံနှုန်းများအတွက် <strong>ITU-T</strong> recommendations များတွင် analog line အတွက် <strong>V series</strong> (ဥပမာ V.24)၊ digital line အတွက် <strong>X series</strong> (ဥပမာ X.25) နှင့် ISDN အတွက် <strong>I series</strong> (ဥပမာ I.430) တို့ သတ်မှတ်ထားပါတယ်။",
+    "children": []
+  },
+  "5.1.3": {
+    "title": "1-3 Basic Techniques of a Network",
+    "text": "",
+    "children": [
+      "5.1.3.1",
+      "5.1.3.2",
+      "5.1.3.3",
+      "5.1.3.4",
+      "5.1.3.5"
+    ]
+  },
+  "5.1.3.1": {
+    "title": "1-3-1 Modulation Method",
+    "text": "<strong>AM, FM &amp; PM (Analog Modulation)</strong><br>Analog line ပေါ်တွင် digital signal ပို့ရန် modem ဖြင့်ပြောင်းလဲသည့် နည်းလမ်းများတွင် ON/OFF ဖြင့်ဖော်ပြပြီး noise ထိခိုက်လွယ်သော <strong>AM</strong>၊ low/high frequency ဖြင့်ဖော်ပြပြီး noise ခံနိုင်ရည်ကောင်းသော <strong>FM</strong> နှင့် waveform shift ဖြင့် bit များစွာပို့နိုင်သော <strong>PM</strong> (BPSK၊ QPSK၊ DBPSK၊ unit: baud) တို့ ပါဝင်ပါတယ်။<br><br><strong>PCM (Digital Encoding of Voice)</strong><br>Voice (analog) signal ကို digital အဖြစ်ပြောင်းလဲသည့် <strong>PCM</strong> တွင် ပုံမှန်ကြားကာလအလိုက် တိုင်းတာသည့် <strong>sampling</strong> (sampling frequency)၊ အနီးဆုံးကိန်းပြည့်သို့ ဝိုင်းစေသည့် <strong>quantization</strong> နှင့် binary အဖြစ်ပြောင်းလဲသည့် <strong>encoding</strong> (quantization bit rate) ဟူသော အဆင့်သုံးဆင့် ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.1.3.2": {
+    "title": "1-3-2 Synchronization Method",
+    "text": "<strong>Start-Stop &amp; SYN Synchronization</strong><br>ပို့သူနှင့် လက်ခံသူအကြား timing ကိုက်ညီစေရန် အသုံးပြုပြီး character ခွဲခြားရန် start bit (1 bit) နှင့် stop bit (1–2 bits) ထည့်သည့် asynchronous <strong>start-stop synchronization method</strong> (bit synchronization) နှင့် block ရှေ့တွင် <strong>SYN</strong> (<strong>00010110</strong>) ထည့်၍ 8-bit integral multiple ဖြင့် ပို့ရသည့် <strong>SYN synchronization method</strong> (character synchronization) တို့ ပါဝင်ပါတယ်။<br><br><strong>Flag Synchronization</strong><br>Frame ၏ အစနှင့်အဆုံးတွင် flag (<strong>01111110</strong>) ထည့်ပြီး data တွင် 1 ဆက်တိုက် 5 ခုပါလျှင် 0 ထည့်သွင်းသည့် <strong>bit stuffing</strong> (zero insertion) ဖြင့် 8-bit multiple ကန့်သတ်ချက်မရှိဘဲ frame boundary ကို ရှင်းလင်းစေသည့် <strong>flag synchronization method</strong> (frame synchronization) ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "5.1.3.3": {
+    "title": "1-3-3 Error Control Method",
+    "text": "<strong>Source Coding &amp; Parity Check</strong><br>Communication channel တွင် ဖြစ်ပွားနိုင်သော bit error များကို ထိန်းချုပ်ရန် Shannon ၏ coding theory အရ အဖြစ်များသည်ကို code တိုပေးသည့် <strong>Huffman coding</strong> နှင့် ထပ်နေမှုကို အရှည်ဖြင့်ဖော်ပြသည့် <strong>run length coding</strong> ပါဝင်သော <strong>source coding</strong> (compression) နှင့် redundant bit ထည့်သည့် <strong>channel coding</strong> တို့ ရှိပြီး <strong>parity check</strong> (odd/even parity၊ vertical/horizontal/horizontal-vertical parity) သည် odd error များကို သိရှိနိုင်သော်လည်း even error များကို မသိရှိနိုင်ပါ။<br><br><strong>Checksum, CRC &amp; Hamming Code (ECC)</strong><br>Block အလိုက် စုစုပေါင်းတန်ဖိုးကို နှိုင်းယှဉ်သည့် <strong>checksum</strong>၊ modulo 2 ဖြင့် generating polynomial နှင့် စား၍ burst error များကို သိရှိနိုင်သော <strong>CRC</strong> နှင့် Hamming distance ($m+1$ ဖြင့် $m$-bit detection၊ $2n+1$ ဖြင့် $n$-bit correction) အပေါ်မူတည်၍ 1-bit error ကို ပြင်ဆင်နိုင်သော <strong>Hamming code</strong> (ဥပမာ (7, 4) Hamming code၊ <strong>ECC</strong>) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.1.3.4": {
+    "title": "1-3-4 Switching Method",
+    "text": "<strong>Circuit Switching &amp; Store-and-Forward</strong><br>ပုံသေ leased line မဟုတ်ဘဲ public line များတွင် data ပို့ရန် <strong>circuit switching method</strong> (physical channel သတ်မှတ်၊ batch/high-density အတွက် သင့်တော်၊ speed တူရန်လို၊ delay မရှိ) နှင့် address အလိုက် relay ရွေးချယ်သည့် <strong>store-and-forward switching method</strong> (low-density အတွက် သင့်တော်၊ speed မတူလည်းရ၊ delay နှင့် order ပြောင်းလဲမှု ဖြစ်နိုင်) တို့ ရှိပါတယ်။<br><br><strong>Packet, Frame Relay &amp; ATM Switching</strong><br>Store-and-forward အောက်တွင် <strong>packet switching</strong> (packet အလိုက် error control၊ PT/NPT၊ <strong>PAD</strong>၊ <strong>PVC</strong>/<strong>VC</strong>)၊ variable-length frame ဖြင့် မြန်ဆန်သော <strong>frame relay</strong> (<strong>DLCI</strong>၊ <strong>FRAD</strong>၊ <strong>CIR</strong>) နှင့် 48-byte data + 5-byte header ရှိ fixed-length cell ဖြင့် hardware routing သုံးသော <strong>cell relay/ATM switching</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.1.3.5": {
+    "title": "1-3-5 Other Communication Techniques",
+    "text": "<strong>Transmission, Communication &amp; Connection Methods</strong><br>Bit တစ်ခုချင်း ပို့သော <strong>serial transmission</strong> နှင့် bit များစွာ တစ်ပြိုင်နက် ပို့သော <strong>parallel transmission</strong>၊ တစ်ဖက်တည်း သွားသော <strong>simplex</strong>၊ တစ်လှည့်စီ သွားသော <strong>half duplex</strong> နှင့် နှစ်ဖက်ပြိုင် သွားသော <strong>full duplex</strong> တို့အပြင် <strong>point-to-point</strong>၊ <strong>multi-point (multi-drop)</strong> နှင့် <strong>line concentration</strong> စနစ်များ ပါဝင်ပါတယ်။<br><br><strong>Multiplexing Techniques</strong><br>Line တစ်ခုတည်းမှ data များစွာ ပို့ရန် analog line အတွက် <strong>FDM</strong> (frequency bandwidth)၊ digital line အတွက် <strong>TDM</strong> (time slot)၊ optical fiber အတွက် <strong>WDM</strong> (wavelength) နှင့် mobile communication အတွက် <strong>CDM</strong> (user code) တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "5.1.4": {
+    "title": "1-4 Transmission Control Procedures",
+    "text": "<strong>Types of Controls</strong><br>ထိရောက်တိကျသော data ပို့ဆောင်မှုအတွက် physical connection/disconnection လုပ်သော <strong>line control</strong>၊ timing နှင့် flow control လုပ်သော <strong>synchronous control</strong>၊ error ရှာဖွေပြင်ဆင်သော <strong>error control</strong>၊ logical channel တည်ဆောက်/ပိတ်သိမ်းသော <strong>data link control</strong> နှင့် အကောင်းဆုံးလမ်းကြောင်း ရွေးချယ်သော <strong>routing control</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>5 Phases &amp; Connection Modes</strong><br>Data ပို့ဆောင်မှုကို <strong>Phase 1</strong> (connecting the communication line)၊ <strong>Phase 2</strong> (establishing a data link)၊ <strong>Phase 3</strong> (data transmission)၊ <strong>Phase 4</strong> (terminating a data link) နှင့် <strong>Phase 5</strong> (disconnecting the communication line) အဖြစ် ခွဲခြားထားပြီး leased line တွင် Phase 1 နှင့် 5 မလိုအပ်ဘဲ data link တည်ဆောက်သည့် <strong>connection method</strong>၊ မတည်ဆောက်သည့် <strong>connection-less method</strong>၊ <strong>single link procedure</strong> နှင့် <strong>multilink procedure</strong> တို့ ရှိပါတယ်။",
+    "children": [
+      "5.1.4.1",
+      "5.1.4.2",
+      "5.1.4.3"
+    ]
+  },
+  "5.1.4.1": {
+    "title": "1-4-1 Non-Procedure (TTY Procedure)",
+    "text": "<strong>Overview &amp; Usage</strong><br>Transmission control procedures ကို ထည့်သွင်းစဉ်းစားခြင်းမရှိဘဲ လူကိုယ်တိုင် data ပို့ဆောင်မှုဆိုင်ရာ ထိန်းချုပ်မှုများကို သတ်မှတ်သည့် နည်းလမ်း (<strong>teletype procedure</strong> ဟုလည်း ခေါ်သည်) ဖြစ်ပြီး အနိမ့်ဆုံးအဆင့် ထိန်းချုပ်မှုသာ လုပ်ဆောင်နိုင်သောကြောင့် low-speed line များတွင် အသုံးပြုပါတယ်။<br><br><strong>Synchronization &amp; Error Control</strong><br>Synchronous control အတွက် <strong>start-stop synchronization method</strong> (bit synchronization method) နှင့် error control အတွက် <strong>parity check</strong> (<strong>vertical parity</strong>) တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "5.1.4.2": {
+    "title": "1-4-2 Basic Procedure (Basic Mode Data Transmission Control Procedure)",
+    "text": "<strong>Control, Characters &amp; Message Blocks</strong><br>Block အလိုက် data ပို့ဆောင်ပြီး <strong>transmission control characters</strong> ၁၀ မျိုး (<strong>SOH</strong>၊ <strong>STX</strong>၊ <strong>ETX</strong>၊ <strong>EOT</strong>၊ <strong>ENQ</strong>၊ <strong>ACK</strong>၊ <strong>DLE</strong>၊ <strong>NAK</strong>၊ <strong>SYN</strong>၊ <strong>ETB</strong>) ဖြင့် အပြန်အလှန် ထိန်းချုပ်သည့် နည်းလမ်းဖြစ်ကာ <strong>SYN synchronization method</strong> (character synchronization)၊ <strong>horizontal/vertical parity check</strong> နှင့် <strong>SOH</strong>–<strong>Header</strong>–<strong>STX</strong>–<strong>Text</strong>–<strong>ETX</strong> block ဖွဲ့စည်းပုံတို့ကို အသုံးပြုပါတယ်။<br><br><strong>Establishing a Data Link</strong><br>Point-to-point တွင် <strong>ENQ</strong>/<strong>ACK</strong>/<strong>NAK</strong> ဖြင့် ချိတ်ဆက်သည့် <strong>contention</strong> နှင့် multi-point တွင် control station မှ subsidiary station များကို စစ်ဆေးပို့ဆောင်သည့် <strong>polling/selection</strong> ဟူသော နည်းလမ်းနှစ်မျိုး ရှိပါတယ်။",
+    "children": []
+  },
+  "5.1.4.3": {
+    "title": "1-4-3 HDLC (High Level Data Link Control",
+    "text": "<strong>Frame Format &amp; Frame Types</strong><br>Frame အလိုက် အမြန်ပို့ဆောင်သည့် transmission control procedure ဖြစ်ပြီး <strong>flag synchronization method</strong> နှင့် <strong>CRC</strong> တို့ကို သုံးကာ <strong>F</strong> (<strong>01111110</strong>) – <strong>A</strong> (address, 8-bit) – <strong>C</strong> (control, 8-bit) – <strong>I</strong> (information) – <strong>FCS</strong> (16-bit CRC) – <strong>F</strong> ပုံစံဖြင့် ပို့ပြီး <strong>I frame</strong> (information)၊ <strong>S frame</strong> (supervisory, info field မပါ) နှင့် <strong>U frame</strong> (unnumbered, mode/error) ဟူ၍ ခွဲခြားထားပါတယ်။<br><br><strong>Data Link Modes (NRM, ARM &amp; ABM)</strong><br>Primary/secondary ပါသော <strong>unbalanced data link</strong> တွင် command ရမှ response ပို့သည့် <strong>NRM</strong> နှင့် လွတ်လပ်စွာ ပို့နိုင်သည့် <strong>ARM</strong> တို့ ရှိပြီး combined station ပါသော <strong>balanced data link</strong> တွင် ခွင့်ပြုချက်မလိုဘဲ command/response ပို့နိုင်သည့် <strong>ABM</strong> ကို သုံးကာ control field ၏ sequence number များဖြင့် ဆက်တိုက်ပို့ဆောင်နိုင်ပါတယ်။",
+    "children": []
+  },
+  "5.1.5": {
+    "title": "1-5 Communication Services",
+    "text": "<strong>Public Line &amp; Leased Line Services</strong><br>အများသုံးကွန်ရက်အတွက် <strong>ADSL</strong> (twisted pair၊ uplink 512 kbps–5 Mbps၊ downlink 1.5 Mbps–50 Mbps)၊ <strong>DDX</strong> (DDX-C/DDX-P)၊ <strong>ISDN</strong> (B/D channel)၊ <strong>FTTH</strong> (optical fiber၊ 10–100 Mbps)၊ <strong>mobile communication</strong> (PIAFS၊ tethering၊ LTE) နှင့် <strong>satellite communication</strong> တို့ ပါဝင်ပြီး သီးခြားလိုင်းအတွက် <strong>CATV</strong> (coaxial cable၊ VOD)၊ <strong>wide-area Ethernet</strong> နှင့် <strong>IP-VPN</strong> (Internet VPN နှင့် နှိုင်းယှဉ်) တို့ကို အသုံးပြုပါတယ်။<br><br><strong>Other Communication Services &amp; Techniques</strong><br>ငှားရမ်းထားသော လိုင်းပေါ်တွင် ဝန်ဆောင်မှုထပ်ပေါင်းသည့် <strong>VAN</strong>၊ PHS အခြေပြု <strong>PIAFS</strong> (32 kbps+)၊ ကုမ္ပဏီအချင်းချင်း ငွေပေးငွေယူ အချက်အလက်ဖလှယ်သည့် <strong>EDI</strong> (Web-EDI)၊ VoIP အသုံးပြု <strong>IP telephone</strong> နှင့် broadband ဖြင့် နေရာတိုင်းချိတ်ဆက်နိုင်သော <strong>ubiquitous network</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.2": {
+    "title": "2 Network Architecture",
+    "text": "",
+    "children": [
+      "5.2.1",
+      "5.2.2",
+      "5.2.3"
+    ]
+  },
+  "5.2.1": {
+    "title": "2-1 What is Network Architecture?",
+    "text": "<strong>Protocols &amp; Layered Organization</strong><br>ကွန်ရက်မှတစ်ဆင့် data ကို မှန်ကန်စွာ ပို့ဆောင်နိုင်ရန် signal voltage၊ ပို့ဆောင်မှုနည်းလမ်းနှင့် data format စသည့် သဘောတူညီချက်များ (<strong>protocols</strong>) လိုအပ်ပြီး ကွန်ရက်ကျယ်ပြန့်လာချိန်တွင် ၎င်းတို့ကို စနစ်တကျ အထပ်လိုက် (hierarchical structure) စုစည်းထားသော ယုတ္တိဗေဒဖွဲ့စည်းပုံနှင့် လည်ပတ်မှုမူများကို <strong>network architecture</strong> (JIS အဓိပ္ပာယ်ဖွင့်ဆိုချက်) ဟု ခေါ်ပါတယ်။",
+    "children": []
+  },
+  "5.2.2": {
+    "title": "2-2 OSI (Open Systems Interconnection)",
+    "text": "<strong>7-Layer Reference Model &amp; Entities</strong><br>ISO နှင့် ITU-T တို့က ၁၉၈၃ တွင် ဖော်ဆောင်ခဲ့သော <strong>OSI</strong> basic reference model တွင် <strong>(N) entity</strong>၊ <strong>(N) service</strong>၊ <strong>(N) protocol</strong> နှင့် <strong>(N) connection</strong> တို့ဖြင့် အလွှာ ၇ ထပ် ခွဲခြားထားပြီး အပေါ်ပိုင်း <strong>Application</strong> (FTAM၊ RDA)၊ <strong>Presentation</strong> (abstract/transfer syntax)၊ <strong>Session</strong> (synchronization point၊ token) တို့သည် communication service function ဖြစ်ပါတယ်။<br><br><strong>Lower Data Transfer Layers</strong><br>အောက်ပိုင်းတွင် <strong>Transport</strong> (end-to-end error/flow control)၊ <strong>Network</strong> (routing/relay)၊ <strong>Data link</strong> (adjacent nodes၊ HDLC) နှင့် <strong>Physical</strong> (bit transmission၊ mechanical/electrical/logical standards) တို့သည် data transfer function ကို ပံ့ပိုးပါတယ်။",
+    "children": []
+  },
+  "5.2.3": {
+    "title": "2-3 TCP/IP",
+    "text": "<strong>Layered Model, AP &amp; Transport Protocols</strong><br>ARPANET မှ စတင်ခဲ့သော <strong>TCP/IP</strong> (de facto standard) သည် OSI နှင့် ယှဉ်လျှင် <strong>AP layer</strong> (DNS၊ DHCP၊ SMTP၊ POP၊ IMAP၊ MIME၊ HTTP၊ FTP၊ SNMP၊ TELNET၊ NTP၊ NNTP၊ RTP၊ BOOTP၊ SOAP) နှင့် <strong>Transport/TCP layer</strong> (connection-oriented <strong>TCP</strong>၊ connectionless <strong>UDP</strong>) တို့ ပါဝင်ပါတယ်။<br><br><strong>Internet, Link/NI Layers &amp; CORBA</strong><br><strong>Internet/IP layer</strong> တွင် <strong>IP</strong>၊ <strong>RIP</strong>၊ <strong>ARP</strong>၊ <strong>RARP</strong>၊ <strong>ICMP</strong> နှင့် <strong>Data link/NI layer</strong> (LLC/MAC sublayer၊ <strong>PPP</strong>၊ <strong>PPPoE</strong>) တို့ ပါဝင်ပြီး distributed network တွင် ဘာသာစကားမတူသော object များကြား message ဖလှယ်ရန် <strong>CORBA</strong> ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "5.3": {
+    "title": "3 LAN",
+    "text": "",
+    "children": [
+      "5.3.1",
+      "5.3.2"
+    ]
+  },
+  "5.3.1": {
+    "title": "3-1 Basic Techniques of a LAN",
+    "text": "<strong>Wired LAN, Media &amp; Notation</strong><br>Private line ဖြင့် တည်ဆောက်သော <strong>LAN</strong> တွင် <strong>line usage charge</strong> မရှိဘဲ groupware၊ paperless office နှင့် resource sharing ရရှိကာ <strong>IEEE 802.3</strong> (<strong>Ethernet</strong>) သင်္ကေတ <strong>n BASE/BROAD m</strong> (ဥပမာ 10BASE5၊ <strong>2</strong>=185m coaxial၊ <strong>5</strong>=500m coaxial၊ <strong>T</strong>=twisted pair၊ <strong>F</strong>=fiber-optic) ကို အသုံးပြုပြီး <strong>NIC</strong>/LAN adapter ဖြင့် <strong>twisted pair cable</strong>၊ <strong>coaxial cable</strong> နှင့် <strong>optical fiber cable</strong> တို့ကို ချိတ်ဆက်ပါတယ်။<br><br><strong>Wireless LAN &amp; Access Control</strong><br>Electromagnetic wave သို့မဟုတ် infrared ဖြင့် ချိတ်ဆက်သော <strong>wireless LAN</strong> (<strong>IEEE 802.11a/b/g/n</strong>၊ 2.4 GHz/5 GHz၊ max 600 Mbps၊ 50–100 m) တွင် access point ဖြင့် wired LAN/Internet သို့ ချိတ်ဆက်ပြီး <strong>SSID</strong>/<strong>ESSID</strong> ဖြင့် ခွဲခြားသော်လည်း လုံခြုံရေးအတွက် ထပ်မံကာကွယ်ရန် လိုအပ်ပါတယ်။",
+    "children": [
+      "5.3.1.1",
+      "5.3.1.2",
+      "5.3.1.3",
+      "5.3.1.4"
+    ]
+  },
+  "5.3.1.1": {
+    "title": "3-1-1 Topology (Connection Form)",
+    "text": "<strong>Star, Ring &amp; Bus Topologies</strong><br>Physical နှင့် logical topology များတွင် ဗဟို node မှတစ်ဆင့် ချိတ်ဆက်သည့် <strong>Star</strong> (concentrator ပျက်လျှင် စနစ်လုံး ထိခိုက်)၊ စက်ဝိုင်းပုံ ချိတ်ဆက်သည့် <strong>Ring</strong> (node တစ်ခု ပျက်လျှင် ထိခိုက်နိုင်) နှင့် shared backbone တွင် <strong>terminator</strong>၊ <strong>transceiver</strong> တို့ဖြင့် ချိတ်ဆက်သည့် <strong>Bus</strong> (traffic များလျှင် collision ဖြစ်) တို့ ပါဝင်ပါတယ်။<br><br><strong>Tree Topology</strong><br>Line concentrator များကို multi-stage (cascade) ချိတ်ဆက်၍ အမြစ်မှ အကိုင်းအခက်များ ထွက်နေသည့်ပုံစံ ဖြစ်သော <strong>Tree</strong> topology ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "5.3.1.2": {
+    "title": "3-1-2 MAC (Media Access Control)",
+    "text": "<strong>MAC Address &amp; CSMA/CD / CSMA/CA</strong><br>Data link layer ၏ MAC sublayer တွင် <strong>MAC address</strong> (24-bit <strong>OUI</strong> + 24-bit unique manufacturing number) ဖြင့် ခွဲခြားပြီး IEEE 802.3 bus LAN တွင် half-duplex ဖြင့် collision detection လုပ်သော <strong>CSMA/CD</strong> နှင့် wireless LAN တွင် ACK ဖြင့် collision avoidance လုပ်သော <strong>CSMA/CA</strong> တို့ကို အသုံးပြုပါတယ်။<br><br><strong>Token Passing &amp; TDMA</strong><br>Transmission right (token) ကို လက်ဆင့်ကမ်းသည့် <strong>token passing</strong> (token ring: IEEE 802.5၊ token bus: IEEE 802.4) နှင့် time slot အလိုက် ပုံမှန်ကြားကာလတွင် ပို့ဆောင်၍ traffic များလျှင်လည်း delay နည်းသော <strong>TDMA</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.3.1.3": {
+    "title": "3-1-3 Relationship between Connected Devices",
+    "text": "<strong>Client/Server &amp; Peer-to-Peer Types</strong><br>LAN တွင် ချိတ်ဆက်ထားသော device များ၏ ဆက်ဆံရေးကို vertical relationship ရှိပြီး ဝန်ဆောင်မှုတောင်းဆိုသော client နှင့် ဆောင်ရွက်ပေးသော server ခွဲခြားထားသည့် <strong>client/server type</strong> နှင့် device အားလုံး တန်းတူအဆင့်ရှိကာ အချိန်အလိုက် client ရော server အဖြစ်ပါ လုပ်ဆောင်နိုင်သည့် <strong>peer-to-peer type</strong> ဟူ၍ ခွဲခြားပါတယ်။",
+    "children": []
+  },
+  "5.3.1.4": {
+    "title": "3-1-4 LAN-to-LAN Connection Device",
+    "text": "<strong>Repeater &amp; Bridge</strong><br>LAN များစွာကို ချိတ်ဆက်ရန် physical layer တွင် signal reshaping/amplification လုပ်သည့် <strong>repeater</strong> (<strong>hub</strong>/repeater hub) နှင့် data link layer တွင် MAC address learning၊ filtering နှင့် loop ကာကွယ်သည့် <strong>spanning tree</strong> ပါရှိသော <strong>bridge</strong> (<strong>switching hub</strong> / <strong>L2 switch</strong>) တို့ကို အသုံးပြုပါတယ်။<br><br><strong>Router, L3 Switch &amp; Gateway</strong><br>Network layer တွင် IP routing (<strong>strict routing</strong>၊ WAN/dial-up) လုပ်သည့် <strong>router</strong>၊ <strong>VLAN</strong> တည်ဆောက်နိုင်သော <strong>L3 switch</strong> နှင့် transport layer သို့မဟုတ် အထက်တွင် protocol ကွဲပြားသော LAN/WAN သို့မဟုတ် proxy/<strong>default gateway</strong> အဖြစ် ချိတ်ဆက်သည့် <strong>gateway</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.3.2": {
+    "title": "3-2 Other LAN Techniques",
+    "text": "<strong>FDDI &amp; ATM-LAN</strong><br>Ring LAN ကို အဆင့်မြှင့်ထားပြီး optical fiber backbone ဖြင့် ~100 Mbps ရရှိသော <strong>FDDI</strong> (packet switching အခြေပြု <strong>FDDI-I</strong>၊ voice/image ပို့နိုင်သော <strong>FDDI-II</strong>) နှင့် multimedia များကို အမြန်ပို့ဆောင်နိုင်သော <strong>ATM-LAN</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>High-Speed Ethernet</strong><br>IEEE 802.3 bus LAN အယူအဆကို ဆက်ခံထားပြီး 100 Mbps+ <strong>Fast Ethernet</strong> (<strong>100BASE-TX</strong> / 100BASE-T၊ Cat 5+ twisted pair၊ <strong>STP</strong>/<strong>UTP</strong>၊ <strong>100BASE-FX</strong>) နှင့် 1000 Mbps+ <strong>Gigabit Ethernet</strong> (<strong>1000BASE-T</strong>၊ <strong>1000BASE-FX</strong>) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.4": {
+    "title": "4 The Internet",
+    "text": "",
+    "children": [
+      "5.4.1",
+      "5.4.2",
+      "5.4.3"
+    ]
+  },
+  "5.4.1": {
+    "title": "4-1 TCP/IP Protocol",
+    "text": "<strong>Encapsulation &amp; Headers (Application &amp; Transport Layers)</strong><br>Internet (&quot;network of networks&quot;) ၏ စံပြု protocol ဖြစ်သော <strong>TCP/IP</strong> တွင် အလွှာအလိုက် စီမံခန့်ခွဲမှုအချက်အလက်များကို <strong>header</strong> အဖြစ် ပေါင်းထည့်၍ ပို့ဆောင်ရာ <strong>Application layer</strong> တွင် ဝန်ဆောင်မှုအလိုက် data ကို စီမံပြီး <strong>Transport layer</strong> (<strong>TCP</strong>) တွင် ဝန်ဆောင်မှုကို ဖော်ပြသော <strong>port number</strong> (source/destination) နှင့် packet အစီအစဉ်ကို ဖော်ပြသော <strong>sequence number</strong> ပါဝင်သည့် <strong>TCP header</strong> ကို ပေါင်းထည့်ပါတယ်။<br><br><strong>Internet &amp; Data Link Layer Headers</strong><br><strong>Internet layer</strong> (<strong>IP</strong>) တွင် နောက်ထပ် header ၏ protocol ကို ဖော်ပြသော <strong>protocol number</strong> နှင့် ကွန်ရက်/စက်ပစ္စည်းကို ခွဲခြားသည့် <strong>IP address</strong> (source/destination) ပါဝင်သော <strong>IP header</strong> ကို ပေါင်းထည့်ပြီး <strong>Data link layer</strong> တွင် စက်ပစ္စည်း (hardware) သီးသန့် identifier ဖြစ်သော <strong>MAC address</strong> (source/destination) ပါဝင်သည့် <strong>Ethernet header</strong> ကို ပေါင်းထည့်ပါတယ်။",
+    "children": [
+      "5.4.1.1",
+      "5.4.1.2",
+      "5.4.1.3"
+    ]
+  },
+  "5.4.1.1": {
+    "title": "4-1-1 Role of the Transport Layer",
+    "text": "<strong>Delivery, Sequence &amp; Retransmission Control</strong><br>Source နှင့် destination application ၏ service/protocol များကြား data ပို့ဆောင်ပေးပြီး <strong>sequence number</strong> ကို အသုံးပြု၍ <strong>sequence control</strong> နှင့် <strong>retransmission control</strong> တို့ကို ဆောင်ရွက်ပါတယ်။<br><br><strong>Port Numbers &amp; Well-Known TCP Ports</strong><br>TCP/UDP ၏ service ကို ခွဲခြားရန် <strong>well-known port number</strong> များကို အသုံးပြုရာ <strong>21</strong> (<strong>FTP</strong> - file transfer)၊ <strong>25</strong> (<strong>SMTP</strong> - e-mail transfer)၊ <strong>80</strong> (<strong>HTTP</strong> - HTML file transfer) နှင့် <strong>110</strong> (<strong>POP3</strong> - e-mail reception) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.4.1.2": {
+    "title": "4-1-2 Role of the Internet Layer",
+    "text": "<strong>IP Versions, Classes &amp; Addressing</strong><br>NIC/JPNIC က စီမံခန့်ခွဲသော <strong>IPv4</strong> (32-bit၊ 8-bit×4 decimal) နှင့် <strong>IPv6</strong> (128-bit၊ 16-bit×8 hex၊ <strong>IPsec</strong> ပါဝင်) တို့ ရှိပြီး IPv4 ကို <strong>Class A</strong> (0 + 7-bit net + 24-bit host)၊ <strong>Class B</strong> (10 + 14-bit net + 16-bit host)၊ <strong>Class C</strong> (110 + 21-bit net + 8-bit host) နှင့် multicast အတွက် <strong>Class D</strong> (1110 + 28-bit) ဟူ၍ ခွဲခြားကာ host အကုန် 0 ကို <strong>network address</strong>၊ အကုန် 1 ကို <strong>broadcast address</strong>၊ တစ်ဦးချင်းကို <strong>unicast</strong> ဟု သတ်မှတ်ပါတယ်။<br><br><strong>Subnet, CIDR, NAT/NAPT &amp; Core Protocols</strong><br><strong>Subnet mask</strong> (logical product)၊ <strong>CIDR</strong> (ဥပမာ <strong>179.33.96.0/19</strong>) နှင့် <strong>VLSM</strong> တို့ဖြင့် ပိုင်းခြားနိုင်ပြီး private IP (<strong>10.0.0.0/8</strong>၊ <strong>172.16.0.0/12</strong>၊ <strong>192.168.0.0/16</strong>) ကို global IP သို့ <strong>NAT</strong> (1:1) သို့မဟုတ် <strong>NAPT</strong>/IP masquerade (port ပါဝင်) ဖြင့် ပြောင်းလဲကာ <strong>DNS</strong> (FQDN name resolution)၊ <strong>DHCP</strong> (ICMP echo / ARP ဖြင့် IP မထပ်စေရန် စစ်ဆေး) နှင့် <strong>RIP</strong> (distance vector hop count routing) တို့ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "5.4.1.3": {
+    "title": "4-1-3 Role of the Data Link Layer",
+    "text": "<strong>Direct Delivery &amp; MAC Addressing</strong><br>Communication medium (cable စသည်) ဖြင့် တိုက်ရိုက်ချိတ်ဆက်ထားသော စက်ပစ္စည်းများသို့ data ပို့ဆောင်ရန် <strong>MAC address</strong> (hardware-specific identifier၊ စုပေါင်းစီမံမှုမရှိသဖြင့် လုံးဝထူးခြားမှု အာမမခံနိုင်) ကို အသုံးပြုပြီး packet ၏ destination MAC နှင့် ကိုက်ညီပါက လက်ခံရယူကာ လိုအပ်သော MAC ကို <strong>ARP</strong> ဖြင့် ရယူပါတယ်။<br><br><strong>IP + MAC Hop-by-Hop Packet Forwarding</strong><br>Terminal X မှ Terminal Y (IP <strong>I4</strong>) သို့ ပို့ရာတွင် တိုက်ရိုက်မချိတ်ဆက်ထားသဖြင့် <strong>Router α</strong> (MAC <strong>M2</strong>) သို့ ပို့ပြီး၊ Router α က မိမိ IP မဟုတ်သဖြင့် <strong>Router β</strong> (MAC <strong>M3</strong>) သို့ ပြောင်းပို့ကာ၊ Router β က Terminal Y (MAC <strong>M4</strong>) သို့ ပို့ဆောင်ပြီး Terminal Y က IP/MAC ကိုက်ညီသဖြင့် upper layer သို့ ပို့ဆောင်ပါတယ်။",
+    "children": []
+  },
+  "5.4.2": {
+    "title": "4-2 Basic Configuration of the Internet",
+    "text": "<strong>Perimeter Security &amp; Name/Proxy Services</strong><br>အတွင်းပိုင်း LAN မှ Internet သုံးစွဲရာတွင် ခွင့်ပြုချက်မရှိဘဲ ဝင်ရောက်မှုကို တားဆီးပြီး <strong>DMZ</strong> ဖြင့် ပြင်ပနှင့် တိုက်ရိုက်မချိတ်ဆက်အောင် ခွဲခြားထားသော <strong>Firewall</strong>၊ name resolution ပေးသည့် <strong>DNS server</strong> နှင့် internal PC ကိုယ်စား proxy ချိတ်ဆက်ပေးသည့် <strong>PROXY server</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>IP Assignment, Authentication &amp; Remote Access</strong><br>IP address ကို ဒိုင်းနမစ်ခွဲဝေပေးသည့် <strong>DHCP server</strong>၊ စနစ်တစ်ခုလုံး၏ authentication ကို ဗဟိုချုပ်ကိုင်စီမံသည့် <strong>RADIUS server</strong> နှင့် public line (ဥပမာ ဖုန်းလိုင်း) မှတစ်ဆင့် remote access ရရှိစေသည့် <strong>RAS server</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.4.3": {
+    "title": "4-3 Internet Services",
+    "text": "<strong>E-mail &amp; Web/WWW Services</strong><br>BASE64 ဖြင့် encode လုပ်သော <strong>MIME</strong>၊ store-and-forward ပို့ဆောင်မှု၊ <strong>SMTP</strong>၊ <strong>POP3</strong> (batch) နှင့် <strong>IMAP4</strong> (header/mobile) တို့ ပါဝင်သော <strong>e-mail</strong> (error တွင် @ နောက်ပိုင်း Host နှင့် @ ရှေ့ပိုင်း User ခွဲစစ်) နှင့် HTTP/URL ဖြင့် ကြည့်ရှုနိုင်သော <strong>Web/WWW</strong> (<strong>CGI</strong>၊ <strong>SSI</strong>၊ <strong>cookie</strong>၊ <strong>web beacon</strong>၊ <strong>RSS</strong> feed/reader၊ <strong>Ajax</strong>) တို့ ပါဝင်ပါတယ်။<br><br><strong>Search, File Transfer &amp; Extended Networks</strong><br><strong>Full text</strong>၊ <strong>directory</strong> နှင့် <strong>robot</strong> (crawler) အမျိုးအစား <strong>search engine</strong> များ၊ <strong>FTP</strong> file transfer နှင့် <strong>intranet</strong> (VPN၊ PVC)၊ <strong>extranet</strong> (EC၊ EDI)၊ <strong>overlay network</strong> (QoS) စသည့် ဝန်ဆောင်မှုများ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.5": {
+    "title": "5 Network Management",
+    "text": "",
+    "children": [
+      "5.5.1",
+      "5.5.2"
+    ]
+  },
+  "5.5.1": {
+    "title": "5-1 Network Operations Management",
+    "text": "<strong>Configuration, Fault &amp; Security Management</strong><br>ကွန်ရက်၏ ယုံကြည်စိတ်ချရမှု၊ လုံခြုံမှုနှင့် ထိရောက်မှုကို မြှင့်တင်ရန် <strong>configuration management</strong> (စက်ပစ္စည်း/version စီမံမှု)၊ <strong>fault management</strong> (detecting → analyzing → fault handling/recording) နှင့် <strong>security management</strong> (access စောင့်ကြည့်မှု၊ ခွင့်ပြုချက်မဲ့ အသုံးပြုမှု ကာကွယ်မှု) တို့ကို ဦးစားပေး ဆောင်ရွက်ပါတယ်။<br><br><strong>Performance &amp; Accounting Management</strong><br>Traffic၊ transfer time နှင့် response time တို့ကို စောင့်ကြည့်၍ စံတန်ဖိုးအောက် ကျဆင်းပါက လိုင်းထပ်တိုးခြင်း/စက်အစားထိုးခြင်း ပြုလုပ်သည့် <strong>performance management</strong> နှင့် အသုံးပြုမှု အချက်အလက်များကို စုစည်းစီမံသည့် <strong>accounting management</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "5.5.2": {
+    "title": "5-2 Network Management Techniques",
+    "text": "<strong>Management Tools &amp; Diagnostic Commands</strong><br>Packet/traffic စစ်ဆေးသည့် <strong>LAN analyzer</strong> နှင့် command-line tool များဖြစ်သော connection/response စစ်ဆေးသည့် <strong>ping</strong>၊ IP ဆက်တင်စစ်ဆေးသည့် <strong>ipconfig</strong>၊ ARP table စစ်ဆေးသည့် <strong>arp</strong> နှင့် network စာရင်းအင်းများ စစ်ဆေးသည့် <strong>netstat</strong> တို့ကို အသုံးပြုပါတယ်။<br><br><strong>SNMP &amp; Network OS</strong><br>TCP/IP စီမံခန့်ခွဲမှု protocol ဖြစ်သော <strong>SNMP</strong> (manager၊ agent၊ <strong>SNMP trap</strong>၊ <strong>MIB</strong>) နှင့် file/printer sharing နှင့် security ပေးသည့် <strong>network OS</strong> (ဥပမာ NetWare၊ လက်ရှိတွင် ပုံမှန် OS များ၌ ပါဝင်လာသဖြင့် အယူအဆ လျော့နည်းလာ) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  }
+}

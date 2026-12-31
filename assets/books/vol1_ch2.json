@@ -1,0 +1,241 @@
+{
+  "ROOT": {
+    "title": "Chapter 2: Information Processing System",
+    "text": "",
+    "children": [
+      "2.1",
+      "2.2",
+      "2.3",
+      "2.4",
+      "2.5"
+    ]
+  },
+  "2.1": {
+    "title": "1 Processing Type of Information Processing System",
+    "text": "",
+    "children": [
+      "2.1.1",
+      "2.1.2",
+      "2.1.3"
+    ]
+  },
+  "2.1.1": {
+    "title": "1-1 Non-interactive Processing System and Interactive Processing System",
+    "text": "<strong>Non-interactive processing system:</strong> Instructions အစုအဝေးကို တစ်စုတည်း ပေးပို့ပြီး processing စတင်သည်နှင့် လူ (user) အနေဖြင့် ကြားဝင် ပါဝင်နိုင်ခြင်း မရှိသော စနစ်ဖြစ်ပါတယ်။<br><br><strong>Interactive processing system:</strong> Screen ပေါ်တွင် ပြသထားသော အချက်အလက်များကို ကြည့်ရှုရင်း user က command များကို တစ်ခုချင်း ပေးပို့၍ data ကို process လုပ်သော စနစ်ဖြစ်ပြီး လူကိုလည်း စနစ်၏ တစ်စိတ်တစ်ပိုင်းအဖြစ် ထည့်သွင်းထားသဖြင့် user productivity တိုးစေရန် <strong>user interface</strong> (ဥပမာ window နှင့် icons များ) ကို ကောင်းမွန်အောင် ပြုလုပ်ရန် လိုအပ်ပါတယ်။",
+    "children": []
+  },
+  "2.1.2": {
+    "title": "1-2 Batch Processing System and Real-time Processing System",
+    "text": "",
+    "children": [
+      "2.1.2.1",
+      "2.1.2.2"
+    ]
+  },
+  "2.1.2.1": {
+    "title": "1-2-1 Batch Processing System",
+    "text": "Process လုပ်ရမည့် data များကို စုဆောင်းထားပြီး သတ်မှတ်ထားသော အချိန်တစ်ခုတွင် တစ်စုတည်း process လုပ်သော စနစ်ဖြစ်ပြီး ချက်ချင်းလုပ်ရန် မလိုသော periodic tasks (ဥပမာ ဝန်ထမ်းလစာ တွက်ချက်ခြင်း) များတွင် အသုံးပြုပါတယ်။<br><br><strong>Center Batch &amp; Remote Batch Processing</strong><br><strong>Center batch processing:</strong> Process တောင်းခံသည့်နေရာတွင် data စုဆောင်းပြီး သတ်မှတ်ကာလ သို့မဟုတ် သတ်မှတ်ရက်တွင် computer center သို့ ယူဆောင်၍ process လုပ်ခြင်းဖြစ်ပြီး user က အစအဆုံး လုပ်ဆောင်သည့် <strong>open batch processing</strong>၊ operator က အစအဆုံး လုပ်ဆောင်သည့် <strong>closed batch processing</strong> နှင့် user က input လုပ်၍ operator က operation လုပ်သည့် <strong>cafeteria method</strong> ဟူ၍ ခွဲခြားထားပါတယ်။<br><strong>Remote batch processing:</strong> ပြင်ပရှိ <strong>RJE (Remote Job Entry)</strong> terminal မှ တောင်းခံသော processing များကို computer center သို့ ပို့၍ စုဆောင်းကာ သတ်မှတ်ကာလအလိုက် process လုပ်ခြင်း ဖြစ်ပါတယ်။<br><br><strong>Transaction Processing &amp; ACID Characteristics</strong><br>Transaction file တွင် စုဆောင်းထားသော requests များအပေါ် အခြေခံ၍ master file နှင့် database ကို update လုပ်သော လုပ်ငန်းစဉ်များကို <strong>transaction processing</strong> ဟု ခေါ်ပြီး <strong>Atomicity</strong> (အားလုံး ပြီးမြောက်ခြင်း သို့မဟုတ် လုံးဝ မလုပ်ဆောင်ခြင်း)၊ <strong>Consistency</strong> (transaction ကြောင့် data မညီညွတ်မှု မဖြစ်ပေါ်ခြင်း)၊ <strong>Isolation (separation)</strong> (transactions အချင်းချင်း အနှောင့်အယှက် မပေးခြင်း) နှင့် <strong>Durability (persistence)</strong> (ချို့ယွင်းမှု ဖြစ်ပေါ်ပါကလည်း မှတ်တမ်းရလဒ် ဆက်လက်တည်ရှိခြင်း) ဟူသော <strong>ACID</strong> ဂုဏ်သတ္တိများ လိုအပ်ပါတယ်။",
+    "children": []
+  },
+  "2.1.2.2": {
+    "title": "1-2-2 Real-time Processing System",
+    "text": "Process တောင်းခံမှု ပေါ်ပေါက်တိုင်း computer က ချက်ချင်း process စတင်လုပ်ဆောင်သော စနစ်ဖြစ်ပြီး response time ကန့်သတ်ချက် ပြင်းထန်သော <strong>hard real-time system</strong> (ဥပမာ airbag control system — အချိန်မီ မပြီးပါက အသက်အန္တရာယ်ကဲ့သို့ ကြီးမားသော ထိခိုက်မှု ဖြစ်နိုင်သည်) နှင့် အချိန်မီ မပြီးသော်လည်း ကြီးမားသော ထိခိုက်မှု မဖြစ်စေသော <strong>soft real-time system</strong> (ဥပမာ seat reservation system) ဟူ၍ ခွဲခြားထားပါတယ်။<br><br><strong>Real-time Control &amp; OLTP System</strong><br><strong>Real-time control processing system:</strong> လူအစား sensor များမှ ရရှိသော အချက်အလက်များကို အစဉ်လိုက် ဖတ်ရှု/လုပ်ဆောင်သည့် စနစ်ဖြစ်ပြီး factory robot arm သို့မဟုတ် airplane autopilot စသည်တို့တွင် အသုံးပြုပါတယ်။<br><strong>OLTP (On-Line Transaction Processing) system:</strong> အဝေးမှ ပေးပို့လာသော transaction requests များကို computer center ရှိ master file / database တွင် ထိုအခိုက်ချက်ချင်း process လုပ်သော စနစ်ဖြစ်ပြီး online real time processing ဟုလည်း ခေါ်ကာ bank ATM များတွင် သုံးပြီး ACID ဂုဏ်သတ္တိများ လိုအပ်ပါတယ်။<br><br><strong>TSS (Time Sharing System)</strong><br>Computer တစ်လုံးတည်းကို users များစွာက ကိုယ်ပိုင်သီးသန့် သုံးနေရသကဲ့သို့ interactive processing လုပ်နိုင်သော စနစ်ဖြစ်ပြီး အမှန်တကယ်တွင် အသုံးပြုချိန်ကို သေးငယ်သော <strong>time slice</strong> များအဖြစ် ပိုင်းခြားကာ users များအား အလှည့်ကျ ခွဲဝေပေးခြင်း ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "2.1.3": {
+    "title": "1-3 Centralized Processing System and Distributed Processing System",
+    "text": "<strong>Centralized processing system:</strong> Data နှင့် resources များကို နေရာတစ်ခုတည်းတွင် ဗဟိုပြု၍ process လုပ်သော စနစ်ဖြစ်ပြီး <strong>distributed processing system</strong> မှာ network နည်းပညာ တိုးတက်မှုနှင့်အတူ data နှင့် resources များကို ဖြန့်ဝေထားခြင်းဖြင့် load distribution နှင့် function distribution ရရှိစေသော စနစ်ဖြစ်ပါတယ်။<br><br><strong>Comparison (Centralized vs. Distributed)</strong><br><strong>Construction &amp; operation:</strong> Centralized တွင် လွယ်ကူပြီး distributed တွင် ခက်ခဲပါတယ်။<br><strong>Computer load:</strong> Centralized တွင် high (တစ်လုံးတည်း၌ အကုန်လုပ်ရသည်) ဖြစ်ပြီး distributed တွင် low (ကွန်ပျူတာများစွာကြား ခွဲဝေထားသည်) ဖြစ်ပါတယ်။<br><strong>System reliability:</strong> Centralized တွင် low (တစ်လုံးပျက်လျှင် စနစ်တစ်ခုလုံး ရပ်သွားနိုင်သည်) ဖြစ်ပြီး distributed တွင် high (တစ်လုံးပျက်လျှင် အခြားတစ်ခုမှ ဆက်လက်ထိန်းသိမ်းနိုင်သည်) ဖြစ်ပါတယ်။<br><strong>Security assurance:</strong> Centralized တွင် လွယ်ကူပြီး distributed တွင် ခက်ခဲပါတယ်။<br><br><strong>1-3-1 Classification of Distributed Processing Systems</strong><br>ချိတ်ဆက်ထားသော computer များ၏ ဆက်ဆံရေးပေါ် မူတည်၍ <strong>horizontal distributed system</strong> (ချိတ်ဆက်ထားသော computer အားလုံး တန်းတူအဆင့်တွင် ရှိပြီး ဥပမာ <strong>P2P (Peer to Peer)</strong> မှာ တည်ဆောက်/ကုန်ကျစရိတ် သက်သာသော်လည်း computer တိုင်းတွင် request တုံ့ပြန်နိုင်စွမ်းနှင့် shared resource စီမံခန့်ခွဲမှု လိုအပ်၍ large system အတွက် မသင့်လျော်ပါ) နှင့် <strong>vertical distributed system</strong> (ရှင်းလင်းသော hierarchical relationship ရှိပြီး ဥပမာ client/server system စသည်တို့ ပါဝင်ပါတယ်) ဟူ၍ ခွဲခြားထားပါတယ်။",
+    "children": [
+      "2.1.3.1",
+      "2.1.3.2"
+    ]
+  },
+  "2.1.3.1": {
+    "title": "1-3-1 Classification of Distributed processing system",
+    "text": "ချိတ်ဆက်ထားသော computer များ၏ ဆက်ဆံရေးအရ <strong>horizontal distributed system</strong> နှင့် <strong>vertical distributed system</strong> ဟူ၍ ခွဲခြားထားပြီး <strong>horizontal</strong> တွင် computer များ တန်းတူအဆင့်တွင် ရှိကာ တိုက်ရိုက်ချိတ်ဆက်သည့် <strong>P2P (Peer to Peer)</strong> မှာ တပ်ဆင်/ကုန်ကျစရိတ် သက်သာသော်လည်း computer တိုင်းတွင် request တုံ့ပြန်နိုင်စွမ်းနှင့် shared resource စီမံခန့်ခွဲမှု လိုအပ်သဖြင့် large system အတွက် မသင့်လျော်ပါ၊ <strong>vertical</strong> တွင် hierarchical relationship ရှိပြီး request တောင်းခံသည့် <strong>client</strong> နှင့် ဝန်ဆောင်မှုပေးသည့် <strong>server</strong> တို့ ပါဝင်ကာ server virtualization ဖြင့် server တစ်လုံးတည်းတွင် function များစွာ (<strong>print server</strong>၊ <strong>file server</strong>၊ <strong>database server</strong>၊ <strong>communication/gateway server</strong>၊ <strong>PROXY server</strong>) လုပ်ဆောင်နိုင်ပါတယ်။<br><br><strong>Three-tier Client/Server, Client Types &amp; Web System</strong><br><strong>Three-tier client/server system</strong> တွင် <strong>database access layer (data layer)</strong>၊ <strong>function layer (application layer)</strong> နှင့် <strong>presentation layer</strong> ဟူ၍ ခွဲခြားထားပြီး server ဘက်တွင် function များ ထိန်းသိမ်းခြင်းဖြင့် application update/expansion လွယ်ကူစေကာ client-server communication load လျော့ကျစေပြီး မကြာခဏသုံး SQL စသည်ကို server တွင် ကြိုတင်ပြင်ဆင်ထားသော <strong>stored procedure function</strong> နှင့် parallel operation များတွင် synchronous ဖြင့် write လုပ်သော <strong>group commitment function</strong> တို့ ပါဝင်ကာ application/data ကို client ဘက်တွင်သာ ထားရှိသည့် <strong>fat client</strong>၊ လိုအပ်မှ download ဆွဲသုံးသည့် <strong>rich client</strong> နှင့် server ဘက်တွင် ထားရှိ၍ network storage သုံးပြီး <strong>RPC (Remote Procedure Call)</strong> ဖြင့် ချိတ်ဆက်ကာ သတင်းအချက်အလက် ပေါက်ကြားမှုကိုလည်း ကာကွယ်နိုင်သည့် <strong>thin client system</strong> တို့ ရှိပါတယ်၊ <strong>Web system</strong> တွင် web browser မှ web server သို့ တောင်းခံပြီး database server နှင့် application/web server ဟူ၍ ခွဲကာ client (thin client) ဘက်မှ <strong>HTML</strong> ဖြင့် ရလဒ်ပြသခြင်း (presentation layer) ကို လုပ်ဆောင်ပါတယ်။<br><br><strong>Cloud Computing &amp; Backup Sites</strong><br><strong>Cloud computing</strong> သည် network မှတစ်ဆင့် scalability နှင့် availability မြင့်မားစွာ ဝန်ဆောင်မှုရယူနိုင်သည့် စနစ်ဖြစ်ပြီး software functions ပေးသော <strong>SaaS</strong> (multi-tenant)၊ application ဖွင့်လှစ်ရန် platform/virtualized server/database ပေးသော <strong>PaaS</strong>၊ virtualized server သာ ပေး၍ OS/application ကို user ကိုယ်တိုင် ပြင်ဆင်ရသော <strong>IaaS</strong> နှင့် virtual desktop environment ကို thin client မှ သုံးနိုင်သော <strong>DaaS</strong> တို့ ပါဝင်ပါတယ်၊ ချို့ယွင်းမှုအတွက် ပြင်ဆင်ထားသော <strong>backup site</strong> များတွင် ပြန်လည်ထူထောင်ချိန် အတိုဆုံးမှ အရှည်ဆုံးအလိုက် data ကို network မှတစ်ဆင့် အမြဲ update လုပ်ကာ standby ထားသော <strong>hot site</strong>၊ သတ်မှတ်ကာလအလိုက် upload လုပ်ထားသော <strong>warm site</strong> နှင့် ချို့ယွင်းမှသာ data လွှဲပြောင်းပေးသော <strong>cold site</strong> တို့ ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "2.1.3.2": {
+    "title": "1-3-2 Parallel processing system",
+    "text": "Distributed processing ကို parallel ဖြင့် လုပ်ဆောင်ခြင်းဖြင့် processing time လျှော့ချခြင်းနှင့် large-scale calculation များကို ပြီးမြောက်စေသော စနစ်ဖြစ်ပြီး <strong>multiprocessor system</strong> (ကွန်ပျူတာများစွာ ပေါင်းစပ်ထားခြင်း သို့မဟုတ် processor cores များစွာ ပါဝင်သော ကွန်ပျူတာတစ်လုံးဖြစ်ကာ ကျယ်ပြန့်သော အဓိပ္ပာယ်အရ cluster နှင့် grid computing တို့လည်း ပါဝင်သည်)၊ <strong>cluster (cluster system)</strong> (ကွန်ပျူတာများစွာကို ချိတ်ဆက်၍ high-performance computer တစ်လုံးကဲ့သို့ အသုံးပြုခြင်းဖြစ်ပြီး တစ်လုံးချို့ယွင်းပါက အခြားတစ်ခုမှ ဆက်လက်လုပ်ဆောင်နိုင်သဖြင့် reliability မြင့်မားသည်) နှင့် <strong>grid computing</strong> (ကျယ်ပြန့်သော ဒေသအနှံ့ရှိ ကွန်ပျူတာများကို network မှတစ်ဆင့် ချိတ်ဆက်၍ parallel process လုပ်ကာ virtual high-performance computer အဖြစ် သုံးနိုင်ပြီး human genome mapping ကဲ့သို့ computational complexity အလွန်မြင့်မားသော <strong>HPC (High Performance Computing)</strong> တွင် အသုံးပြုသည်) တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.2": {
+    "title": "2 Configuration of High-reliability System",
+    "text": "",
+    "children": [
+      "2.2.1",
+      "2.2.2",
+      "2.2.3"
+    ]
+  },
+  "2.2.1": {
+    "title": "2-1 Series System",
+    "text": "ချို့ယွင်းမှုအတွက် backup system ကြိုတင်မပြင်ဆင်ထားသော ဖွဲ့စည်းပုံဖြစ်ပြီး ကုန်ကျစရိတ် သက်သာသော်လည်း reliability နည်းပါးသောကြောင့် device ချို့ယွင်း၍ စနစ်ရပ်သွားပါကလည်း ပြဿနာမရှိသော စနစ်များတွင် အသုံးပြုပါတယ်။<br><br><strong>Simplex System</strong><br>Devices အားလုံးကို series အတိုင်း ချိတ်ဆက်ထားသော ဖွဲ့စည်းပုံဖြစ်ပြီး online transaction processing system ၏ အခြေခံပုံစံအဖြစ် ယူဆနိုင်ကာ <strong>CCU (Communication Control Unit)</strong> မှ communication lines များစွာကို စုပေါင်းကိုင်တွယ်ခြင်း၊ data ပေါင်းစပ်/ခွဲထုတ်ခြင်းနှင့် error checking လုပ်ဆောင်ပါတယ်။<br><br><strong>Tandem System</strong><br>Processors များ၏ load ကို ခွဲဝေရန် processors များစွာကို series အတိုင်း ချိတ်ဆက်ထားသော ဖွဲ့စည်းပုံဖြစ်ပြီး <strong>FEP (Front End Processor)</strong> မှ communication control ကို သီးသန့်လုပ်ဆောင်ကာ <strong>BEP (Back End Processor)</strong> မှ database management ကို သီးသန့်လုပ်ဆောင်သော်လည်း processors များထဲမှ တစ်ခုပျက်ယွင်းရုံဖြင့် စနစ်တစ်ခုလုံး ရပ်တန့်သွားပါတယ်။",
+    "children": []
+  },
+  "2.2.2": {
+    "title": "2-2 Parallel System",
+    "text": "ချို့ယွင်းမှုအတွက် backup system ကြိုတင်ပြင်ဆင်ထားသော ဖွဲ့စည်းပုံဖြစ်ပြီး ကုန်ကျစရိတ် များပြားသော်လည်း reliability မြင့်မား၍ ချို့ယွင်းပါက လူမှုရေးသက်ရောက်မှု ရှိနိုင်သော စနစ်များတွင် အသုံးပြုပါတယ်။<br><br><strong>Duplex System</strong><br>Backup system ပြင်ဆင်ထားပြီး ချို့ယွင်းမှု ဖြစ်ပေါ်ချိန်တွင် ယင်းသို့ ပြောင်းလဲအသုံးပြုသော စနစ်ဖြစ်ကာ ပုံမှန် online လုပ်ဆောင်သည့် <strong>primary system</strong> နှင့် standby ထား၍ batch processing စသော local operation လုပ်ဆောင်နိုင်သည့် <strong>secondary system</strong> တို့ ပါဝင်ပြီး secondary တွင် local operation လုပ်/ရပ်ထားကာ ချို့ယွင်းမှ primary ၏ operational system ကို ဖွင့်၍ ဆက်လက်လုပ်ဆောင်သော <strong>cold standby method</strong> နှင့် primary နှင့် တူညီသော operational system ကို ဖွင့်၍ standby ထားကာ စောင့်ကြည့်ပြီး ချို့ယွင်းချိန် ချက်ချင်း ဆက်လက်လုပ်ဆောင်သော <strong>hot standby method</strong> တို့ ရှိပါတယ်။<br><br><strong>Dual System</strong><br>စနစ်နှစ်ခု သို့မဟုတ် ထို့ထက်ပို၍ တူညီသော processing ကို တစ်ပြိုင်နက် လုပ်ဆောင်ပြီး ရလဒ်များကို နှိုင်းယှဉ်စစ်ဆေးခြင်း (<strong>cross-checking</strong>) ဖြင့် ပုံမှန်ဖြစ်မှုကို အတည်ပြုသော စနစ်ဖြစ်ကာ transaction တစ်ခုစာ ကုန်ကျစရိတ် ပိုများသော်လည်း တစ်ခုချို့ယွင်းပါက ကျန်စနစ်ဖြင့် ဆက်လက်လုပ်ဆောင်နိုင်၍ reliability အလွန်မြင့်မားသောကြောင့် ဆေးဘက်ဆိုင်ရာစနစ်ကဲ့သို့ မည်သည့်အခြေအနေတွင်မဆို ရပ်တန့်၍ မရသော စနစ်များတွင် အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "2.2.3": {
+    "title": "2-3 Multiplexing System",
+    "text": "Devices များစွာကို အသုံးပြုခြင်းဖြင့် reliability မြှင့်တင်ပေးသော စနစ်ဖြစ်ပြီး <strong>fault tolerant system</strong> (စနစ်၏ တစ်စိတ်တစ်ပိုင်း ချို့ယွင်းပါကလည်း လိုအပ်သော အဓိကလုပ်ဆောင်ချက်များကို ဆက်လက်ထိန်းသိမ်းနိုင်ရန် ဒီဇိုင်းလုပ်ထားခြင်းဖြစ်ပြီး server/hard disk ထပ်တူပြုသော hardware method၊ တူညီသော program များစွာကို တစ်ပြိုင်နက်လုပ်၍ အများစုတူညီသော ရလဒ်ကို ယူသည့် <strong>N-version programming</strong> software method နှင့် အချို့ function များ လျှော့ချထားသော်လည်း အဓိက function များ မရပ်တန့်စေသော <strong>fail-soft structure</strong> တို့ ပါဝင်သည်) နှင့် <strong>multiprocessor system</strong> (processor ကို multiplex လုပ်ထားပြီး <strong>Amdahl's law</strong> အရ sequential part ကြောင့် processor အရေအတွက် n ဆ တိုးတိုင်း speed က n ဆ မဖြစ်နိုင်ဘဲ <strong>tightly coupled</strong> — OS တစ်ခုတည်း၊ shared main memory၊ synchronization လိုအပ်သည် — နှင့် <strong>loosely coupled</strong> — OS တစ်ခုစီ၊ individual main memory၊ high-speed I/O မှတစ်ဆင့် main memory အချက်အလက် မျှဝေသည်၊ cluster ပါဝင်သည် — ဟူ၍ ရှိကာ role ခွဲဝေသော <strong>polyprocessor</strong> နှင့် အခြေအနေအလိုက် load ခွဲဝေသော <strong>load sharing</strong> တို့ ပါဝင်ပါတယ်)။<br><br><strong>RAID &amp; Network Storage (NAS / SAN)</strong><br><strong>RAID (Redundant Arrays of Inexpensive Disks)</strong> သည် hard disk များစွာကို ပေါင်းစပ်ထိန်းချုပ်၍ ချို့ယွင်းချိန်တွင်ပင် စနစ်မရပ်ဘဲ ဆက်လက်သုံးနိုင်စေသော နည်းပညာဖြစ်ပြီး <strong>RAID0</strong> (striping ဖြင့် speed မြှင့်သော်လည်း spare disk မပါ)၊ <strong>RAID1</strong> (mirroring ဖြင့် reliability မြှင့်ပြီး disk capacity ၏ 50% သာ အသုံးပြုရသည်)၊ <strong>RAID2</strong> (hamming code)၊ <strong>RAID3</strong> (bit-unit parity code)၊ <strong>RAID4</strong> (sector-unit parity code)၊ <strong>RAID5</strong> (parity data ကို data disks များတွင် ခွဲဝေထားခြင်း) နှင့် <strong>RAID6</strong> (parity codes နှစ်ခု ထုတ်လုပ်ခြင်း) တို့ ပါဝင်ပါတယ်၊ <strong>Network storage</strong> တွင် network သို့ တိုက်ရိုက်ချိတ်၍ file server အဖြစ် သုံးနိုင်ပြီး CIFS/NFS စသော protocol များဖြင့် OS/machine အမျိုးမျိုးကြား file unit ဖြင့် မျှဝေရလွယ်ကူသော <strong>NAS</strong> နှင့် data storage သီးသန့်ဖြစ်၍ network load နည်းသော်လည်း file system မတူသော စနစ်များကြား မျှဝေရန် ခက်ခဲသော <strong>SAN</strong> တို့ ရှိပါတယ်။",
+    "children": []
+  },
+  "2.3": {
+    "title": "3 Evaluation of Information Processing System",
+    "text": "",
+    "children": [
+      "2.3.1",
+      "2.3.2",
+      "2.3.3"
+    ]
+  },
+  "2.3.1": {
+    "title": "3-1 Evaluation of the Processing Power",
+    "text": "",
+    "children": [
+      "2.3.1.1",
+      "2.3.1.2",
+      "2.3.1.3"
+    ]
+  },
+  "2.3.1.1": {
+    "title": "3-1-1 Evaluation of the Overall System",
+    "text": "<strong>Processing Time Indicators (Turnaround Time &amp; Response Time)</strong><br>အချိန်တိုလေ အကဲဖြတ်မှု ပိုကောင်းလေဖြစ်ပြီး <strong>turnaround time</strong> မှာ စနစ်သို့ processing request စတင်ပို့ချိန်မှ ရလဒ်အပြည့်အစုံ ရရှိချိန်အထိ ကြာမြင့်ချိန်ဖြစ်ကာ (CPU time + I/O time + overhead time) batch processing စနစ်အတွက် သုံးပြီး <strong>response time</strong> မှာ request ပေးပို့ပြီးစီးချိန်မှ ရလဒ်ထွက်စပြုချိန်အထိ ကြာမြင့်ချိန်ဖြစ်ကာ (CPU time + overhead time) online system အတွက် အသုံးပြုပါတယ်။<br><br><strong>Throughput &amp; Capacity Planning</strong><br><strong>Throughput</strong> မှာ သတ်မှတ်ယူနစ်အချိန်အတွင်း စနစ်မှ လုပ်ဆောင်နိုင်သော အလုပ်ပမာဏဖြစ်ပြီး တစ်စက္ကန့်အတွင်း transaction အရေအတွက်ကို <strong>TPS (Transactions Per Second)</strong> ဖြင့် ဖော်ပြကာ စက်များစွာ ပေါင်းစပ်ထားသော စနစ်တစ်ခုလုံး၏ throughput မှာ processing power အနည်းဆုံး device/server ၏ throughput ဖြစ်ပြီး target value များ သတ်မှတ်၍ စနစ်ဒီဇိုင်း/တိုးမြှင့်မှု ပြုလုပ်ခြင်းကို <strong>capacity planning</strong> (1. workload စုဆောင်းခြင်း၊ 2. performance requirements သတ်မှတ်ခြင်း၊ 3. sizing တွက်ချက်ခြင်း၊ 4. evaluation/improvement သို့မဟုတ် tuning လုပ်ခြင်း) ဟု ခေါ်ပါတယ်။",
+    "children": []
+  },
+  "2.3.1.2": {
+    "title": "3-1-2 Evaluation of the CPU",
+    "text": "<strong>Clock Frequency &amp; MIPS</strong><br><strong>Clock frequency</strong> သည် clock signal ထုတ်လုပ်မှုနှုန်းဖြစ်ပြီး များလေ processing power ကောင်းလေ ဖြစ်သော်လည်း <strong>CPI (Cycles Per Instruction)</strong> ကွာခြားနိုင်သဖြင့် clock frequency တစ်ခုတည်းဖြင့် နှိုင်းယှဉ်၍ မရပါ၊ <strong>MIPS (Million Instructions Per Second)</strong> သည် တစ်စက္ကန့်အတွင်း instruction သန်းပေါင်းမည်မျှ လုပ်ဆောင်နိုင်သည်ကို ပြသပြီး (1 MIPS = 1 instruction/microsecond; average instruction execution time = 1 / MIPS microseconds) instruction အမျိုးအစားအလိုက် ဖြစ်ပွားနှုန်း (occurrence rate) ကို တွက်ချက်ရန် <strong>instruction mix</strong> (စီးပွားရေးတွက်ချက်မှုအတွက် <strong>commercial mix</strong>၊ သိပ္ပံနှင့် နည်းပညာတွက်ချက်မှုအတွက် <strong>Gibson mix</strong>) ကို အသုံးပြုကာ ယခုအခါ 10^9 instructions/sec ကို ဖော်ပြသော <strong>GIPS</strong> ကိုလည်း သုံးပါတယ်။<br><br><strong>FLOPS</strong><br><strong>FLOPS (FLoating-point Operations Per Second)</strong> သည် တစ်စက္ကန့်အတွင်း floating-point instruction မည်မျှ လုပ်ဆောင်နိုင်သည်ကို ပြသသော unit ဖြစ်ပြီး supercomputer စသော high-performance computer များ၏ စွမ်းဆောင်ရည်ကို အကဲဖြတ်ရာတွင် 10^12 ကို ဖော်ပြသော <strong>TFLOPS (Tera FLOPS)</strong> ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "2.3.1.3": {
+    "title": "3-1-3 Techniques of Performance Measurement",
+    "text": "<strong>Benchmark Test</strong><br>အသုံးပြုရည်ရွယ်ချက်နှင့် ကိုက်ညီသော စံသတ်မှတ် <strong>benchmark program</strong> ကို လုပ်ဆောင်၍ စွမ်းဆောင်ရည် တိုင်းတာခြင်း (<strong>benchmarking</strong>) ဖြစ်ပြီး စနစ်တစ်ခုလုံးကို ဘက်စုံနားလည်ရန် test များစွာ တွဲဖက်လုပ်ဆောင်ရကာ OLTP အတွက် <strong>TPC benchmark</strong> (TPC-A မှ TPC-D၊ cost/TPS၊ လက်ရှိ <strong>TPC-C</strong> တွင် <strong>tpmC</strong>၊ Price/tpmC)၊ UNIX ပေါ်တွင် CPU စွမ်းဆောင်ရည် တိုင်းတာသော <strong>SPEC benchmark</strong> (<strong>SPECint</strong> — integer၊ <strong>SPECfp</strong> — floating-point) နှင့် အခြား benchmarks များဖြစ်သော <strong>Dhrystone</strong> (fixed-point)၊ <strong>Whetstone</strong> (floating-point)၊ <strong>Livermore Fortran Kernel</strong> (vector computer/compiler) နှင့် <strong>Linpack</strong> (floating-point linear equation) တို့ ပါဝင်ပါတယ်။<br><br><strong>Kernel Program Test &amp; Monitoring</strong><br><strong>Kernel program test:</strong> အခြေခံ တွက်ချက်မှုပြဿနာကဲ့သို့ ရိုးရှင်းသော program ကို လုပ်ဆောင်၍ execution time တိုင်းတာကာ CPU စွမ်းဆောင်ရည် နှိုင်းယှဉ်သော နည်းဖြစ်ပါတယ်။<br><strong>Monitoring:</strong> တိုင်းတာမည့် စနစ်တွင် တိုင်းတာရေးယန္တရားကို ကြိုတင်ထည့်သွင်း၍ လက်တွေ့လုပ်ဆောင်နေမှု အခြေအနေကို တိုင်းတာခြင်းဖြစ်ပြီး measurement program ထည့်သွင်းသော <strong>software monitoring</strong> နှင့် measurement device ထည့်သွင်းသော <strong>hardware monitoring</strong> ဟူ၍ ရှိပါတယ်။",
+    "children": []
+  },
+  "2.3.2": {
+    "title": "3-2 Evaluation of Reliability",
+    "text": "",
+    "children": [
+      "2.3.2.1",
+      "2.3.2.2",
+      "2.3.2.3"
+    ]
+  },
+  "2.3.2.1": {
+    "title": "3-2-1 Concept of Reliability",
+    "text": "<strong>Concept of a Fault (Fault Tolerant &amp; Fault Avoidance)</strong><br><strong>Fault tolerant (fault tolerant technique):</strong> လူဖန်တီးထားသော device သို့မဟုတ် system တွင် ချို့ယွင်းမှု (fault) မုချဖြစ်ပေါ်နိုင်သည်ဟူသော ယူဆချက်ဖြင့် ချို့ယွင်းမှု၏ သက်ရောက်မှုကို အနည်းဆုံးဖြစ်စေရန် ယန္တရားတည်ဆောက်ခြင်းဖြစ်ပြီး အချို့လုပ်ဆောင်ချက်များ လျှော့ချထားသော်လည်း အဓိကလုပ်ဆောင်ချက်များ ဆက်လက်လည်ပတ်စေသော degraded operation ဖြစ်သည့် <strong>fail-soft</strong> (ဥပမာ ဆေးရုံတွင် ဓာတ်အားပြတ်ချိန် မီးကို အနည်းဆုံးထား၍ အသက်ကယ်စက်များတွင် ဓာတ်အားစုစည်းပေးခြင်း) လည်း ပါဝင်ပါတယ်။<br><strong>Fault avoidance (fault avoidance technique):</strong> စနစ်တွင် ချို့ယွင်းမှု လုံးဝမဖြစ်ပေါ်စေရန် ရည်ရွယ်သော အယူအဆ/နည်းပညာဖြစ်ပြီး လက်တွေ့တွင် ချို့ယွင်းမှုဖြစ်နိုင်ခြေကို သုည (0) နှင့် အနီးစပ်ဆုံး ရောက်ရှိအောင် လျှော့ချခြင်း ဖြစ်ပါတယ်။<br><br><strong>Concept of Safety (Fail-Safe &amp; Foolproof)</strong><br><strong>Fail-safe:</strong> ချို့ယွင်းမှု ဖြစ်ပေါ်ချိန်တွင် အခြားအစိတ်အပိုင်းများသို့ သက်ရောက်မှု မရှိစေရန် ဘေးကင်းရေးကို ဦးစားပေး၍ စနစ်ကို ရပ်တန့်စေသော အယူအဆဖြစ်ပြီး ဥပမာအားဖြင့် မီးပွိုင့်ထိန်းချုပ်စနစ် ချို့ယွင်းချိန် မတော်တဆမှု ကာကွယ်ရန် မီးအားလုံးကို အနီရောင် ပြောင်းစေခြင်း ဖြစ်ပါတယ်။<br><strong>Foolproof:</strong> စနစ်ကို ကိုင်တွယ်သူ (operator) ၏ အမှားကြောင့် စနစ်တစ်ခုလုံးကို ထိခိုက်မှု မဖြစ်စေရန် အမှားမကျူးလွန်မိစေရန် ကာကွယ်သော အယူအဆဖြစ်ပြီး ဥပမာအားဖြင့် အဖုံးမပိတ်မချင်း မလည်ပတ်သော အဝတ်လျှော်စက်နှင့် input data အမှားများကို စစ်ဆေးပြုပြင်ခြင်းတို့ ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "2.3.2.2": {
+    "title": "3-2-2 Index of Reliability",
+    "text": "<strong>RASIS &amp; RAS</strong><br>Information processing system ၏ reliability စသည်တို့ကို အကဲဖြတ်သော ညွှန်းကိန်းများဖြစ်ပြီး <strong>Reliability</strong> (စနစ် ပုံမှန်လည်ပတ်မှု ရှိစေခြင်း)၊ <strong>Availability</strong> (အသုံးပြုရန် လိုအပ်ချိန်တွင် သင့်လျော်သော လည်ပတ်မှုအခြေအနေ ရှိစေခြင်း)၊ <strong>Serviceability</strong> (ချို့ယွင်းမှု ဖြစ်ပေါ်ချိန် ပြန်လည်ထူထောင်ရန် လွယ်ကူစေခြင်း)၊ <strong>Integrity</strong> (data မှန်ကန်မှု ရှိစေခြင်း) နှင့် <strong>Security</strong> (စနစ်နှင့် data ၏ လုံခြုံရေးကာကွယ်မှု ရှိစေခြင်း) တို့၏ ပထမအက္ခရာများကို စုစည်းထားသော <strong>RASIS</strong> (ထိပ်ဆုံးသုံးခု၏ အတိုကောက်မှာ <strong>RAS</strong>) ဖြစ်ပါတယ်။<br><br><strong>MTBF, MTTR, Availability &amp; Non-availability</strong><br><strong>MTBF (Mean Time Between Failures):</strong> ချို့ယွင်းမှုမှ ပြန်လည်ကောင်းမွန်လာချိန်မှ နောက်ထပ်ချို့ယွင်းမှု ဖြစ်ပေါ်ချိန်အထိ ပျမ်းမျှလည်ပတ်ချိန်ဖြစ်ပြီး <strong>R (Reliability)</strong> ကို ကိုယ်စားပြုပါတယ်၊ <strong>MTTR (Mean Time To Repair):</strong> ချို့ယွင်းမှု ဖြစ်ပေါ်ချိန်မှ ပြန်လည်ကောင်းမွန်လာချိန်အထိ ပျမ်းမျှပြင်ဆင်ချိန်ဖြစ်ပြီး <strong>S (Serviceability)</strong> ကို ကိုယ်စားပြုပါတယ်၊ <strong>Availability:</strong> စနစ် ပုံမှန်လည်ပတ်နိုင်ခြေ (ယူနစ်အချိန်အတွင်း ပုံမှန်လည်ပတ်မှု အချိုး) ဖြစ်ပြီး <strong>MTBF / (MTBF + MTTR)</strong> ဖြင့် တွက်ချက်ကာ <strong>A (Availability)</strong> ကို ကိုယ်စားပြုပါတယ်၊ <strong>Non-availability:</strong> စနစ် ပုံမှန်မလည်ပတ်နိုင်ခြေ (ယူနစ်အချိန်အတွင်း ချို့ယွင်းမှု အချိုး) ဖြစ်ပြီး <strong>1 - Availability = MTTR / (MTBF + MTTR)</strong> ဖြင့် တွက်ချက်ပါတယ်။",
+    "children": []
+  },
+  "2.3.2.3": {
+    "title": "3-2-3 Availability and Failure Rate of the System",
+    "text": "<strong>Series, Parallel &amp; Mixed System Availability</strong><br>Devices အားလုံး လည်ပတ်နေမှ စနစ်တစ်ခုလုံး ပုံမှန်လည်ပတ်သော <strong>series system</strong> တွင် availability မှာ device တစ်ခုချင်းစီ၏ availability များကို မြှောက်ခြင်း (A1 × A2 × ... × An) ဖြင့် တွက်ချက်ပြီး devices များလေ availability နည်းလေ ဖြစ်ကာ၊ devices အားလုံး မဟုတ်သော်လည်း လည်ပတ်နိုင်သော <strong>parallel system</strong> တွင် နှစ်လုံးတွဲအတွက် <strong>1 - (1 - A1) × (1 - A2)</strong> ဖြင့် တွက်ချက်၍ devices များလေ availability မြင့်လေ ဖြစ်ကာ၊ <strong>series/parallel mixed system</strong> တွင် အပိုင်းလိုက် တွက်ချက်ပြီး စုစုပေါင်း availability ကို ရှာဖွေပါတယ်။<br><br><strong>Failure Rate &amp; Bathtub Curve</strong><br><strong>Failure rate</strong> မှာ device သို့မဟုတ် system တွင် ချို့ယွင်းမှု ဖြစ်ပေါ်နိုင်ခြေဖြစ်ပြီး individual device တစ်ခုအတွက် <strong>1 / MTBF</strong> ဖြစ်ကာ components/devices များစွာ ပေါင်းစပ်ထားသော စနစ်တစ်ခုလုံး၏ failure rate မှာ ပါဝင်သော အစိတ်အပိုင်းတစ်ခုချင်းစီ၏ failure rate များကို ပေါင်းလဒ် (total sum) ယူရပြီး၊ အချိန်ကြာလာသည်နှင့်အမျှ hardware failure rate ပြောင်းလဲပုံကို ဖော်ပြသော <strong>bathtub curve</strong> တွင် တပ်ဆင်စ/ပြီးစ ချို့ယွင်းမှုများသော <strong>early failure period</strong>၊ မတော်တဆ ကိုင်တွယ်မှားယွင်းမှု စသည်တို့ကြောင့် ဖြစ်သော <strong>random failure period</strong> နှင့် သက်တမ်းကုန်ဆုံး၍ ယိုယွင်းမှုကြောင့် ဖြစ်သော <strong>wear-out failure period</strong> ဟူ၍ သုံးပိုင်း ရှိပါတယ်။",
+    "children": []
+  },
+  "2.3.3": {
+    "title": "3-3 Evaluation of Cost Efficiency",
+    "text": "<strong>TCO (Total Cost of Ownership)</strong><br>Information processing system ၏ cost efficiency ကို အကဲဖြတ်သော ညွှန်းကိန်းဖြစ်ပြီး စနစ်တပ်ဆင်ချိန်နှင့် တပ်ဆင်ပြီးနောက် ဖြစ်ပေါ်သော ကုန်ကျစရိတ်အားလုံးကို ပေါင်းစပ်ထားသော စုစုပေါင်းကုန်ကျစရိတ် ဖြစ်ပါတယ်။<br><br><strong>Initial Cost &amp; Operational Cost (Direct vs. Indirect Cost)</strong><br>စနစ်တပ်ဆင်ချိန်တွင် တစ်ကြိမ်သာ ကုန်ကျသော <strong>initial cost</strong> တွင် hardware ဝယ်ယူစရိတ်၊ commercially available software ဝယ်ယူစရိတ်နှင့် ကိုယ်ပိုင် software ဖွံ့ဖြိုးရေးအတွက် ဝန်ထမ်းစရိတ် သို့မဟုတ် outsourcing စရိတ် ပါဝင်သော <strong>software development cost</strong> တို့ ရှိပြီး၊ တပ်ဆင်ပြီးနောက် လည်ပတ်နေစဉ် ပုံမှန်/ဆက်တိုက် ကုန်ကျသော <strong>operational cost (running cost)</strong> တွင် hardware ငှားရမ်းစရိတ်၊ operator လစာစရိတ်နှင့် computer center / network စသော <strong>facilities maintenance cost</strong> တို့ ပါဝင်ကာ ပစ်မှတ်နှင့် တိုက်ရိုက်သက်ဆိုင်သော <strong>direct cost</strong> နှင့် သွယ်ဝိုက်သက်ဆိုင်သော <strong>indirect cost</strong> ဟူ၍ နှိုင်းယှဉ်ခွဲခြားနိုင်ပါတယ်။",
+    "children": []
+  },
+  "2.4": {
+    "title": "4 Human Interface",
+    "text": "",
+    "children": [
+      "2.4.1",
+      "2.4.2"
+    ]
+  },
+  "2.4.1": {
+    "title": "4-1 Human Interface Technology",
+    "text": "<strong>Information Architecture</strong><br>သတင်းအချက်အလက်များကို ရှာဖွေရလွယ်ကူပြီး နားလည်ရလွယ်ကူစွာ ပို့ဆောင်ရန် စီစဉ်ဖွဲ့စည်းသည့် နည်းပညာဖြစ်ပြီး အမျိုးအစား/အက္ခရာစဉ်အလိုက် ခွဲခြားစုစည်းကာ အစုအဖွဲ့ကို <strong>chunk</strong> နှင့် အမည်ကို <strong>label</strong> ဟု ခေါ်သည့် <strong>organization of information</strong>၊ အဆင့်လိုက် (hierarchical) ခွဲခြားဖွဲ့စည်းသည့် <strong>structuring of information (tagging)</strong> နှင့် ပစ်မှတ်သို့ လမ်းညွှန်ပေးသည့် <strong>navigation</strong> (ဥပမာ site map) တို့ ပါဝင်ပါတယ်။<br><br><strong>Human Interface (Usability, Accessibility &amp; Interactive System)</strong><br>လူနှင့် စနစ်/ဝန်ဆောင်မှုကြား ထိတွေ့ရာနေရာဖြစ်ပြီး အသုံးပြုရလွယ်ကူမှု <strong>usability</strong> (ISO 9241-11 အရ <strong>effectiveness</strong>၊ <strong>efficiency</strong> နှင့် <strong>satisfaction</strong>) နှင့် လက်လှမ်းမီ အသုံးပြုနိုင်မှု <strong>accessibility</strong> (ISO/IEC 24786 အရ သက်ကြီးရွယ်အိုနှင့် မသန်စွမ်းသူများ အဟန့်အတားမရှိ သုံးစွဲနိုင်ခြင်း) တို့ကို ထည့်သွင်းစဉ်းစားရကာ ISO 9241-110 ၏ <strong>seven dialog principles</strong>၊ နှစ်လမ်းသွား အပြန်အလှန်ဆက်သွယ်သည့် <strong>interactive system</strong> (<strong>natural-language interface</strong> နှင့် <strong>non-verbal interface</strong> — image/video recognition တွင် <strong>feature extraction</strong> ပါဝင်သည်) နှင့် Yamaoka ၏ <strong>five aspects</strong> (physical၊ information — selective perception ပါဝင်သည် —၊ temporal၊ environmental၊ organizational) တို့ ရှိပါတယ်။<br><br><strong>GUI (Graphical User Interface)</strong><br>Graphics (ပုံများ) အသုံးပြု၍ usability နှင့် accessibility တိုးတက်စေသော နည်းပညာဖြစ်ပြီး <strong>window</strong>၊ <strong>icon</strong>၊ တစ်ခုသာ ရွေးနိုင်သော <strong>radio button</strong>၊ တစ်ခုထက်ပို၍ တစ်ပြိုင်နက် ရွေးနိုင်သော <strong>check box</strong>၊ စာရင်းထဲမှ တစ်ခု ရွေးနိုင်သော <strong>list box</strong>၊ စာရိုက်ထည့်ရသော <strong>text box</strong>၊ တန်းစီပြသသော <strong>menu bar</strong>၊ အသေးစိတ် ဒေါင်လိုက်ပေါ်လာသော <strong>pull-down menu</strong>၊ right-click နှိပ်မှ ပေါ်သော <strong>pop-up menu</strong>၊ မြင်ကွင်းရွှေ့ရန် <strong>scroll bar</strong> နှင့် လုပ်ဆောင်မှုအခြေအနေ ပြသသော <strong>progress bar</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.4.2": {
+    "title": "4-2 Interface Design",
+    "text": "",
+    "children": [
+      "2.4.2.1",
+      "2.4.2.2",
+      "2.4.2.3",
+      "2.4.2.4"
+    ]
+  },
+  "2.4.2.1": {
+    "title": "4-2-1 Screen Design and Form Design",
+    "text": "<strong>Screen Design &amp; Input Checks</strong><br>Screen ပေါ်တွင် ပြသမည့် အကြောင်းအရာနှင့် layout ကို ဒီဇိုင်းလုပ်ခြင်းဖြစ်ပြီး <strong>Shneiderman's Eight Golden Rules</strong> (consistency၊ shortcuts၊ informative feedback၊ closure၊ simple error handling၊ reversal of actions၊ internal locus of control၊ short-term memory load လျှော့ချခြင်း) နှင့်အတူ title/message/error နေရာ စံသတ်မှတ်ခြင်း၊ ဘယ်မှညာ/အပေါ်မှအောက် စီစဉ်ခြင်း၊ input နေရာများကို ဘောင်ခတ်ခြင်း၊ progress bar နှင့် Undo ထည့်သွင်းခြင်းတို့ကို လုပ်ဆောင်ရကာ foolproof အတွက် <strong>numeric check</strong>၊ <strong>limit check</strong>၊ <strong>format check</strong>၊ <strong>duplication check</strong>၊ <strong>matching check</strong>၊ <strong>balance check</strong>၊ <strong>logical (validity) check</strong>၊ <strong>sequence check</strong>၊ <strong>combination check</strong> နှင့် <strong>check digit check</strong> တို့ကို အသုံးပြုပါတယ်။<br><br><strong>Form Design</strong><br>စနစ်မှ ထုတ်ပေးမည့် report စသော form များ၏ items နှင့် layout ကို ဒီဇိုင်းလုပ်ခြင်းဖြစ်ပြီး (1) ထုတ်ပေးရခြင်း၏ ရည်ရွယ်ချက်၊ ကာလ၊ အချိန်၊ ဖြန့်ဝေမှုနှင့် ပမာဏတို့ကို ခြုံငုံသုံးသပ်ခြင်း (<strong>comprehensive consideration</strong>)၊ (2) paper၊ CD သို့မဟုတ် screen စသည့် output method နှင့် medium ရွေးချယ်ခြင်း၊ (3) output items များ ဖန်တီး၍ layout စီစဉ်ခြင်း (printer တွင် document model မှတ်ပုံတင်ခြင်းနှင့် data ကို ထပ်၍ရိုက်နှိပ်သော <strong>form overlay</strong> အသုံးပြုခြင်းတို့ ပါဝင်သည်) ဟူသော အဆင့်များဖြင့် လုပ်ဆောင်ပါတယ်။",
+    "children": []
+  },
+  "2.4.2.2": {
+    "title": "4-2-2 Code Design",
+    "text": "<strong>Code Functions, Types &amp; Design Considerations</strong><br>စနစ်အတွင်းရှိ data items မှ code ပြုလုပ်မည့် data ကို ရွေးချယ်၍ code table တည်ဆောက်ခြင်းဖြစ်ပြီး data ခွဲခြားသိရှိရန် <strong>identification function</strong>၊ အမျိုးအစားခွဲရန် <strong>classification function</strong>၊ အစီအစဉ်သတ်မှတ်ရန် <strong>arrangement function</strong> နှင့် မှန်/မမှန် စစ်ဆေးရန် <strong>check function</strong> တို့ ရှိရကာ <strong>sequence code</strong>၊ <strong>block (classification) code</strong>၊ <strong>group classification code</strong> (major/medium/minor category)၊ <strong>mnemonic code</strong> (အမည်/အတိုကောက်) နှင့် <strong>synthetic code</strong> တို့ ပါဝင်ပြီး code ၏ <strong>scope</strong> (အခြားစနစ်များနှင့် တွဲသုံးနိုင်မှု/စံသုံး code)၊ <strong>usage period</strong> (အချိန်ကြာလာသည်နှင့်အမျှ code အရေအတွက် လုံလောက်မှု)၊ <strong>maintenance</strong> (ဖန်တီးသူနှင့် ဖန်တီးချိန်အလိုက် ရှေ့နောက်မညီမှု မရှိစေရန်) နှင့် <strong>importance</strong> (အရေးကြီး data အတွက် check digit ထည့်သွင်းခြင်း) တို့ကို ထည့်သွင်းစဉ်းစားရပါတယ်။<br><br><strong>Check Digit (Modulus 10)</strong><br>Operator ၏ input error ကို ကာကွယ်ရန် <strong>modulus 10</strong> စသည်ဖြင့် check digit ထည့်သွင်းတွက်ချက်နိုင်ပြီး ဥပမာအားဖြင့် <strong>3612</strong> ၏ ဂဏန်းတစ်လုံးချင်းစီကို ဘယ်ဘက်မှစ၍ weight (5, 4, 3, 2) ဖြင့် မြှောက်ပေါင်းလဒ် <strong>46</strong> ကို 10 ဖြင့် စား၍ ကြွင်းသော <strong>6</strong> (သို့မဟုတ် 10 မှ နှုတ်သောတန်ဖိုး) ကို check digit အဖြစ် ပေါင်းထည့်ကာ <strong>36126</strong> ဟု ရရှိပြီး မှားယွင်းရိုက်ထည့်ပါက 10 ဖြင့် စားသော် အကြွင်း 0 မရသဖြင့် အမှားကို သိရှိနိုင်ပါတယ်။",
+    "children": []
+  },
+  "2.4.2.3": {
+    "title": "4-2-3 Human Interface Techniques",
+    "text": "<strong>Web Design (Usability, Accessibility, Style Sheet &amp; Navigation)</strong><br>WWW ပေါ်ရှိ web page/website ဒီဇိုင်းဖြစ်ပြီး Jakob Nielsen ၏ <strong>web usability</strong> အရည်အသွေး ၅ ချက် (<strong>learnability</strong>, <strong>efficiency</strong>, <strong>memorability</strong>, <strong>errors</strong>, <strong>satisfaction</strong>)၊ W3C ၏ <strong>WCAG 2.0</strong> အခြေခံမူ ၄ ချက် (<strong>perceivable</strong>, <strong>operable</strong>, <strong>understandable</strong>, <strong>robust</strong>) ပါဝင်သော <strong>web accessibility</strong>၊ HTML နှင့် သီးခြားစီ layout သတ်မှတ်ပေးသော <strong>CSS (Cascading Style Sheets)</strong> နှင့် browser ကွဲပြားမှုကို ဖြေရှင်းသည့် <strong>frame</strong>, <strong>cross browser</strong>, <strong>progressive enhancement</strong> (logical structure, visual design control, site behavior control အလွှာ ၃ လွှာ) တို့အပြင် site အတွင်း လိုချင်သော အချက်အလက်ကို လျင်မြန်တိကျစွာ ရောက်ရှိစေသည့် <strong>navigation</strong> (<strong>site map</strong> နှင့် full text / index search ပါဝင်သော <strong>in-site search</strong>) တို့ ပါဝင်ပါတယ်။<br><br><strong>Human-Centered Design &amp; Universal Design</strong><br><strong>Human-centered design (ISO 13407 / JIS Z 8530 / ISO 9241-210):</strong> စနစ်ကို အသုံးပြုရလွယ်ကူစေရန် အဓိကထားသော ဖွံ့ဖြိုးရေးချဉ်းကပ်မှုဖြစ်ပြီး အခြေခံမူ ၄ ချက် (user ပါဝင်မှုနှင့် လိုအပ်ချက်နားလည်မှု၊ user နှင့် technology ကြား လုပ်ဆောင်ချက် ခွဲဝေမှု၊ ဒီဇိုင်းဖြေရှင်းချက်များကို ထပ်ခါတလဲလဲ ပြုပြင်မှု၊ ဘက်စုံပညာရပ်ပေါင်းစပ်ဒီဇိုင်း) နှင့်အညီ လိုအပ်ချက်ပြည့်မီသည်အထိ ထပ်ခါတလဲလဲ လုပ်ဆောင်ရသည့် လုပ်ငန်းစဉ် ၄ ခု (context of use သတ်မှတ်ခြင်း၊ user/organization လိုအပ်ချက် သတ်မှတ်ခြင်း၊ design solutions ထုတ်လုပ်ခြင်း၊ လိုအပ်ချက်နှင့် ကိုက်ညီမှု အကဲဖြတ်ခြင်း) တို့ ရှိပါတယ်။<br><strong>Universal design:</strong> အသက်အရွယ်၊ ယဉ်ကျေးမှု၊ စွမ်းဆောင်ရည်နှင့် မသန်စွမ်းမှု ကွဲပြားခြင်း မရှိဘဲ လူတိုင်းအတွက် သက်သောင့်သက်သာနှင့် အသုံးပြုရလွယ်ကူသော ပတ်ဝန်းကျင်နှင့် ဝန်ဆောင်မှု ပေးစွမ်းခြင်းဖြစ်ပြီး Ron Mace ၏ <strong>Seven Principles of Universal Design</strong> (<strong>equitable use</strong>, <strong>flexibility in use</strong>, <strong>simple and intuitive use</strong>, <strong>perceptible information</strong>, <strong>tolerance for error</strong>, <strong>low physical effort</strong>, <strong>size and space for approach and use</strong>) နှင့် W3C/WAI ၏ <strong>WCAG</strong>, <strong>WAI-ARIA</strong> တို့ကို အသုံးပြုကာ အစကတည်းက အတားအဆီးမဲ့အောင် ဒီဇိုင်းဆွဲခြင်းဖြစ်ပြီး သက်ကြီးရွယ်အိုနှင့် မသန်စွမ်းသူများအတွက် ရှိနှင့်ပြီးသော အတားအဆီးများကို ဖယ်ရှားပေးသည့် <strong>information barrier free (JIS X 8341)</strong> နှင့် ကွဲပြားပါတယ်။",
+    "children": []
+  },
+  "2.4.2.4": {
+    "title": "4-2-4 Usability Evaluation",
+    "text": "<strong>Qualitative Evaluation</strong><br>Human interface ဒီဇိုင်းဖြင့် ဖန်တီးထားသော စနစ်နှင့် website ၏ usability (အသုံးပြုရလွယ်ကူမှု) ကို အဓိကအားဖြင့် <strong>effectiveness</strong> နှင့် <strong>efficiency</strong> တို့ကို အကဲဖြတ်ရန် နည်းပညာပိုင်းဆိုင်ရာ အကဲဖြတ်ခြင်းဖြစ်ပြီး user ကို task ပေး၍ လုပ်ဆောင်စဉ် အပြုအမူနှင့် ပြောဆိုချက်များမှ ပြဿနာရှာဖွေကာ web တွင် page အကူးအပြောင်းကို <strong>access log analysis</strong> ဖြင့် တွဲဖက်လေ့လာသော <strong>usability test (user test)</strong> နှင့် နည်းပညာဗဟုသုတ/အတွေ့အကြုံရှိ ကျွမ်းကျင်သူများ (usability engineers, designers) က empirical rules (heuristics) ဖြင့် အကဲဖြတ်သော <strong>heuristic evaluation</strong> (user ထင်မြင်ချက် မပါဝင်သော expert review) တို့ ပါဝင်ပါတယ်။<br><br><strong>Quantitative Evaluation</strong><br>စနစ်နှင့် website ကို အခြားစနစ်/website များနှင့် နှိုင်းယှဉ်၍ နှိုင်းရအကဲဖြတ်ခြင်းဖြစ်ပြီး အဓိကအားဖြင့် <strong>user satisfaction level</strong> ကို အကဲဖြတ်ရန် အသုံးပြုကာ အသုံးပြုသူများ၏ ထင်မြင်ချက်နှင့် မကျေနပ်မှုများကို စုဆောင်းရန် <strong>questionnaire survey / interview method</strong> ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "2.5": {
+    "title": "5 Multimedia",
+    "text": "",
+    "children": [
+      "2.5.1",
+      "2.5.2"
+    ]
+  },
+  "2.5.1": {
+    "title": "5-1 Multimedia Technology",
+    "text": "",
+    "children": [
+      "2.5.1.1",
+      "2.5.1.2",
+      "2.5.1.3",
+      "2.5.1.4",
+      "2.5.1.5"
+    ]
+  },
+  "2.5.1.1": {
+    "title": "5-1-1 Multimedia",
+    "text": "<strong>Multimedia, Web Content, CMS &amp; Hypermedia</strong><br>အပြန်အလှန်ဆက်သွယ်နိုင်သော (interactive/bidirectional) media ဖြစ်ပြီး စာလုံး၊ ပုံ၊ ဓာတ်ပုံနှင့် အသံများကို digitalize (encode) လုပ်၍ ပေါင်းစပ်ထားကာ Internet ပေါ်ရှိ web content များကို သိမ်းဆည်းစီမံပြီး website တည်ဆောက်သည့် software ကို <strong>CMS (Contents Management System)</strong> (ဥပမာ browser မှ လွယ်ကူစွာ တည်းဖြတ်နိုင်သော <strong>Wiki</strong> နှင့် Wikipedia) ဟု ခေါ်ပြီး စာသား link ဖြင့် ချိတ်ဆက်ထားသော web content ကို <strong>hypertext</strong> နှင့် ပုံ/multimedia link ဖြင့် ချိတ်ဆက်ထားသော content ကို <strong>hypermedia</strong> ဟု ခေါ်ပါတယ်။<br><br><strong>Multimedia Authoring, PDF &amp; Streaming</strong><br>စာရွက်စာတမ်း၊ ပုံ/video နှင့် အသံများကို mouse ဖြင့် ပေါင်းစပ်ဖန်တီးရန် <strong>multimedia authoring tool</strong> ကို သုံးပြီး Adobe ၏ <strong>PDF (Portable Document Format)</strong> သည် print ပုံစံကို application မတူလည်း အလားတူပြသစေကာ file size သေးငယ်စေပြီး data ပြောင်းလဲမှုနှင့် secondary use ကို ကာကွယ်ပေးသော်လည်း မူရင်း application တွင် ပြန်လည်ပြင်ဆင်၍ မရဘဲ၊ video/music ကဲ့သို့ ဖိုင်ဆိုဒ်ကြီးမားသော multimedia data များကို download ဆွဲနေစဉ် ပြန်လည်ဖွင့်ကြည့်နိုင်ရန် <strong>streaming</strong> နည်းပညာကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "2.5.1.2": {
+    "title": "5-1-2 Sound Processing",
+    "text": "<strong>PCM (Pulse Code Modulation) &amp; D/A Conversion</strong><br>Analog အသံကို digital data အဖြစ် ပြောင်းလဲခြင်း (A/D conversion) ဖြစ်ပြီး <strong>sampling</strong> (Shannon ၏ sampling theorem အရ အမြင့်ဆုံး frequency f ရှိသော analog signal ကို 2f သို့မဟုတ် ထို့ထက်ပိုသော frequency ဖြင့် ပုံမှန်ကြားကာလအလိုက် တိုင်းတာယူခြင်း)၊ <strong>quantization</strong> (တိုင်းတာရရှိသော sampling value များကို အနီးဆုံး ကိန်းပြည့်အဖြစ် နီးစပ်ရာတန်ဖိုးယူခြင်း) နှင့် <strong>encoding</strong> (quantized integer ကို binary ဖြင့် ကိုယ်စားပြုခြင်းဖြစ်ပြီး အသုံးပြုသော bit အရေအတွက်ကို <strong>quantization bit rate</strong> ဟု ခေါ်ကာ 1 second အတွက် digital data ပမာဏမှာ sampling frequency × quantization bit rate ဖြစ်သည်) တို့ဖြင့် လုပ်ဆောင်ပြီး ပြောင်းပြန်လုပ်ဆောင်ခြင်းဖြင့် <strong>D/A conversion</strong> ပြုလုပ်ကာ မူရင်းအသံနှင့် အနီးစပ်ဆုံး အရည်အသွေးရရန် sampling frequency မြှင့်ခြင်း သို့မဟုတ် quantization bit rate တိုးမြှင့်ခြင်းတို့ကို ပြုလုပ်ရပါတယ်။<br><br><strong>Sound File Formats</strong><br>အီလက်ထရွန်းနစ်တူရိယာနှင့် PC ချိတ်ဆက်၍ အသံထွက်စေရန် ညွှန်ကြားချက်/အချက်အလက်များကို ကိုင်တွယ်သော <strong>MIDI</strong>၊ ISO စံသတ်မှတ် MPEG အသံနည်းပညာဖြင့် compression/decompression လုပ်သော <strong>MP3</strong>၊ Windows တွင် အဓိကသုံးပြီး ADPCM (PCM ကို အသုံးချသော sound signal compression နည်း) နှင့် WMA (Microsoft ၏ streaming/compression နည်း) စသည်တို့ကို သိမ်းဆည်းနိုင်သော container format ဖြစ်သည့် <strong>WAV</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.5.1.3": {
+    "title": "5-1-3 Still Image Processing",
+    "text": "<strong>Color Representation &amp; Image Quality</strong><br>မရွေ့ရှားသော ပုံများကို ကိုင်တွယ်ခြင်းဖြစ်ပြီး အလင်း၏ အခြေခံအရောင်သုံးမျိုး <strong>RGB</strong> (display တွင် အဓိကသုံးသည်) နှင့် အရောင်၏ အခြေခံသုံးမျိုး <strong>CMY</strong> (printer တွင် သုံးပြီး အနက်ရောင် Key ပေါင်းထည့်ထားသော <strong>CMYK</strong> ကို ယေဘုယျအားဖြင့် အသုံးပြုသည်) တို့ ပါဝင်ကာ ပုံအရည်အသွေးကို pixel (dot) သိပ်သည်းဆကို <strong>dpi (dots per inch)</strong> ဖြင့် ဖော်ပြသော <strong>resolution</strong> နှင့် pixel တစ်ခုချင်းစီတွင် ဖော်ပြနိုင်သော အရောင်အဆင့်ကို ဖော်ပြသော <strong>gradation</strong> တို့ဖြင့် သတ်မှတ်ပါတယ်။<br><br><strong>Still Image File Formats</strong><br>စာလုံးနှင့် ပုံများကို dot အစုအဖွဲ့အဖြစ် ဖော်ပြပြီး အခြား format များထက် အချက်အလက်ပမာဏ များတတ်သော <strong>BMP</strong>၊ tag (identifier) ထည့်သွင်း၍ bitmap ပုံအမျိုးမျိုးကို ကိုင်တွယ်နိုင်သော <strong>TIFF</strong>၊ ISO အဖွဲ့အစည်းအောက်ရှိ JPEG ၏ full color နိုင်ငံတကာစံဖြစ်ပြီး compression ပမာဏ ချိန်ညှိ၍ ပုံအရည်အသွေးနှင့် data ပမာဏကို ထိန်းညှိနိုင်ကာ lossless နှင့် lossy ရှိသော်လည်း ယေဘုယျအားဖြင့် <strong>lossy compression</strong> ကို အသုံးများသော <strong>JPEG</strong>၊ အရောင် 256 ရောင်ထိ ပံ့ပိုးပေးပြီး lossless ဖြစ်ကာ data ပမာဏ နှိုင်းယှဉ်နည်း၍ WWW တွင် အသုံးပြုသော <strong>GIF</strong>၊ GIF ကို တိုးချဲ့ထားပြီး full color နှင့် <strong>lossless compression</strong> ဖြစ်ကာ JPEG ထက် data ပမာဏ ပိုများသော <strong>PNG</strong> နှင့် digital camera ဖြင့် ရိုက်ကူးချိန် စသော meta data များကို ပုံနှင့်တကွ သိမ်းဆည်းသော <strong>Exif</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.5.1.4": {
+    "title": "5-1-4 Moving Image Processing",
+    "text": "<strong>Moving Image &amp; Video Formats</strong><br>ရွေ့ရှားနေသော ပုံများကို ကိုင်တွယ်ခြင်းဖြစ်ပြီး မရွေ့ရှားသော ပုံများ (<strong>frame</strong>) ကို အစဉ်လိုက် ဆက်တိုက်ပြသကာ ၁ စက္ကန့်အတွင်း ပြသသည့် frame အရေအတွက်ကို <strong>fps (frames per second)</strong> ဖြင့် ဖော်ပြသော <strong>frame rate</strong> ဟု ခေါ်ပြီး ISO/MPEG နိုင်ငံတကာစံ <strong>MPEG</strong> (video အဆင့်အရည်အသွေးအတွက် <strong>MPEG-1</strong>၊ television နှင့် high-vision အတွက် <strong>MPEG-2</strong>၊ cellular communication အတွက် <strong>MPEG-4</strong>၊ high-speed search engine အတွက် meta data စနစ် <strong>MPEG-7</strong>)၊ Apple ၏ QuickTime တွင် သုံးပြီး Windows တွင်လည်း သုံးနိုင်ကာ JPEG ပုံများကို ဆက်တိုက်ဖွင့်သည့် motion JPEG နည်းကို သုံးသော <strong>QuickTime</strong>၊ 3D graphic data ပြသရန် <strong>VRML (Virtual Reality Modeling Language)</strong> နှင့် Windows တွင် အဓိကသုံးကာ RIFF ကို အသုံးပြုသော <strong>AVI (Audio Video Interleaving)</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>CSV (Comma Separated Value) Format</strong><br>Spreadsheet software နှင့် database software များတွင် အသုံးပြုသော ဖိုင်ဖော်မက်ဖြစ်ပြီး field တစ်ခုချင်းစီ၏ data ကို comma (,) ဖြင့် ခြားထားကာ record တစ်ခုချင်းစီကို linefeed code ဖြင့် ခြားထားပါတယ်။",
+    "children": []
+  },
+  "2.5.1.5": {
+    "title": "5-1-5 Compression and Decompression of Information",
+    "text": "<strong>Compression Concepts (Lossless vs. Lossy)</strong><br>Multimedia data ဖိုင်များမှာ စာသားသက်သက် ဖိုင်များထက် ပမာဏကြီးမားသဖြင့် သိမ်းဆည်းမှုနေရာနှင့် network ဝန်ပိမှုကို လျှော့ချရန် သတ်မှတ်စည်းမျဉ်းများအတိုင်း data ပမာဏ လျှော့ချခြင်းကို <strong>compression</strong> နှင့် ပြန်လည်ရယူခြင်းကို <strong>decompression</strong> ဟု ခေါ်ပြီး compressed data မှ မူရင်း data ကို အပြည့်အဝ ပြန်လည်ရယူနိုင်သော <strong>lossless compression</strong> နှင့် အပြည့်အဝ ပြန်လည်မရယူနိုင်သော်လည်း ပုံများကဲ့သို့ လူသားများ သိသာစွာ သတိမထားမိနိုင်ဘဲ lossless ထက် <strong>compression rate</strong> ပိုမြင့်မားစေသော (data ပမာဏ ပိုလျှော့ချနိုင်သော) <strong>lossy compression</strong> ဟူ၍ အဓိက နှစ်မျိုး ခွဲခြားထားပါတယ်။<br><br><strong>Compression &amp; Decompression Formats</strong><br>Full color still image နိုင်ငံတကာစံ <strong>JPEG</strong>၊ moving image နိုင်ငံတကာစံ <strong>MPEG</strong>၊ WinZip နှင့် free software များစွာတွင် ပံ့ပိုးပြီး ဖိုင်တစ်ခုတည်းသာမက ဖိုင်များစွာကို စုစည်းချုံ့ခြင်း (archiving) အတွက်လည်း သုံးကာ နိုင်ငံတကာ de facto standard ဖြစ်သော <strong>ZIP</strong>၊ UNIX တွင် အဓိကသုံးပြီး ZIP နှင့် မတူညီဘဲ archive လုပ်ဆောင်ချက် မပါဝင်သော <strong>GZIP (GNU ZIP)</strong>၊ ဂျပန်နိုင်ငံအတွင်း LHA free software ဖြင့် အဓိကသုံးသော <strong>LZH</strong> နှင့် facsimile တွင် အဓိကအသုံးပြုသော encoding/compression ဖော်မက်များ ဖြစ်သည့် <strong>MR (Modified Read) / MMR (Modified Modified Read)</strong> တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "2.5.2": {
+    "title": "5-2 Multimedia Application",
+    "text": "<strong>CG (Computer Graphics) Software &amp; Techniques</strong><br>ကွန်ပျူတာဖြင့် ပုံများဆွဲခြင်းနှင့် တည်းဖြတ်ခြင်းနည်းပညာဖြစ်ပြီး dot (pixel) ယူနစ်ဖြင့် ဆွဲ၍ ချဲ့သော်လည်း notch (jaggy) ပေါ်လွယ်သော <strong>raster (luster) graphics</strong> ဖန်တီးသည့် <strong>painting software</strong> နှင့် မျဉ်း၏ ဦးတည်ချက်နှင့် အရှည် (vector data) ကို တွက်ချက်၍ ချဲ့သော်လည်း jaggy သိသာမှု နည်းသော <strong>vector graphics</strong> ဖန်တီးသည့် <strong>drawing software</strong> တို့အပြင် စောင်း/ကွေးမျဉ်းများရှိ jaggy များကို လျှော့ချသည့် <strong>anti-aliasing</strong>၊ object မျက်နှာပြင်ပေါ် ပုံ/pattern ကပ်ပေးသည့် <strong>texture mapping</strong>၊ ပွင့်လင်းမြင်သာမှု (transparency) ထပ်ပေါင်း၍ ကြည်လင်/မှုန်ဝါးပုံဖော်သည့် <strong>blending</strong>၊ မျက်စိအမြင်နေရာသို့ ရောက်လာသော အလင်းတန်းကို ပြောင်းပြန်ခြေရာခံ rendering လုပ်သည့် <strong>ray-tracing</strong>၊ ပြသမည့် အပိုင်းကိုသာ ဖြတ်ထုတ်ယူသည့် <strong>clipping</strong>၊ ဒြပ်ထုသဏ္ဌာန်ပေါ်စေရန် အရိပ်ဖန်တီးသည့် <strong>shading</strong>၊ nodal point များ ပြောင်း၍ ပုံသဏ္ဌာန်တစ်ခုမှ တစ်ခုသို့ ချောမွေ့စွာ ပြောင်းလဲစေသည့် <strong>morphing</strong>၊ 3D object data ကို 2D ပုံအဖြစ် ပြသသည့် <strong>rendering</strong>၊ 3D CG တွင် မျက်နှာပြင်/ဒြပ်ထုကို ချဉ်းကပ်ဖော်ပြသည့် <strong>polygon</strong> နှင့် key frame များအကြား interpolation ဖြင့် animation ဖန်တီးသည့် <strong>key frame method</strong> တို့ ပါဝင်ပါတယ်။<br><br><strong>3D, VR / AR &amp; Other Multimedia Applications</strong><br>အနက်နှင့် ဒြပ်ထုသဏ္ဌာန်ရှိသော <strong>3D (three-dimensional picture)</strong> ကို <strong>3DCG</strong> နှင့် ကိုယ်ခန္ဓာအဆစ်များရှိ sensor မှ coordinate/acceleration များကို digital data ပြောင်းသည့် <strong>motion capture</strong> တို့ဖြင့် ဖန်တီးနိုင်ပြီး speaker/headphone နှစ်လုံးတည်းဖြင့် 5.1-ch အသံသဖွယ် ပြန်ဖွင့်ပေးသည့် <strong>virtual surround</strong> နှင့် တွဲဖက်အသုံးပြုနိုင်ကာ၊ CG ဖြင့် ဖန်တီးထားသော virtual ကမ္ဘာကို အမှန်တကယ် ရှိနေသကဲ့သို့ တွေ့ကြုံခံစားရသော <strong>VR (Virtual Reality)</strong> နှင့် လက်တွေ့ကမ္ဘာပေါ်တွင် VR ဖြင့် သတင်းအချက်အလက် ထပ်ပေါင်း/ပိုမိုထင်ရှားစေ၍ လက်တွေ့ကမ္ဘာကို ချဲ့ထွင်သော <strong>AR (Augmented Reality)</strong> တို့ ရှိသည့်အပြင် <strong>Internet broadcasting</strong>၊ <strong>non-linear image editing system</strong>၊ <strong>CAD (Computer Aided Design)</strong>၊ <strong>simulator</strong> (ဥပမာ တိုင်ဖွန်းလမ်းကြောင်းခန့်မှန်းခြင်း၊ လေဥမင်စမ်းသပ်မှု)၊ <strong>video game</strong>၊ <strong>video on demand</strong> နှင့် <strong>virtual mall (cyber mall)</strong> တို့လည်း ပါဝင်ပါတယ်။",
+    "children": []
+  }
+}

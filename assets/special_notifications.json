@@ -1,0 +1,18 @@
+{
+  "notifications": [
+    {
+      "date": "2026-12-31",
+      "title": "Happy New Year's Eve!",
+      "body": "Finish the year strong — do a quick review today.",
+      "hour": 9,
+      "minute": 0
+    },
+    {
+      "date": "2027-01-01",
+      "title": "Happy New Year!",
+      "body": "Start the year right with a short study session.",
+      "hour": 9,
+      "minute": 0
+    }
+  ]
+}

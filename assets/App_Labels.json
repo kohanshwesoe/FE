@@ -1,0 +1,59 @@
+{
+  "navigation": {
+    "home": "Home",
+    "learn": "Learn",
+    "practice": "Practice",
+    "study": "My Study",
+    "settings": "Settings"
+  },
+  "welcome": {
+    "title": "Welcome to FE AM Study!",
+    "message": "Ready to learn something new today?",
+    "start": "Let's study"
+  },
+  "name": {
+    "title": "FE AM Study"
+  },
+  "common": {
+    "cancel": "Cancel",
+    "close": "Close",
+    "ok": "OK",
+    "retry": "Retry",
+    "save": "Save",
+    "delete": "Delete",
+    "loading": "Loading...",
+    "error": "Something went wrong."
+  },
+  "messages": {
+    "questionBankLoadFailed": "Question bank loading failed: {error}",
+    "questionsImported": "Imported {count} Past Morning questions.",
+    "questionImportFailed": "Could not import {files}. Please check the corresponding JSON files.",
+    "preferencesLoadFailed": "Could not load saved settings. Default settings are being used.",
+    "chapterPreloadFailed": "Could not preload the current chapter. It will be loaded when needed.",
+    "filesUpdated": "Updated files: {files}",
+    "saveFailed": "Could not save your changes. Please try again.",
+    "updateCheckFailed": "Could not check for updates.",
+    "upToDateWithVersion": "You're on the latest version (v{version})."
+  },
+  "update": {
+    "title": "Update available",
+    "message": "A new version (v{version}) is available.",
+    "changelog": "What's new",
+    "later": "Later",
+    "install": "Download & Install",
+    "failed": "Could not download the update. Try again later.",
+    "installedVersion": "You have v{version}.",
+    "downloadFailed": "Could not download the update. Try again later.",
+    "installFailed": "The update downloaded but could not be installed. Open the downloaded file manually.",
+    "mobileDataTitle": "Download over mobile data?",
+    "mobileDataMessage": "You are on mobile data. The update may use a lot of data.",
+    "cancel": "Cancel",
+    "continueDownload": "Continue"
+  },
+  "exit": {
+    "title": "Exit app?",
+    "message": "Are you sure you want to quit FE AM Study?",
+    "cancel": "Cancel",
+    "quit": "Quit"
+  }
+}

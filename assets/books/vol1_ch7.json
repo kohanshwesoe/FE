@@ -1,0 +1,190 @@
+{
+  "ROOT": {
+    "title": "Chapter 7: Data Structure and Algorithm",
+    "text": "",
+    "children": [
+      "7.1",
+      "7.2"
+    ]
+  },
+  "7.1": {
+    "title": "1 Data Structure",
+    "text": "",
+    "children": [
+      "7.1.1",
+      "7.1.2",
+      "7.1.3",
+      "7.1.4"
+    ]
+  },
+  "7.1.1": {
+    "title": "1-1 Array",
+    "text": "<strong>Types &amp; Storage</strong><br>တူညီသော format ရှိ data များကို index ဖြင့် စုစည်းထားသော structure ဖြစ်ပြီး <strong>one-dimensional</strong>၊ <strong>multidimensional</strong> နှင့် <strong>structured array</strong> တို့ ပါဝင်ပါတယ်။ Static (fixed) သို့မဟုတ် dynamic ဖြစ်နိုင်ပြီး contiguous memory တွင် သိမ်းဆည်းပါတယ်။<br><br><strong>Hashing &amp; Efficiency</strong><br>Direct access ရသဖြင့် division၊ superposition၊ radix conversion နှင့် <strong>hash table</strong> အဖြစ် သုံးနိုင်ပြီး (synonym ကို ထည့်တွက်ရမည်) data အများအပြားကို loop ဖြင့် လွယ်ကူစွာ စီမံနိုင်ပါတယ်။",
+    "children": []
+  },
+  "7.1.2": {
+    "title": "1-2 List",
+    "text": "<strong>Operations &amp; Pointer Types</strong><br>Pointer ဖြင့် ချိတ်ဆက်ထားသော structure ဖြစ်ပြီး pointer ပြောင်းလဲရုံဖြင့် insert/delete လွယ်ကူပါတယ်။ <strong>Singly-linked</strong> (တစ်ဖက်တည်း)၊ <strong>doubly-linked</strong> (နှစ်ဖက်) နှင့် <strong>circular list</strong> (ကွင်းပတ်) တို့ ပါဝင်ပါတယ်။<br><br><strong>Trade-offs</strong><br>Dynamic ဖြစ်သော်လည်း sequential access သာ ရရှိပြီး ဖျက်ရာတွင် logical delete အပြင် data ကို physically ဖျက်ရန် လိုအပ်ပါတယ်။",
+    "children": []
+  },
+  "7.1.3": {
+    "title": "1-3 Stack and Queue",
+    "text": "",
+    "children": [
+      "7.1.3.1",
+      "7.1.3.2"
+    ]
+  },
+  "7.1.3.1": {
+    "title": "1-3-1 Stack",
+    "text": "<strong>LIFO Structure &amp; Operations</strong><br><strong>Stack</strong> သည် နောက်ဆုံးသိမ်းဆည်းလိုက်သော data ကို အရင်ဆုံး ထုတ်ယူသည့် <strong>LIFO (Last-In First-Out)</strong> data structure ဖြစ်ပါတယ်။ Data ထည့်သွင်းခြင်းနှင့် ထုတ်ယူခြင်းကို တစ်ဖက်တည်းမှ လုပ်ဆောင်ပြီး သိမ်းဆည်းခြင်းကို <strong>PUSH</strong>၊ ထုတ်ယူခြင်းကို <strong>POP</strong> ဟု ခေါ်ပါတယ်။<br><br><strong>Stack Pointer (SP) &amp; Usage</strong><br>Stack ကို တည်ဆောက်ရာတွင် လက်ရှိ အပေါ်ဆုံး element ၏ နေရာ (array index) ကို ညွှန်ပြသည့် <strong>SP (Stack Pointer)</strong> ကို အသုံးပြုပါတယ်။ Data ထည့်သွင်း (PUSH) သည့်အခါ <strong>SP</strong> တန်ဖိုးကို အရင်ပြောင်းလဲ (ယေဘုယျအားဖြင့် +1) ပြီးမှ ထိုနေရာတွင် သိမ်းဆည်းကာ၊ ထုတ်ယူ (POP) သည့်အခါ <strong>SP</strong> နေရာမှ data ကို ထုတ်ယူပြီးမှ <strong>SP</strong> တန်ဖိုးကို ပြောင်းလဲ (-1) ပါတယ်။ Function call သို့မဟုတ် recursive call များအတွင်း return address နှင့် processing data များကို ယာယီသိမ်းဆည်းရန် သင့်လျော်ပြီး OS နှင့် application program များက main memory တွင် stack space ရယူအသုံးပြုကြပါတယ်။",
+    "children": []
+  },
+  "7.1.3.2": {
+    "title": "1-3-2 Queue",
+    "text": "<strong>FIFO Structure &amp; Operations</strong><br><strong>Queue</strong> သည် အရင်ဆုံးသိမ်းဆည်းလိုက်သော data ကို အရင်ဆုံး ထုတ်ယူသည့် <strong>FIFO (First-In First-Out)</strong> data structure ဖြစ်ပါတယ်။ Data အဝင်နှင့် အထွက် မတူညီသော ပြွန်တစ်ခု (သို့မဟုတ် တန်းစီစောင့်ဆိုင်းခြင်း <strong>waiting line</strong>) ကဲ့သို့ စိတ်ကူးနိုင်ပြီး၊ queue ထဲသို့ data ထည့်သွင်းခြင်းကို <strong>enqueue (enq)</strong>၊ ထုတ်ယူခြင်းကို <strong>dequeue (deq)</strong> ဟု ခေါ်ပါတယ်။<br><br><strong>Pointers (HP, TP) &amp; Circular Array</strong><br>Queue ကို တည်ဆောက်ရာတွင် ပထမဆုံး element ကို ညွှန်ပြသည့် <strong>HP (Head Pointer)</strong> နှင့် နောက်ဆုံး element ကို ညွှန်ပြသည့် <strong>TP (Tail Pointer)</strong> တို့ကို အသုံးပြုပါတယ်။ Data ထည့်သွင်း (enq) သည့်အခါ <strong>TP</strong> တန်ဖိုးကို အရင်တိုး (+1) ပြီးမှ ထိုနေရာတွင် သိမ်းဆည်းကာ၊ ထုတ်ယူ (deq) သည့်အခါ <strong>HP</strong> နေရာမှ data ကို ထုတ်ယူပြီးမှ <strong>HP</strong> တန်ဖိုးကို တိုး (+1) ပါတယ်။ Array ဖြင့် ကိုယ်စားပြုရာတွင် pointer တန်ဖိုးများသည် array element အရေအတွက်ထက် ကျော်လွန်သွားပါက <strong>1</strong> သို့ ပြန်လည်သတ်မှတ်သည့် circular use နည်းလမ်းဖြင့် အကန့်အသတ်ရှိသော array အရွယ်အစားအတွင်း queue ကို တည်ဆောက်နိုင်ပါတယ်။",
+    "children": []
+  },
+  "7.1.4": {
+    "title": "1-4 Tree Structure",
+    "text": "<strong>Components &amp; Array Representation</strong><br>Parent တစ်ခုအောက်တွင် child အများအပြားရှိသော hierarchical structure ဖြစ်ပြီး <strong>node</strong>၊ <strong>root</strong> (တစ်ခုတည်း)၊ <strong>leaf</strong>၊ <strong>branch</strong> နှင့် <strong>level</strong> တို့ ပါဝင်ပါတယ်။ Array ဖြင့် တည်ဆောက်ရာတွင် <strong>parent PT</strong> သို့မဟုတ် <strong>binary tree</strong> (<strong>n-ary tree</strong> အပါအဝင်) အတွက် <strong>left PT</strong> နှင့် <strong>right PT</strong> တို့ကို အသုံးပြုပါတယ်။<br><br><strong>Complete Binary Tree &amp; Traversal</strong><br>နောက်ဆုံး level ၏ leaf များ ဘယ်ဘက်ညီပြီး depth ခြားနားချက် 1 ထက်မပိုလျှင် <strong>complete binary tree</strong> ဖြစ်ပါတယ်။ Node တန်ဖိုးများကို ထုတ်ယူရန် <strong>breadth-first search</strong> နှင့် <strong>depth-first search</strong> (<strong>pre-order</strong>၊ <strong>in-order</strong>၊ <strong>post-order</strong>) တို့ကို အသုံးပြုပါတယ်။",
+    "children": [
+      "7.1.4.1",
+      "7.1.4.2"
+    ]
+  },
+  "7.1.4.1": {
+    "title": "1-4-1 Practical Use of Binary Tree",
+    "text": "<strong>Expression Notation, Search Tree &amp; Heap</strong><br>Operator ကို node ထားသည့် binary tree ဖြင့် <strong>pre-order</strong> (Polish) နှင့် <strong>post-order</strong> (reverse Polish) notation များ ရရှိနိုင်ပြီး <strong>binary search tree</strong> သည် <em>left &lt; node &lt; right</em> စည်းမျဉ်းဖြင့် ရှာဖွေမှုကို လွယ်ကူစေပါတယ်။ <strong>Heap</strong> သည် parent-child အကြား magnitude စည်းမျဉ်းရှိသော complete binary tree ဖြစ်ပြီး root မှ အစဉ်လိုက် ထုတ်ယူသည့် <strong>heap sort</strong> ကို ပြုလုပ်နိုင်ပါတယ်။",
+    "children": []
+  },
+  "7.1.4.2": {
+    "title": "1-4-2 Balanced Tree",
+    "text": "<strong>AVL Tree &amp; B Tree</strong><br>Data ထည့်သွင်း/ဖျက်ဆီးခြင်းကြောင့် access efficiency မကျဆင်းစေရန် ပြန်လည်ညှိနှိုင်းထားသော tree ဖြစ်ပြီး ဘယ်/ညာ leaf depth ခြားနားချက် 0 သို့မဟုတ် 1 သာရှိသော <strong>AVL tree</strong> နှင့် n-ary သို့ တိုးချဲ့ထားသော <strong>B tree</strong> တို့ ပါဝင်ပါတယ်။ <strong>B tree</strong> တွင် leaf များ တူညီသော level တွင်ရှိပြီး root မှလွဲ၍ element အရေအတွက် n မှ 2n အတွင်း၊ child အရေအတွက်မှာ element + 1 ဖြစ်ကာ element များကို စီစဉ်ထားပါတယ်။",
+    "children": []
+  },
+  "7.2": {
+    "title": "2 Basic Algorithm",
+    "text": "",
+    "children": [
+      "7.2.1",
+      "7.2.2",
+      "7.2.3",
+      "7.2.4",
+      "7.2.5"
+    ]
+  },
+  "7.2.1": {
+    "title": "2-1 Flowchart",
+    "text": "",
+    "children": [
+      "7.2.1.1",
+      "7.2.1.2"
+    ]
+  },
+  "7.2.1.1": {
+    "title": "2-1-1 Main Symbols",
+    "text": "<strong>Core Flowchart Symbols</strong><br>Algorithm ၏ လုပ်ဆောင်ချက်အစီအစဉ်ကို မျက်မြင်လွယ်ကူစွာ ဖော်ပြရန် <strong>process</strong> (substitution၊ calculation)၊ <strong>terminal</strong> (စတင်/အဆုံးသတ်)၊ <strong>decision</strong> (အခြေအနေအလိုက် ခွဲခြားခြင်း) နှင့် <strong>flowline</strong> (execution order) တို့ကို အသုံးပြုပါတယ်။<br><br><strong>Loop, Sub-process &amp; I/O Symbols</strong><br>ထပ်ခါတလဲလဲ လုပ်ဆောင်မှုအတွက် <strong>loop limit</strong> (variable name: initial value, increment, final value)၊ ကြိုတင်သတ်မှတ်ထားသော flowchart ကို ခေါ်ယူသည့် <strong>predefined process</strong> နှင့် data ထည့်သွင်း/ထုတ်ယူခြင်းအတွက် <strong>input/output</strong> symbol တို့ ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "7.2.1.2": {
+    "title": "2-1-2 Three Basic Structures",
+    "text": "<strong>Sequence &amp; Selection</strong><br>Structured programming တွင် entry/exit တစ်ခုစီရှိ program များကို <strong>sequence</strong> (အပေါ်မှအောက် အစဉ်လိုက်) နှင့် <strong>selection/decision</strong> (<strong>IF-THEN-ELSE</strong> နှစ်လမ်းခွဲ၊ <strong>CASE</strong> ရွေးချယ်မှု—parallel မဟုတ်) တို့ဖြင့် တည်ဆောက်ပါတယ်။<br><br><strong>Iteration &amp; Nesting</strong><br><strong>Iteration</strong> တွင် pre-test (<strong>DO-WHILE</strong>၊ 0 ကြိမ်ဖြစ်နိုင်) နှင့် post-test (<strong>REPEAT-UNTIL</strong>၊ အနည်းဆုံး 1 ကြိမ်) ပါဝင်ပြီး continuing/terminating condition များ သုံးကာ <strong>selection</strong> အတွင်း <strong>selection</strong> ထပ်ထည့်ခြင်းကို တတ်နိုင်သမျှ ရှောင်ရှားသင့်ပါတယ်။",
+    "children": []
+  },
+  "7.2.2": {
+    "title": "2-2 Data Search Process",
+    "text": "",
+    "children": [
+      "7.2.2.1",
+      "7.2.2.2",
+      "7.2.2.3",
+      "7.2.2.4"
+    ]
+  },
+  "7.2.2.1": {
+    "title": "2-2-1 Linear Search",
+    "text": "<strong>Array Search &amp; Sentinel Method</strong><br><strong>Linear (sequential) search</strong> သည် array T(1) မှ T(N) အထိ အစဉ်လိုက် နှိုင်းယှဉ်ရှာဖွေပြီး မတွေ့ပါက -1 ပြန်ပေးကာ exit တစ်ခုတည်းရှိ basic structure ဖြင့်လည်း ရေးသားနိုင်ပါတယ်။ <strong>Sentinel (sentry) method</strong> တွင် T(N+1) ၌ target X ကို ကြိုတင်ထည့်သွင်းထားသဖြင့် loop အတွင်း condition နှိုင်းယှဉ်မှု လျော့နည်းစေပါတယ်။<br><br><strong>List Search</strong><br><strong>List</strong> ပေါ်တွင် ရှာဖွေရာ၌ <strong>HEAD</strong> မှ စတင်၍ <strong>PT</strong> pointer များဖြင့် အစဉ်လိုက် ခြေရာခံပြီး ကိုက်ညီသော index (သို့မဟုတ် မတွေ့ပါက -1) ကို ပြန်ပေးပါတယ်။",
+    "children": []
+  },
+  "7.2.2.2": {
+    "title": "2-2-2 Binary Search",
+    "text": "<strong>Range Narrowing &amp; Flag Control</strong><br><strong>Binary search</strong> သည် ascending/descending အစီအစဉ်ရှိ data များအတွက်သာ သုံးနိုင်ပြီး အလယ် index <em>M = (L + H) ÷ 2</em> (ဒဿမနောက်ပိုင်း ဖြတ်တောက်) ကို နှိုင်းယှဉ်ကာ <strong>L</strong> နှင့် <strong>H</strong> အပိုင်းအခြားကို ကျဉ်းစေပါတယ်။ <strong>FLG</strong> (0: မတွေ့၊ 1: တွေ့) ဖြင့် အခြေအနေ စစ်ဆေးပြီး <em>L &gt; H</em> ဖြစ်ပါက -1 ပြန်ပေးပါတယ်။<br><br><strong>Binary Search Tree Search</strong><br><strong>Binary search tree</strong> တွင် <em>left subtree &lt; node &lt; right subtree</em> စည်းမျဉ်းအရ root မှ စတင်၍ target နှင့် နှိုင်းယှဉ်ကာ ဘယ်/ညာ child node သို့ ဆက်လက် ရှာဖွေနိုင်ပါတယ်။",
+    "children": []
+  },
+  "7.2.2.3": {
+    "title": "2-2-3 Hash Search Algorithm",
+    "text": "<strong>Hash Function &amp; Direct Lookup</strong><br><strong>Hash search</strong> သည် <strong>hash table</strong> ကို အသုံးပြုပြီး target value မှ <strong>hash function</strong> (ဥပမာ <em>K ÷ N + 1</em>) ဖြင့် storage location (index) ကို တွက်ချက်သတ်မှတ်သဖြင့် အခြေခံအားဖြင့် တစ်ကြိမ်တည်းဖြင့် data ကို ရှာဖွေနိုင်ပါတယ်။<br><br><strong>Synonym Handling (Chain Method)</strong><br>အဓိကအချက်မှာ <strong>synonym</strong> ဖြစ်ပေါ်ချိန် ဖြေရှင်းခြင်းဖြစ်ပြီး <strong>chain method</strong> တွင် <strong>synonym area</strong> သီးသန့်ထားရှိကာ key မကိုက်ညီပါက <strong>PT</strong> pointer များဖြင့် (0 မဟုတ်သမျှ) ဆက်လက်ခြေရာခံ ရှာဖွေပါတယ်။ ကိုက်ညီပါက data <strong>D(I)</strong> ကို ပြန်ပေးပြီး မတွေ့ပါက (<em>I = 0</em>) Not Found! ကို ပြန်ပေးပါတယ်။",
+    "children": []
+  },
+  "7.2.2.4": {
+    "title": "2-2-4 Computational Complexity",
+    "text": "<strong>Time, Space Complexity &amp; Big O Notation</strong><br>Algorithm များကို အကဲဖြတ်ရန် <strong>time complexity</strong> (data ပမာဏအလိုက် processing time တိုးနှုန်း) နှင့် <strong>space complexity</strong> (memory သုံးစွဲမှု တိုးနှုန်း) တို့ကို သုံးပြီး အများဆုံး ကန့်သတ်ချက်ကို <strong>big O notation</strong> (ဥပမာ <em>O(N)</em>၊ <em>O(N²)</em>) ဖြင့် ဖော်ပြပါတယ်။<br><br><strong>Search Algorithm Comparisons</strong><br>ပျမ်းမျှ နှိုင်းယှဉ်မှုအကြိမ်အရေအတွက်အရ <strong>linear search</strong> သည် <em>N ÷ 2</em> (<strong>O(N)</strong>)၊ <strong>binary search</strong> သည် <em>[log₂N]</em> (<strong>O(log₂N)</strong>) နှင့် <strong>hash search</strong> သည် (synonym နည်းပါးပါက) <em>1</em> ကြိမ် (<strong>O(1)</strong>) ဖြစ်ပါတယ်။ <strong>Big O</strong> သည် အကြမ်းဖျင်း လမ်းညွှန်သာဖြစ်ပြီး ရှာမတွေ့သည့် အခြေအနေ (maximum comparisons) နှင့် data စီစဉ်ထားမှုပေါ် မူတည်၍ လက်တွေ့အချိန် ကွာခြားနိုင်ပါတယ်။",
+    "children": []
+  },
+  "7.2.3": {
+    "title": "2-3 Data Sorting Process",
+    "text": "<strong>Internal vs. External Sorting</strong><br><strong>Sorting</strong> သည် data များကို ascending သို့မဟုတ် descending အစီအစဉ်ဖြင့် ပြန်လည်စီစဉ်ခြင်းဖြစ်ပြီး main memory တွင် လုပ်ဆောင်သည့် <strong>internal sorting</strong> (selection၊ bubble၊ insertion၊ quick၊ heap၊ shaker၊ shell sort) နှင့် auxiliary storage တွင် လုပ်ဆောင်သည့် <strong>external sorting</strong> (merge sort) ဟူ၍ နှစ်မျိုး ခွဲခြားထားပါတယ်။",
+    "children": [
+      "7.2.3.1",
+      "7.2.3.2",
+      "7.2.3.3",
+      "7.2.3.4"
+    ]
+  },
+  "7.2.3.1": {
+    "title": "2-3-1 Selection Sort",
+    "text": "<strong>Core Procedure &amp; Exchange Methods</strong><br><strong>Selection sort</strong> သည် ပထမဆုံး element မှစ၍ ကျန်ရှိသော element များအနက် အနည်းဆုံးတန်ဖိုးကို ရွေးချယ်ကာ အစဉ်လိုက် နေရာချထားသည့် algorithm ဖြစ်ပါတယ်။ <strong>S(I)</strong> ကို <em>S(I+1)</em> မှ <em>S(N)</em> အထိ နှိုင်းယှဉ်ရာတွင် နှိုင်းယှဉ်တိုင်း နေရာလဲလှယ်သည့် နည်းလမ်းနှင့် နှိုင်းယှဉ်မှု ပြီးဆုံးမှသာ (index <strong>M</strong> ကို သိမ်းဆည်းပြီး) တစ်ကြိမ်တည်း လဲလှယ်သည့် နည်းလမ်းဟူ၍ နှစ်မျိုး ရှိပါတယ်။<br><br><strong>Heap Sort (Improved Selection Sort)</strong><br><strong>Heap sort</strong> သည် selection sort ကို အဆင့်မြှင့်ထားသော နည်းလမ်းဖြစ်ပြီး data များကို <strong>heap</strong> ပုံစံဖြင့် ကိုယ်စားပြုကာ root တန်ဖိုးကို အစဉ်လိုက် ထုတ်ယူပါတယ်။ Array representation တွင် root ကို 1st position ၌ ထားရှိပြီး I-th element ၏ ဘယ် child node ကို <em>2 × I</em> နှင့် ညာ child node ကို <em>2 × I + 1</em> နေရာများတွင် ထားကာ parent-child နှိုင်းယှဉ်လဲလှယ်မှုဖြင့် heap ကို ပြန်လည်စီစဉ်ပါတယ်။",
+    "children": []
+  },
+  "7.2.3.2": {
+    "title": "2-3-2 Bubble Sort",
+    "text": "<strong>Adjacent Comparison &amp; Termination Control</strong><br><strong>Bubble sort</strong> သည် ကပ်လျက် element များကို အစဉ်လိုက် နှိုင်းယှဉ်ပြီး အကြီးအငယ် အစီအစဉ်ပြောင်းပြန်ဖြစ်နေပါက နေရာလဲလှယ်ပေးသည့် algorithm ဖြစ်ကာ အကြီးဆုံး (သို့မဟုတ် အငယ်ဆုံး) တန်ဖိုးကို နောက်ဘက်သို့ ရွေ့လျားစေပါတယ်။ Pass တစ်ခုစီတိုင်းတွင် နောက်ဆုံး element များ အစဉ်လိုက် အတည်ဖြစ်သွားသဖြင့် <strong>N</strong> ကို 1 စီ လျှော့ချသည့် နည်းလမ်းနှင့် pass တစ်ခုအတွင်း လဲလှယ်မှု လုံးဝမရှိပါက (<strong>FLG</strong> 0: မူလ၊ 1: လဲလှယ်မှုရှိ) စီခြင်းပြီးဆုံးကြောင်း သတ်မှတ်ရပ်တန့်သည့် နည်းလမ်းတို့ကို သုံးနိုင်ပါတယ်။<br><br><strong>Shaker Sort (Improved Bubble Sort)</strong><br><strong>Shaker sort</strong> သည် bubble sort ကို အဆင့်မြှင့်ထားသော နည်းလမ်းဖြစ်ပြီး ကပ်လျက် element များကို ငယ်ရာမှ ကြီးရာသို့ နှိုင်းယှဉ်လဲလှယ်ပြီးနောက် ကြီးရာမှ ငယ်ရာသို့ အပြန်အလှန် လှည့်ပတ်နှိုင်းယှဉ်လဲလှယ်ပါတယ်။ သို့သော် processing efficiency မှာ သိသာစွာ တိုးတက်မှု မရှိပါ။",
+    "children": []
+  },
+  "7.2.3.3": {
+    "title": "2-3-3 Insertion Sort",
+    "text": "<strong>Core Procedure &amp; Insertion Logic</strong><br><strong>Insertion sort</strong> သည် data များကို စီပြီးသားအပိုင်း (sorted part) နှင့် မစီရသေးသောအပိုင်း (elements before sorting) ဟူ၍ ခွဲခြားပြီး စီပြီးသားအပိုင်း၏ အစီအစဉ်မပျက်စေဘဲ data အသစ်ကို သင့်လျော်ရာနေရာတွင် ထည့်သွင်းသည့် algorithm ဖြစ်ပါတယ်။ 1st element ကို စီပြီးသားဟု ယူဆကာ မစီရသေးသော ပထမဆုံး element (variable <strong>J</strong>) ကို စီပြီးသားအပိုင်း၏ နောက်ဆုံး element (<em>I = J - 1</em>) မှစ၍ နှိုင်းယှဉ်ပြီး ၎င်းထက်ငယ်သောတန်ဖိုး တွေ့ရှိချိန် သို့မဟုတ် ပထမဆုံး element သို့ ရောက်ရှိချိန် (<em>I &lt; 1</em> သို့မဟုတ် <em>S(I) &le; S(I+1)</em>) အထိ နေရာလဲလှယ် ထည့်သွင်းပါတယ်။<br><br><strong>Shell Sort (Improved Insertion Sort)</strong><br><strong>Shell sort</strong> သည် insertion sort ကို အဆင့်မြှင့်ထားသော နည်းလမ်းဖြစ်ပြီး data များကို သတ်မှတ်ထားသော အကွာအဝေး (<strong>gap</strong>) အလိုက် ထုတ်ယူကာ insertion sort ဖြင့် စီပါတယ်။ Gap အရွယ်အစားကို တဖြည်းဖြည်း လျှော့ချ၍ gap 1 ဖြစ်သည်အထိ ထပ်ခါတလဲလဲ ပြုလုပ်ခြင်းဖြစ်ပြီး data ရွေ့လျားမှု ကြီးမားစွာ မလိုအပ်သဖြင့် အလွန်ထိရောက်သော sorting နည်းလမ်း ဖြစ်ပါတယ်။",
+    "children": []
+  },
+  "7.2.3.4": {
+    "title": "2-3-4 Quick Sort",
+    "text": "<strong>Recursive Partitioning Procedure</strong><br><strong>Quick sort</strong> သည် မြန်နှုန်းမြင့် sorting algorithm ဖြစ်ပြီး target data group မှ reference value (<strong>BASE</strong>) တစ်ခုကို ရွေးချယ်ကာ ၎င်းထက်ငယ်သောတန်ဖိုးများ အုပ်စုနှင့် ကြီးသောတန်ဖိုးများ အုပ်စုဟူ၍ နှစ်ပိုင်းခွဲခြားပါတယ်။ ထို့နောက် အုပ်စုတစ်ခုစီတွင် element အရေအတွက် 1 ခုသာ ကျန်ရှိသည်အထိ reference value အသစ်ရွေးချယ်ခွဲခြားသည့် လုပ်ငန်းစဉ်ကို <strong>QSORT(L, R)</strong> ဖြင့် recursive ခေါ်ဆို လုပ်ဆောင်ပါတယ်။ Split process တွင် <strong>WL</strong> (ဘယ်) နှင့် <strong>WR</strong> (ညာ) index များကို အလယ်သို့ ရွှေ့ကာ နှိုင်းယှဉ်လဲလှယ်ခြင်းဖြင့် အုပ်စုခွဲပါတယ်။<br><br><strong>Merge Sort</strong><br><strong>Merge sort</strong> သည် အစီအစဉ်မပျက်စေဘဲ စီပြီးသား data နှစ်ခုကို တစ်ခုတည်းအဖြစ် ပေါင်းစည်းသည့် (<strong>merge</strong>) sorting algorithm ဖြစ်ပါတယ်။ Data များကို အပိုင်းခွဲခြင်း (splitting) နှင့် ပြန်လည်ပေါင်းစည်းခြင်း (merging) လုပ်ငန်းစဉ်များကို recursive နည်းလမ်းဖြင့် ထပ်ခါတလဲလဲ လုပ်ဆောင်ပါတယ်။",
+    "children": []
+  },
+  "7.2.4": {
+    "title": "2-4 Other Algorithms",
+    "text": "",
+    "children": [
+      "7.2.4.1",
+      "7.2.4.2",
+      "7.2.4.3",
+      "7.2.4.4"
+    ]
+  },
+  "7.2.4.1": {
+    "title": "2-4-1 Character String Processing",
+    "text": "<strong>String Pattern Matching</strong><br><strong>Character string processing</strong> သည် character များကို array ၏ element များအဖြစ် အသုံးပြုသည့် algorithm ဖြစ်ပြီး အဓိကအားဖြင့် array အတွင်းမှ target string ကို ရှာဖွေသည့် <strong>string pattern matching</strong> ဖြစ်ပါတယ်။ အရိုးရှင်းဆုံးနည်းလမ်းမှာ target string နှင့် အရေအတွက်တူသော substring ကို ပထမဆုံးနေရာမှ စတင်နှိုင်းယှဉ်ပြီး မကိုက်ညီပါက တစ်လုံးစီ ရှေ့သို့ရွှေ့၍ ဆက်လက်နှိုင်းယှဉ်ခြင်းဖြစ်သော်လည်း efficiency သိပ်မကောင်းပါ။<br><br><strong>Boyer-Moore Method &amp; Compression</strong><br>ပိုမိုထိရောက်သော <strong>Boyer-Moore method</strong> တွင် substring ၏ နောက်ဆုံး character သည် target string ထဲတွင် မပါဝင်ပါက target string ၏ character အရေအတွက်အတိုင်း ခုန်ကျော်ရွှေ့လိုက်ပြီး၊ ပါဝင်နေပါက သက်ဆိုင်ရာ character ချင်း တိုက်ဆိုင်မိစေရန် starting position ကို ချိန်ညှိရွှေ့၍ နှိုင်းယှဉ်ပါတယ်။ Pattern matching အပြင် <strong>run length method</strong> ကဲ့သို့သော string compression/decompression algorithm များလည်း ပါဝင်ပါတယ်။",
+    "children": []
+  },
+  "7.2.4.2": {
+    "title": "2-4-2 Graph Processing",
+    "text": "<strong>Graph Types &amp; Adjacency Matrix</strong><br><strong>Graph processing</strong> သည် <strong>node</strong> နှင့် <strong>branch (edge)</strong> များဖြင့် ဖွဲ့စည်းထားသော graph ကို အသုံးပြုသည့် algorithm ဖြစ်ပြီး branch တွင် ဦးတည်ရာပါသော <strong>directed graph</strong> (ဥပမာ state transition diagram) နှင့် ဦးတည်ရာမပါသော <strong>undirected graph</strong> (ဥပမာ tree structure၊ network diagram) ဟူ၍ နှစ်မျိုး ရှိပါတယ်။ Algorithm များတွင် node များ၏ ချိတ်ဆက်မှုနှင့် cost (ဥပမာ အကွာအဝေး၊ မချိတ်ဆက်ပါက 0) ကို <strong>adjacency matrix</strong> (array) ဖြင့် အများဆုံး ကိုယ်စားပြုပါတယ်။<br><br><strong>Route Searching &amp; Dijkstra Method</strong><br>Origin node မှ target node သို့ လမ်းကြောင်းရှာဖွေရာတွင် လမ်းကြောင်းတစ်ခုကို အဆုံးထိလိုက်ရှာပြီး အဖြေမဟုတ်ပါက နောက်ပြန်ဆုတ်ရှာသည့် <strong>depth-first search (backtracking)</strong> နှင့် အလွှာလိုက် ရှာဖွေသည့် <strong>breadth-first search</strong> တို့ကို သုံးသော်လည်း အတိုဆုံးလမ်းကြောင်း အမြဲမရရှိနိုင်ပါ။ ထို့ကြောင့် အနည်းဆုံး cost ရှိသော node များကို အစဉ်လိုက် အတည်ပြုသွားခြင်းဖြင့် အတိုဆုံးလမ်းကြောင်း (shortest path) ကို ရှာဖွေသည့် <strong>Dijkstra method</strong> ကို အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "7.2.4.3": {
+    "title": "2-4-3 Numerical Processing",
+    "text": "<strong>Newton's Method</strong><br><strong>Numerical processing</strong> သည် ဂဏန်းသင်္ချာတွက်ချက်မှုဖြင့် အနီးစပ်ဆုံးအဖြေ (approximate solution) ကို ရှာဖွေသည့် algorithm ဖြစ်ပါတယ်။ <strong>Newton's method</strong> တွင် <em>n</em>-order equation ၏ အနီးစပ်ဆုံးအဖြေ <em>x₁</em> မှ စတင်၍ <em>y = f(x)</em> မျဉ်းကွေးပေါ်ရှိ အမှတ် <em>p₁(x₁, y₁)</em> ၏ <strong>tangent</strong> (ထိမျဉ်း) နှင့် x-axis ဖြတ်မှတ်ကို <em>x₂</em> အဖြစ် သတ်မှတ်ကာ <em>x₃, x₄, ...</em> စသည်ဖြင့် <em>xₙ</em> နှင့် <em>xₙ₊₁</em> ခြားနားချက် အလွန်သေးငယ်သွားသည်အထိ ထပ်ခါတလဲလဲ ရှာဖွေပါတယ်။ Function <em>f(x)</em> သည် differentiable ဖြစ်ရန် လိုအပ်ပြီး initial value ရွေးချယ်မှုပေါ် မူတည်၍ အဖြေ converge မဖြစ်နိုင်သည့် အခြေအနေလည်း ရှိနိုင်ပါတယ်။<br><br><strong>Trapezoidal Rule &amp; Simpson's Method</strong><br>မျဉ်းကွေးနှင့် x-axis ကြားရှိ ဧရိယာကို အနီးစပ်ဆုံး တွက်ချက်ရာတွင် <strong>trapezoidal rule</strong> သည် ဧရိယာကို trapezoid <em>n</em> ပိုင်းခွဲ၍ မျဉ်းဖြောင့်ဖြင့် ချိတ်ဆက်တွက်ချက်သဖြင့် error များပြီး၊ အပိုင်းအရေအတွက် တိုးလိုက်ပါက algorithm ရှုပ်ထွေးကာ တွက်ချက်မှုပမာဏ မြင့်တက်လာပါတယ်။ ထို့ကြောင့် <strong>Simpson's method</strong> တွင် ဧရိယာကို အပိုင်းအရေအတွက် စုံဂဏန်း (<em>2n</em> equal parts) ခွဲ၍ အမှတ် 3 ခု (<em>p₀, p₁, p₂</em>) ကို ဖြတ်သန်းသော <strong>parabola</strong> ဖြင့် ချိတ်ဆက်ခန့်မှန်းကာ <em>S₁ = (y₀ + 4y₁ + y₂) × h / 3</em> ပုံသေနည်းဖြင့် ပိုမိုတိကျစွာ တွက်ချက်ပါတယ်။",
+    "children": []
+  },
+  "7.2.4.4": {
+    "title": "2-4-4 File Processing",
+    "text": "<strong>Basic File Processing &amp; Sorting/Merging</strong><br><strong>File processing</strong> သည် record များ သိမ်းဆည်းထားသော file များကို အသုံးပြုသည့် algorithm ဖြစ်ပြီး input file မှ record များ မကျန်တော့သည်အထိ <em>reading → processing (calculation/editing) → writing to output file</em> လုပ်ငန်းစဉ်ကို ထပ်ခါတလဲလဲ လုပ်ဆောင်ပါတယ်။ <strong>Sorting/merging process</strong> သည် file အတွင်းရှိ record များကို စီခြင်းနှင့် စီပြီးသား file နှစ်ခုကို အစီအစဉ်မပျက်စေဘဲ file တစ်ခုတည်းအဖြစ် ပေါင်းစည်းခြင်းဖြစ်ပြီး array အတွင်း internal processing ဖြင့်လည်းကောင်း၊ service program သို့မဟုတ် programming language ၏ <strong>SORT/MERGE</strong> instruction များဖြင့်လည်းကောင်း လုပ်ဆောင်နိုင်ပါတယ်။<br><br><strong>Control Break Process</strong><br>File ၏ record များကို key item ဖြင့် စီထားသည့်အခါ <strong>control break process</strong> သည် key item ၏ တန်ဖိုး မပြောင်းလဲမချင်း record များကို အုပ်စုတစ်ခုတည်းအဖြစ် ကိုင်တွယ်ဆောင်ရွက်ပြီး အုပ်စုတစ်ခုစီ၏ စုစုပေါင်းကို တွက်ချက်သည့် <strong>group total process</strong> တွင် အသုံးပြုပါတယ်။",
+    "children": []
+  },
+  "7.2.5": {
+    "title": "2-5 Algorithm Design",
+    "text": "<strong>Problem Analysis &amp; Decision Table</strong><br><strong>Algorithm design</strong> သည် ပြဿနာခွဲခြမ်းစိတ်ဖြာမှု (problem analysis) ပြုလုပ်ပြီး algorithm တည်ဆောက်ခြင်း ဖြစ်ပါတယ်။ Problem analysis တွင် input/output data အမျိုးအစားနှင့် data structure၊ data item များအကြား ဆက်နွယ်မှုတို့ကို သတ်မှတ်ပြီး ရှုပ်ထွေးသော အခြေအနေများကို <strong>decision table</strong> (condition နှင့် action များကို table ပုံစံဖြင့် အကျဉ်းချုပ်ဖော်ပြခြင်း) ဖြင့် စုစည်းပါတယ်။<br><br><strong>Divide-and-Conquer &amp; Recursion</strong><br>ပြဿနာကြီးမားရှုပ်ထွေးပါက သေးငယ်သော ပြဿနာများအဖြစ် ခွဲခြားဖြေရှင်းသည့် <strong>divide-and-conquer approach</strong> ကို အသုံးပြုပြီး အများအားဖြင့် <strong>recursive</strong> algorithm (ဥပမာ quick sort၊ factorial တွက်ချက်မှု <em>Factorial(N)</em> တွင် <em>N &gt; 1</em> ၌ <em>Factorial(N-1) × N</em> ခေါ်ဆိုခြင်း) ဖြစ်လာပါတယ်။",
+    "children": []
+  }
+}
