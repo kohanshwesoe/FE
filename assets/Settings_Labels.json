@@ -154,11 +154,11 @@
     "openError": "Could not open {platform}."
   },
   "faq": {
-"title": "အကူအညီနဲ့ မေးလေ့ရှိတဲ့ မေးခွန်းများ",
+"title": "မေးလေ့ရှိတဲ့ မေးခွန်းများ",
 "intro": "FE AM Study ကို အသုံးပြုရ လွယ်ကူစေဖို့ မေးလေ့ရှိတဲ့ မေးခွန်းတွေရဲ့ အဖြေတွေကို စုစည်းပေးထားပါတယ်။",
-"progressHeading": "စာဖတ်ခြင်းနဲ့ တိုးတက်မှု",
+"progressHeading": "Reading Progress",
 "practiceHeading": "Practice နဲ့ စာမေးပွဲများ",
-"insightsHeading": "Insights နဲ့ စာရင်းအင်း",
+"insightsHeading": "Insights",
 "appearanceHeading": "အပြင်အဆင်နဲ့ အသိပေးချက်များ",
 "backupHeading": "Backup နဲ့ အပ်ဒိတ်များ",
 
