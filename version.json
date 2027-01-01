@@ -1,0 +1,8 @@
+{
+  "version": "1.0.9",
+  "buildNumber": 10,
+  "downloadUrl": "https://github.com/kohanshwesoe/FE/releases/download/v1.0.9/app-release.apk",
+  "changelog": "What's new in this version.",
+  "mandatory": false,
+  "minBuildNumber": 1
+}
