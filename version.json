@@ -1,6 +1,6 @@
 {
-  "version": "1.0.9",
-  "buildNumber": 10,
+  "version": "1.1.0",
+  "buildNumber": 11,
   "downloadUrl": "https://github.com/kohanshwesoe/FE/releases/latest/download/app-release.apk",
   "changelog": "What's new in this version.",
   "mandatory": false,
