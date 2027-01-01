@@ -189,7 +189,7 @@
     },
     {
       "id": 5,
-      "question": "  Among the four tree traversal techniques—breadth-first, in-order, post-order, and pre-order—which of the following is the appropriate combination to ensure that the last two nodes visited are the same in the tree shown below, when the left child is explored first? The tree has root 18, children 5 and 20, with 3 as the left child of 5 and 22 as the right child of 20.",
+      "question": "  Among the four tree traversal techniques—breadth-first, in-order, post-order, and pre-order—which of the following is the appropriate combination to ensure that the last two nodes visited are the same in the tree shown below, when the left child is explored first?",
       "options": [
         {
           "id": "A",
@@ -215,7 +215,23 @@
       "answer": "D",
       "explanation": null,
       "image": "images/q005.png",
-      "content": []
+      "content": [
+        {
+          "type": "table",
+          "caption": "Traversal combinations",
+          "headers": [
+            "Option",
+            "First traversal",
+            "Second traversal"
+          ],
+          "rows": [
+            ["A", "Breadth-First", "Post-order"],
+            ["B", "Breadth-First", "Pre-order"],
+            ["C", "In-order", "Post-order"],
+            ["D", "In-order", "Pre-order"]
+          ]
+        }
+      ]
     },
     {
       "id": 6,
@@ -284,50 +300,17 @@
             "Value"
           ],
           "rows": [
-            [
-              "0",
-              "Empty"
-            ],
-            [
-              "1",
-              "Empty"
-            ],
-            [
-              "2",
-              "79"
-            ],
-            [
-              "3",
-              "14"
-            ],
-            [
-              "4",
-              "35"
-            ],
-            [
-              "5",
-              "92"
-            ],
-            [
-              "6",
-              "Empty"
-            ],
-            [
-              "7",
-              "Empty"
-            ],
-            [
-              "8",
-              "Empty"
-            ],
-            [
-              "9",
-              "Empty"
-            ],
-            [
-              "10",
-              "Empty"
-            ]
+            ["0", ""],
+            ["1", ""],
+            ["2", "79"],
+            ["3", "14"],
+            ["4", "35"],
+            ["5", "92"],
+            ["6", ""],
+            ["7", ""],
+            ["8", ""],
+            ["9", ""],
+            ["10", ""]
           ]
         }
       ]
@@ -536,7 +519,7 @@
     },
     {
       "id": 14,
-      "question": "  In a system with preemptive priority scheduling, where the smallest priority number is considered as the highest priority, there are four processes, P1, P2, P3, and P4. Their arrival times, CPU-burst times, and priorities are shown in the table below. Which of the following is the average waiting time (in ms) for the processes to be executed?\n\nProcess | Arrival time | CPU-burst time (ms) | Priority\nP1 | 0 | 8 | 2\nP2 | 2 | 1 | 1\nP3 | 4 | 2 | 3\nP4 | 6 | 3 | 4",
+      "question": "  In a system with preemptive priority scheduling, where the smallest priority number is considered as the highest priority, there are four processes, P1, P2, P3, and P4. Their arrival times, CPU-burst times, and priorities are shown in the table below. Which of the following is the average waiting time (in ms) for the processes to be executed?",
       "options": [
         {
           "id": "A",
@@ -573,30 +556,10 @@
             "Priority"
           ],
           "rows": [
-            [
-              "P1",
-              "0",
-              "8",
-              "2"
-            ],
-            [
-              "P2",
-              "2",
-              "1",
-              "1"
-            ],
-            [
-              "P3",
-              "4",
-              "2",
-              "3"
-            ],
-            [
-              "P4",
-              "6",
-              "3",
-              "4"
-            ]
+            ["P1", "0", "8", "2"],
+            ["P2", "2", "1", "1"],
+            ["P3", "4", "2", "3"],
+            ["P4", "6", "3", "4"]
           ]
         }
       ]
@@ -663,7 +626,7 @@
     },
     {
       "id": 17,
-      "question": "  When ordering data is entered in the format shown below, which of the following is the appropriate method for checking whether the order date is a business day that is the same as or prior to the entering date?\n\nOrdering data: Form number (Characters); Order date (Characters); Product code (Characters); Quantity (Number); Customer code (Characters).",
+      "question": "  When ordering data is entered in the format shown below, which of the following is the appropriate method for checking whether the order date is a business day that is the same as or prior to the entering date?",
       "options": [
         {
           "id": "A",
@@ -689,7 +652,22 @@
       "answer": "C",
       "explanation": null,
       "image": null,
-      "content": []
+      "content": [
+        {
+          "type": "table",
+          "caption": "Ordering data",
+          "headers": [
+            "Form number (Characters)",
+            "Order date (Characters)",
+            "Product code (Characters)",
+            "Quantity (Number)",
+            "Customer code (Characters)"
+          ],
+          "rows": []
+        }
+      ]
+  
+  
     },
     {
       "id": 18,
