@@ -55,5 +55,26 @@
     "message": "Are you sure you want to quit FE AM Study?",
     "cancel": "Cancel",
     "quit": "Quit"
+  },
+  "reminders": {
+    
+    "dailyTitle": "Time to study!",
+    "dailyBody": "A little practice today can make a big difference.",
+    "dailyExamDayTitle": "Today is exam day!",
+    "dailyExamDayBody": "Give it your best — you have prepared for this.",
+    "dailyExamTomorrowTitle": "Exam tomorrow!",
+    "dailyExamTomorrowBody": "One last review, then rest well.",
+    "dailyStreakRiskTitle": "Keep your streak alive!",
+    "dailyStreakRiskBody": "Your {count}-day streak is at risk. Study today to keep it going.",
+    "dailyRotating1Title": "Keep your goal in mind",
+    "dailyRotating1Body": "A little practice today makes tomorrow easier.",
+    "dailyRotating2Title": "Use your time well",
+    "dailyRotating2Body": "What you learn today will pay off later.",
+    "dailyRotating3Title": "Every step counts",
+    "dailyRotating3Body": "Small progress adds up to big results.",
+    "dailyRotating4Title": "Review your weak spots",
+    "dailyRotating4Body": "Take a few minutes to go over the sections you struggle with.",
+    "dailyRotating5Title": "Prepare for the exam",
+    "dailyRotating5Body": "Every question you practise today helps you on exam day."
   }
 }
