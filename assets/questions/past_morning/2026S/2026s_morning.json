@@ -94,35 +94,19 @@
       "content": []
     },
     {
-      "id": 4,
-      "question": "In regular expressions (regex), which of the following is the string that correctly matches the pattern ^\\d{2,4}-\\d+-\\d{3,4}$ ? Here, “\\d” represents a decimal digit 0-9, the “+” symbol indicates one or more repetitions, and the “$” symbol denotes the line’s end.",
-      "options": [
-        {
-          "id": "A",
-          "type": "text",
-          "text": "123-456-12"
-        },
-        {
-          "id": "B",
-          "type": "text",
-          "text": "1-234-5678"
-        },
-        {
-          "id": "C",
-          "type": "text",
-          "text": "123-456-7890"
-        },
-        {
-          "id": "D",
-          "type": "text",
-          "text": "12345-678-910"
-        }
-      ],
-      "answer": "C",
-      "explanation": null,
-      "image": null,
-      "content": []
-    },
+  "id": 4,
+  "question": "  In regular expressions (regex), which of the following is the string that correctly matches the pattern ^\\d{2,4}-\\d+-\\d{3,4}\\$ ? Here, “\\d” represents a decimal digit 0-9, the “+” symbol indicates one or more repetitions, and the “$” symbol denotes the line's end.",
+  "options": [
+    { "id": "A", "type": "text", "text": "1234-567-8901" },
+    { "id": "B", "type": "text", "text": "12-34-567" },
+    { "id": "C", "type": "text", "text": "123-4567-8901" },
+    { "id": "D", "type": "text", "text": "12345-6-7890" }
+  ],
+  "answer": "C",
+  "explanation": null,
+  "image": null,
+  "content": []
+},
     {
       "id": 5,
       "question": "Which of the following is the postfix notation for the expression a + ( b × c ) + ( d × e ) ?",
@@ -365,7 +349,7 @@
     },
     {
       "id": 13,
-      "question": "The operating status of a system is being continuously monitored. When a new task is applied to the system after several years of operation, which of the following is an appropriate sequence of work items in capacity planning? [Work items in capacity planning] (i) Evaluate the proposed system configuration, assess its appropriateness, and conduct a review if necessary. (ii) Consider a proposal for the necessary system configuration based on system characteristics, including factors such as the number of servers and whether parallel distributed processing can be performed. (iii) Understand the performance information of the hardware or environment inherent to the system based on the operating status of the system. (iv) Conduct a meeting with users to gather information about the new task, understand requirements such as the estimated number of processes, and determine the time required by the processes.",
+      "question": "The operating status of a system is being continuously monitored. When a new task is applied to the system after several years of operation, which of the following is an appropriate sequence of work items in capacity planning? \n\n[Work items in capacity planning] \n(i) Evaluate the proposed system configuration, assess its appropriateness, and conduct a review if necessary. \n(ii) Consider a proposal for the necessary system configuration based on system characteristics, including factors such as the number of servers and whether parallel distributed processing can be performed. \n(iii) Understand the performance information of the hardware or environment inherent to the system based on the operating status of the system. \n(iv) Conduct a meeting with users to gather information about the new task, understand requirements such as the estimated number of processes, and determine the time required by the processes.",
       "options": [
         {
           "id": "A",
@@ -542,7 +526,7 @@
     },
     {
       "id": 18,
-      "question": "For a given decimal data, the check digit is calculated using the method below and appended to the original data. When the given data is 7394, what is the result? Here, the weight is 1234 and the base number is 11. (1) For each digit of the data, calculate the product with the digit at the same digit position of the weight and sum these products. (2) Calculate the remainder after dividing the total sum by the base number. (3) Subtract the remainder from the base number and let the last digit of the result be the check digit.",
+      "question": "For a given decimal data, the check digit is calculated using the method below and appended to the original data. When the given data is 7394, what is the result? Here, the weight is 1234 and the base number is 11. \n\n(1) For each digit of the data, calculate the product with the digit at the same digit position of the weight and sum these products. \n(2) Calculate the remainder after dividing the total sum by the base number. \n(3) Subtract the remainder from the base number and let the last digit of the result be the check digit.",
       "options": [
         {
           "id": "A",
@@ -632,7 +616,7 @@
     },
     {
       "id": 21,
-      "question": "There is a relation schema A = (P, Q, R, S, T, Y) with functional dependencies below: P→Q; QR → S; T→R; S→P. Which of the following is the candidate keys of A?",
+      "question": "There is a relation schema A = (P, Q, R, S, T, Y) with functional dependencies below: \n\nP→Q; \nQR → S; \nT→R; \nS→P. \n\nWhich of the following is the candidate keys of A?",
       "options": [
         {
           "id": "A",
@@ -1022,7 +1006,7 @@
     },
     {
       "id": 34,
-      "question": "An SQL injection attack caused the SQL statement below to be executed. Which of the following does the SQL statement do? Here, the accounts table contains user account information in each row. SELECT * FROM accounts WHERE username='1' or '1'='1'; DROP TABLE accounts;",
+      "question": "An SQL injection attack caused the SQL statement below to be executed. Which of the following does the SQL statement do? Here, the accounts table contains user account information in each row. \n\nSELECT * FROM accounts WHERE username='1' or '1'='1'; DROP TABLE accounts;",
       "options": [
         {
           "id": "A",
@@ -1232,7 +1216,7 @@
     },
     {
       "id": 41,
-      "question": "In project management, which of the following is the subject group with Purpose 1 and Purpose 2? Purpose 1: To clarify the objectives, deliverables, requirements, and boundaries of the project. Purpose 2: To maximize positive impact and minimize negative impact to the project occurring as a result of the changes in project objectives and deliverables.",
+      "question": "In project management, which of the following is the subject group with Purpose 1 and Purpose 2? \n\nPurpose 1: To clarify the objectives, deliverables, requirements, and boundaries of the project. \nPurpose 2: To maximize positive impact and minimize negative impact to the project occurring as a result of the changes in project objectives and deliverables.",
       "options": [
         {
           "id": "A",
