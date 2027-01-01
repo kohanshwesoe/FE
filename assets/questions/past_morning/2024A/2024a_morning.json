@@ -62,7 +62,7 @@
     },
     {
       "id": 2,
-      "question": "  What is the value of the postfix expression below? Here, A, B, C, and D are operands whose values are 4, 3, 5, and 6, respectively. Symbols “+”, “−”, “×”, and “÷” are arithmetic operators for addition, subtraction, multiplication, and division, respectively. A B 2 × + D B ÷ C × −",
+      "question": "  What is the value of the postfix expression below? Here, A, B, C, and D are operands whose values are 4, 3, 5, and 6, respectively. Symbols “+”, “−”, “×”, and “÷” are arithmetic operators for addition, subtraction, multiplication, and division, respectively. \n\nA B 2 × + D B ÷ C × −",
       "options": [
         {
           "id": "A",
@@ -184,7 +184,7 @@
     },
     {
       "id": 6,
-      "question": "  The function f (n) is recursively defined in terms of the natural number n as below. Which of the following is the value of f (5)? f (n): if n≦1 then return 1 else return n + f (n−1)",
+      "question": "  The function f (n) is recursively defined in terms of the natural number n as below. Which of the following is the value of f (5)? \n\nf (n): if n≦1 then return 1 else return n + f (n−1)",
       "options": [
         {
           "id": "A",
@@ -244,7 +244,7 @@
     },
     {
       "id": 8,
-      "question": "  What is the approximate performance of a CPU in MIPS, when the instruction mix of the CPU is shown in the table below? Here, the CPU does not use a pipeline architecture. Instruction type Instruction execution Appearance ratio time in μs Register to register 0.3 30% operation Register to memory 0.6 50% operation Conditional branch 0.1 20% operation",
+      "question": "  What is the approximate performance of a CPU in MIPS, when the instruction mix of the CPU is shown in the table below? Here, the CPU does not use a pipeline architecture.",
       "options": [
         {
           "id": "A",
@@ -272,26 +272,32 @@
       "image": null,
       "content": [
         {
-          "type": "table",
-          "caption": "",
-          "headers": [
-            "Interrupt",
-            "Processing time (ms)",
-            "Interrupt priority"
-          ],
-          "rows": [
-            [
-              "A",
-              "0.5",
-              "High"
-            ],
-            [
-              "B",
-              "1.5",
-              "Low"
-            ]
-          ]
-        }
+  "type": "table",
+  "caption": "",
+  "headers": [
+    "Instruction type",
+    "Instruction execution time in μs",
+    "Appearance ratio"
+  ],
+  "rows": [
+    [
+      "Register to register operation",
+      "0.3",
+      "30%"
+    ],
+    [
+      "Register to memory operation",
+      "0.6",
+      "50%"
+    ],
+    [
+      "Conditional branch operation",
+      "0.1",
+      "20%"
+    ]
+  ]
+}
+
       ]
     },
     {
@@ -631,7 +637,7 @@
     
 {
   "id": 16,
-  "question": "A graphical symbol for the 2-to-1 MUX (multiplexer) and its truth table are shown in the figures below. The MUX has two data inputs (I0, I1), one select-line (S) and one output (Z). If the select line is S=0, then the output Z is switched to input I0, whereas if the select line is S=1, then the output Z is switched to input I1. Which of the following is a logic gate that is equivalent to the circuit implemented with the 2-to-1 MUX below?",
+  "question": "A graphical symbol for the 2-to-1 MUX (multiplexer) and its truth table are shown in the figures below. The MUX has two data inputs (I0, I1), one select-line (S) and one output (Z). If the select line is S=0, then the output Z is switched to input I0, whereas if the select line is S=1, then the output Z is switched to input I1.",
   "options": [
     {
       "id": "A",
@@ -2004,7 +2010,7 @@
     },
     {
       "id": 57,
-      "question": "  The relationship between the value “x” of a certain factor in the manufacture of a product and the value “y” of a quality characteristic of the product is plotted in the figure below. Which of the following is an appropriate interpretation of this figure? y 0 x",
+      "question": "  The relationship between the value “x” of a certain factor in the manufacture of a product and the value “y” of a quality characteristic of the product is plotted in the figure below. Which of the following is an appropriate interpretation of this figure?",
       "options": [
         {
           "id": "A",
@@ -2034,7 +2040,7 @@
     },
     {
       "id": 58,
-      "question": "  Two (2) types of raw materials A and B are required to manufacture products X and Y. The quantity of each raw material required per unit and the procurable quantity are listed in the table below. When the profit per unit is $1 for product X and $1.5 for product Y , which of the following is the maximum profit in dollar?",
+      "question": "  Two (2) types of raw materials A and B are required to manufacture products X and Y. The quantity of each raw material required per unit and the procurable quantity are listed in the table below. When the profit per unit is '$' 1 for product X and '$' 1.5 for product Y , which of the following is the maximum profit in dollar?",
       "options": [
         {
           "id": "A",
