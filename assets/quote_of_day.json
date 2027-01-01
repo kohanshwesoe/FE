@@ -1,13 +1,23 @@
 {
   "special": [
     {
-      "date": "2026-12-31",
-      "quote": "နှစ်သစ်မှာ ဖွံမကြောင်နဲ့ စာပဲလုပ်",
+      "date": "2027-02-14",
+      "quote": "ရည်းစားနဲ့ လျှောက်မလည်နဲ့ စာလုပ်ရမှာ",
       "author": "Han Shwe Soe"
     },
     {
-      "date": "2027-01-01",
-      "quote": "နှစ်သစ်မှာ ဖွံမကြောင်နဲ့ စာပဲလုပ်",
+      "date": "2027-01-04",
+      "quote": "လွတ်လပ်ရေးနေ့မှာ လွတ်လွတ်လပ်လပ် နေလိုက်ပါ",
+      "author": "Han Shwe Soe"
+    },
+    {
+      "date": "2027-01-08",
+      "quote": "ကရင်မဟုတ်ပဲ ဝတ်စုံဝတ်ရင် ကတုန်ကယင်ပဲ ဖြစ်မယ်",
+      "author": "Han Shwe Soe"
+    },
+    {
+      "date": "2027-02-07",
+      "quote": "Gong Xin Fa Xai, Happy Chinese New Year",
       "author": "Han Shwe Soe"
     }
   ],
@@ -51,6 +61,126 @@
     {
       "quote": "The future belongs to those who prepare for it today.",
       "author": "Malcolm X"
+    },
+    {
+      "quote": "Success is no accident. It is hard work, perseverance, learning, studying, sacrifice and most of all, love of what you are doing or learning to do.",
+      "author": "Pelé"
+    },
+    {
+      "quote": "Many of life's failures are people who did not realise how close they were to success when they gave up.",
+      "author": "Thomas Edison"
+    },
+    {
+      "quote": "Always bear in mind that your own resolution to succeed is more important than any other one thing.",
+      "author": "Abraham Lincoln"
+    },
+    {
+      "quote": "Your success and happiness lie in you.",
+      "author": "Helen Keller"
+    },
+    {
+      "quote": "Learning without thought is labour lost; thought without learning is perilous.",
+      "author": "Confucius"
+    },
+    {
+      "quote": "Anyone who stops learning is old, whether at twenty or eighty. Anyone who keeps learning stays young.",
+      "author": "Henry Ford"
+    },
+    {
+      "quote": "The more you find out about the world, the more opportunities there are to laugh at it.",
+      "author": "Larry Page"
+    },
+    {
+      "quote": "It is often easier to make progress on mega-ambitious dreams. Since no one else is crazy enough to do it, you have little competition.",
+      "author": "Larry Page"
+    },
+    {
+      "quote": "Knowing others is intelligence; knowing yourself is true wisdom. Mastering others is strength; mastering yourself is true power.",
+      "author": "Lao Tzu"
+    },
+    {
+      "quote": "A little learning is a dangerous thing; drink deep, or taste not the Pierian spring.",
+      "author": "Alexander Pope"
+    },
+    {
+      "quote": "The three foundations of learning: seeing much, suffering much, and studying much.",
+      "author": "Catherall"
+    },
+    {
+      "quote": "Learning is wealth to the poor, an honour to the rich, an aid to the young, and a support and comfort to the aged.",
+      "author": "Johann Kaspar Lavater"
+    },
+    {
+      "quote": "He who learns and makes no use of his learning is a beast of burden with a load of books.",
+      "author": "Saadi"
+    },
+    {
+      "quote": "The great art of learning is to undertake but little at a time.",
+      "author": "John Locke"
+    },
+    {
+      "quote": "View life as a continuous learning experience.",
+      "author": "Denis Waitley"
+    },
+    {
+      "quote": "Never too old to learn.",
+      "author": "Burmese Proverb"
+    },
+    {
+      "quote": "ပညာရွှေအိုး လူမခိုး။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "ပညာလိုအိုသည်မရှိ။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "လေ့ကျင့်ပေးမှ ပြည့်ဝသည်။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "ဖြည်းဖြည်းနှင့် မှန်မှန်ဆောင်ရွက်လျှင် ပန်းတိုင်ရောက်မည်။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "မကြိုးစားဘဲနဲ့ အောင်မြင်မှုမရနိုင်။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "ဘယ်တော့မှ လက်မလျှော့နဲ့။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "ကြိုးစားမှုက အကျိုးပေးပါတယ်။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "အမှားတွေက မင်းကို ပိုအားကောင်းစေတယ်။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "ခြေလှမ်း သေးသေးတွေက ကြီးမားတဲ့ရလဒ်တွေကို ဖြစ်စေတယ်။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "အောင်မြင်မှုက မင်းဆီကစတယ်။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "စိတ်ရှည်မှုက အဓိကပါ။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "ဆက်သွားပါ။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "အကောင်းမြင်စိတ်နဲ့ နေပါ။",
+      "author": "မြန်မာဆိုရိုးစကား"
+    },
+    {
+      "quote": "ကြီးကြီးမားမား အိပ်မက်မက်ပါ။",
+      "author": "မြန်မာဆိုရိုးစကား"
     }
   ]
 }
