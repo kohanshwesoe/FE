@@ -1,16 +1,30 @@
 {
   "notifications": [
     {
-      "date": "2026-12-31",
-      "title": "Happy New Year's Eve!",
-      "body": "Finish the year strong — do a quick review today.",
+      "date": "2026-01-04",
+      "title": "လွတ်လပ်ရေးနေ့",
+      "body": "လွတ်လပ်ရေးနေ့မှာ လွတ်လွတ်လပ်လပ် နေလိုက်ပါ",
       "hour": 9,
       "minute": 0
     },
     {
-      "date": "2027-01-01",
-      "title": "Happy New Year!",
-      "body": "Start the year right with a short study session.",
+      "date": "2027-01-08",
+      "title": "Karen New Year!",
+      "body": "ကရင်မဟုတ်ပဲ ဝတ်စုံဝတ်ရင် တကယ့် ကရင် တော့ မဖြစ်လာဘူး၊ ကတုန်ကယင်ပဲ ဖြစ်မယ်",
+      "hour": 9,
+      "minute": 0
+    },
+    {
+      "date": "2027-02-07",
+      "title": "Happy Chinese New Year!",
+      "body": "Gong Xin Fa Cai!, Xin Nian Kuai Le!",
+      "hour": 9,
+      "minute": 0
+    },
+    {
+      "date": "2027-02-14",
+      "title": "Happy Valentines Day!",
+      "body": "ရည်းစားနဲ့ လျှောက်လည်မလို့လား အကျိုးရှိအောင် စာပဲလုပ်ပါလား",
       "hour": 9,
       "minute": 0
     }
