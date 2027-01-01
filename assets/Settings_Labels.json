@@ -32,7 +32,7 @@
     "atkinson": "Atkinson"
   },
   "style": {
-    "resetAppearance": "Reset appearance"
+    "resetAppearance": "Reset colors & font family"
   },
   "options": {
     "autoAdvance": "Auto advance",
@@ -154,26 +154,72 @@
     "openError": "Could not open {platform}."
   },
   "faq": {
-    "title": "Help & FAQ",
-    "intro": "Find answers to common questions about using FE AM Study.",
-    "progressHeading": "Reading & Progress",
-    "practiceHeading": "Practice & Exams",
-    "updatesHeading": "App Updates",
-    "q1": "How do I track my reading progress?",
-    "a1": "Open the Learn tab and read a chapter. You can mark each section as Got it or Review again. Your reading progress is saved automatically and can be viewed in Home > Progress > Book Reading Status.",
-    "q2": "What is the difference between Got it and Review again?",
-    "a2": "Choose Got it when you understand a section and are comfortable with it. Choose Review again when you want to study that section again. You can find these sections in the Study tab.",
-    "q3": "How do I mark a question for later?",
-    "a3": "Use the Mark option while viewing a question. You can find your saved questions in the Study tab under Marked.",
-    "q4": "Where can I find my marked and wrong questions?",
-    "a4": "Open the Study tab. It contains separate sections for Got it, Review again, Marked, and Wrong questions.",
-    "q5": "What are the different Practice modes?",
-    "a5": "Practice includes year-based questions, chapter-based questions, random questions, and Mock Exam. Choose the mode that best matches what you want to practise.",
-    "q6": "How does Mock Exam work?",
-    "a6": "Mock Exam gives you a timed exam-style session using imported past examination questions. Your answers are recorded during the session, and you see your result after submitting.",
-    "q7": "How can I see my examination progress?",
-    "a7": "Open Home > Progress > Old Question Progress. Your progress is grouped by examination year and Spring or Autumn session when the corresponding questions are available.",
-    "q8": "How are chapters and questions updated?",
-    "a8": "The app checks for available chapter updates and examination question files. Updated content is added to the app when it is available and successfully downloaded."
-  }
+"title": "အကူအညီနဲ့ မေးလေ့ရှိတဲ့ မေးခွန်းများ",
+"intro": "FE AM Study ကို အသုံးပြုရ လွယ်ကူစေဖို့ မေးလေ့ရှိတဲ့ မေးခွန်းတွေရဲ့ အဖြေတွေကို စုစည်းပေးထားပါတယ်။",
+"progressHeading": "စာဖတ်ခြင်းနဲ့ တိုးတက်မှု",
+"practiceHeading": "Practice နဲ့ စာမေးပွဲများ",
+"insightsHeading": "Insights နဲ့ စာရင်းအင်း",
+"appearanceHeading": "အပြင်အဆင်နဲ့ အသိပေးချက်များ",
+"backupHeading": "Backup နဲ့ အပ်ဒိတ်များ",
+
+"q1": "ကိုယ့်ရဲ့ စာဖတ်မှုတိုးတက်မှုကို ဘယ်လိုကြည့်ရမလဲ။",
+"a1": "Learn tab ကိုဖွင့်ပြီး chapter တစ်ခုကို ဖတ်လိုက်ပါ။ အပိုင်းတစ်ခုချင်းစီကို Got it ဒါမှမဟုတ် Review again လို့ မှတ်ထားလို့ရပါတယ်။ ဖတ်ပြီးသမျှ တိုးတက်မှုတွေကို အလိုအလျောက် သိမ်းပေးထားပြီး Home > Progress > Book Reading Status မှာ ပြန်ကြည့်နိုင်ပါတယ်။",
+
+"q2": "Got it နဲ့ Review again ဘာကွာလဲ။",
+"a2": "အပိုင်းတစ်ခုကို ကောင်းကောင်းနားလည်ပြီဆိုရင် Got it ကို ရွေးလိုက်ပါ။ နောက်မှ ပြန်လေ့လာချင်သေးတယ်ဆိုရင်တော့ Review again ကို ရွေးပါ။ အဲ့ဒီအပိုင်းတွေကို Study tab မှာ အလွယ်တကူ ပြန်ရှာလို့ရပါတယ်။",
+
+"q3": "စာမေးပွဲမေးခွန်းကို နောက်မှပြန်ကြည့်ဖို့ ဘယ်လိုမှတ်ထားမလဲ။",
+"a3": "မေးခွန်းဖြေနေတုန်း bookmark icon လေးကို နှိပ်ပြီး Mark လုပ်ထားလို့ရပါတယ်။ မှတ်ထားတဲ့ မေးခွန်းတွေကို Study tab ရဲ့ Marked အောက်မှာ ပြန်တွေ့ရပါလိမ့်မယ်။",
+
+"q4": "Marked နဲ့ Wrong မေးခွန်းတွေကို ဘယ်မှာရှာရမလဲ။",
+"a4": "Study tab ကို ဖွင့်လိုက်ပါ။ အဲ့ဒီမှာ Got it၊ Review again၊ Marked နဲ့ Wrong ဆိုပြီး အပိုင်းလေးတွေ သပ်သပ်စီ ခွဲပေးထားပါတယ်။",
+
+"q5": "စာဖတ်ချိန်နဲ့ နေ့တိုင်းဆက်တိုက်လေ့လာမှု (Streak) ကို ဘယ်လိုကြည့်ရမလဲ။",
+"a5": "Home > Overview မှာ Streak chip နဲ့ Reading Activity ကတ်ကို ကြည့်လိုက်ပါ။ တစ်နေ့မှာ စာဖတ်တာ၊ မေးခွန်းဖြေတာ ဒါမှမဟုတ် quiz တစ်ခုပြီးအောင်ဖြေတာ လုပ်လိုက်တာနဲ့ အဲ့ဒီနေ့ကို လေ့လာဖြစ်တဲ့နေ့အဖြစ် မှတ်ပေးပါတယ်။ Streak ကတော့ ဆက်တိုက်လေ့လာဖြစ်တဲ့ ရက်အရေအတွက်ပါ။",
+
+"q6": "Practice မှာ ဘယ်လိုလေ့ကျင့်လို့ရတဲ့ နည်းလမ်းတွေ ပါလဲ။",
+"a6": "Practice မှာ ခုနှစ်အလိုက် မေးခွန်းတွေ၊ chapter အလိုက် မေးခွန်းတွေ၊ ကျပန်းမေးခွန်းတွေနဲ့ Mock Exam တို့ ပါဝင်ပါတယ်။ ကိုယ်လေ့ကျင့်ချင်တဲ့ ပုံစံကို ရွေးပြီး စဖြေလို့ရပါတယ်။",
+
+"q7": "Mock Exam က ဘယ်လိုအလုပ်လုပ်လဲ။",
+"a7": "Mock Exam ကတော့ စာမေးပွဲမေးခွန်းဟောင်းတွေကို သုံးပြီး အချိန်ကန့်သတ်ချက်နဲ့ တကယ့်စာမေးပွဲလို လေ့ကျင့်ပေးတာပါ။ ဖြေနေတုန်း အဖြေတွေကို မှတ်ထားပေးပြီး အားလုံးပြီးလို့ တင်လိုက်မှ ရလဒ်ကို ပြပေးပါတယ်။",
+
+"q8": "စာမေးပွဲတိုးတက်မှုကို ဘယ်လိုကြည့်ရမလဲ။",
+"a8": "Home > Progress > Old Question Progress ကို ဖွင့်ကြည့်လိုက်ပါ။ မေးခွန်းတွေ ရှိနေတဲ့အခါ ကိုယ့်ရဲ့တိုးတက်မှုကို စာမေးပွဲခုနှစ်နဲ့ Spring/Autumn session အလိုက် စုစည်းပြီး ပြပေးထားပါတယ်။",
+
+"q9": "Quiz ဖြေနေတုန်း Mark လုပ်ထားတဲ့ မေးခွန်းတွေကို အဆုံးမှာ ပြန်ကြည့်ချင်ရင် ဘယ်လိုလုပ်ရမလဲ။",
+"a9": "Quiz screen ရဲ့ အပေါ်ဘား (AppBar) က bookmark icon ကို နှိပ်ပြီး Mark လုပ်လိုက်ပါ။ Finish နှိပ်တဲ့အခါ Mark လုပ်ထားတဲ့ မေးခွန်းရှိနေသေးရင် 'Go to first marked' ခလုတ် ပေါ်လာပါလိမ့်မယ်။ အဲ့ဒါကို နှိပ်လိုက်ရင် ပထမဆုံး Mark လုပ်ထားတဲ့ မေးခွန်းဆီ တန်းရောက်သွားပါတယ်။",
+
+"q10": "Quiz ဖြေနေတုန်း Back နှိပ်ရင် ဘာလို့ မေးခွန်းပြန်မေးတာလဲ။",
+"a10": "Quiz ကနေ ထွက်လိုက်ရင် ဖြေထားသမျှ အဖြေတွေ ပျောက်သွားမှာစိုးလို့ သေချာအောင် ပြန်မေးတာပါ။ Discard ကို နှိပ်လိုက်ရင်တော့ အဲ့ဒီ quiz ကို မသိမ်းဘဲ ထွက်သွားပါလိမ့်မယ်။",
+
+"q11": "မေးခွန်းဖြေရင်း အဖြေမှန်ကို ချက်ချင်းသိချင်ရင် ဘယ်လိုလုပ်ရမလဲ။",
+"a11": "Settings > Options > Show answers immediately ကို ဖွင့်ထားလိုက်ပါ။ အဲ့ဒါကို ပိတ်ထားရင်တော့ Mock Exam လိုပဲ နောက်ဆုံးကျမှ အဖြေတွေကို ပြပေးပါမယ်။",
+
+"q12": "Insights မှာ ပြထားတဲ့ အချက်အလက်တွေက ဘာတွေလဲ။",
+"a12": "Home > Insights မှာ ကိုယ့်ရဲ့ စာဖတ်မှုတိုးတက်မှု၊ အဖြေမှန်နှုန်း၊ ပျမ်းမျှအမှတ်၊ chapter တစ်ခုချင်းစီရဲ့ စွမ်းဆောင်ရည်နဲ့ Mock Exam အမှတ်တိုးတက်မှု လမ်းကြောင်းတွေကို ကြည့်နိုင်ပါတယ်။",
+
+"q13": "Pass mark က ဘာအတွက် သုံးတာလဲ။",
+"a13": "Pass mark ကို Mock Exam Trend လိုင်းဆွဲတဲ့အခါနဲ့ အားနည်းတဲ့ chapter တွေကို ခွဲထုတ်တဲ့အခါ သုံးပါတယ်။ Settings > Options > Pass mark မှာ ကိုယ်လိုချင်သလို ပြင်လို့ရပါတယ်။",
+
+"q14": "ကိုယ့်ရဲ့ အားနည်းတဲ့ chapter တွေကို ဘယ်လိုသိနိုင်မလဲ။",
+"a14": "Home > Insights > Chapter Performance မှာ 'Weak only' ကို ရွေးလိုက်ရင် Pass mark အောက်ရောက်နေတဲ့ chapter တွေကို ပြပေးပါတယ်။ ကိုယ်လေ့ကျင့်ချင်တဲ့ chapter ကို နှိပ်ပြီး မေးခွန်းတွေ တန်းဖြေလို့ရပါတယ်။",
+
+"q15": "Theme၊ အရောင်နဲ့ ဖောင့်ကို ဘယ်လိုပြောင်းရမလဲ။",
+"a15": "Settings > Style မှာ Light Mode/Dark Mode၊ နောက်ခံ Theme၊ Accent Color နဲ့ Font Family တို့ကို စိတ်ကြိုက်ရွေးလို့ရပါတယ်။ မူလအတိုင်း ပြန်ထားချင်ရင်တော့ Reset colors & font family ခလုတ်ကို နှိပ်လိုက်ပါ။",
+
+"q16": "စာဖတ်နေတုန်း စာလုံးအရွယ်အစားကို ဘယ်လိုပြင်ရမလဲ။",
+"a16": "Learn Reader ရဲ့ ထိပ်မှာရှိတဲ့ A- နဲ့ A+ ခလုတ်လေးတွေကို နှိပ်ပြီး ကြီးချင်/သေးချင်သလို ချိန်လို့ရပါတယ်။ ဒါက စာဖတ်တဲ့နေရာ (Reader) အတွက်ပဲဖြစ်ပြီး Quiz နဲ့ Practice စာလုံးအရွယ်အစားကိုတော့ Settings > Style က Font Size မှာ ပြင်ရပါမယ်။",
+
+"q17": "နေ့စဉ် စာဖတ်ဖို့ သတိပေးချက် (Daily reminder) ကို ဘယ်လိုဖွင့်ရမလဲ။",
+"a17": "Settings > Options > Daily reminder ကို ဖွင့်ပြီး ကိုယ်အဆင်ပြေမယ့် အချိန်ကို ရွေးလိုက်ပါ။ ပထမဆုံးအကြိမ် ဖွင့်တဲ့အခါ notification ခွင့်ပြုချက် တောင်းပါလိမ့်မယ်။",
+
+"q18": "Streak၊ Exam day၊ Quote နဲ့ Special notification တွေကို ဘယ်လိုဖွင့်/ပိတ်ရမလဲ။",
+"a18": "Settings > Options > Notification types မှာ တစ်ခုချင်းစီအတွက် ခလုတ်လေးတွေကို ဖွင့်/ပိတ်လုပ်လို့ရပါတယ်။ ပြောင်းလိုက်တာနဲ့ ချက်ချင်း အကျိုးသက်ရောက်ပါတယ်။",
+
+"q19": "ကိုယ့်ရဲ့ ဒေတာတွေကို Backup သိမ်းပြီး ပြန်ယူလို့ရလား။",
+"a19": "ရပါတယ်။ Settings > Data > Backup & Restore မှာ Export to JSON နဲ့ backup ဖိုင်သိမ်းထားလို့ရပြီး Import from JSON နဲ့ ပြန်ယူနိုင်ပါတယ်။ Backup ထဲမှာ စာဖတ်မှုတိုးတက်မှု၊ မေးခွန်းမှတ်တမ်း၊ quiz history၊ အပြင်အဆင်နဲ့ setting တွေ အကုန်ပါပါတယ်။",
+
+"q20": "Chapter နဲ့ မေးခွန်းအသစ်တွေကို ဘယ်လို update လုပ်ရမလဲ။",
+"a20": "App က chapter နဲ့ မေးခွန်းဖိုင် update အသစ်တွေကို အလိုအလျောက် စစ်ပေးပါတယ်။ အသစ်ရှိလို့ ဒေါင်းလုဒ်ဆွဲပြီးသွားတာနဲ့ App ထဲမှာ တန်းထည့်ပေးသွားပါလိမ့်မယ်။"
+}
 }
