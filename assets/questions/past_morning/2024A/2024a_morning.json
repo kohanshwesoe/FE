@@ -2040,7 +2040,7 @@
     },
     {
       "id": 58,
-      "question": "  Two (2) types of raw materials A and B are required to manufacture products X and Y. The quantity of each raw material required per unit and the procurable quantity are listed in the table below. When the profit per unit is '$' 1 for product X and '$' 1.5 for product Y , which of the following is the maximum profit in dollar?",
+      "question": "  Two (2) types of raw materials A and B are required to manufacture products X and Y. The quantity of each raw material required per unit and the procurable quantity are listed in the table below. When the profit per unit is \\$1 for product X and \\$1.5 for product Y , which of the following is the maximum profit in dollar?",
       "options": [
         {
           "id": "A",
@@ -2067,8 +2067,8 @@
       "explanation": null,
       "image": null,
       "content": [
-        {
-          "type": "table",
+          
+          {"type": "table",
           "caption": "Raw material requirements",
           "headers": [
             "Raw material",
@@ -2095,7 +2095,7 @@
     },
     {
       "id": 59,
-      "question": "  When the selling price of a product is $50 and the fixed costs for production and sales are $100,000, which of the following is the number of units to be sold to achieve the desired profit of $50,000? Here, the variable cost ratio is 60%.",
+      "question": "  When the selling price of a product is \\$50 and the fixed costs for production and sales are \\$100,000, which of the following is the number of units to be sold to achieve the desired profit of \\$50,000? Here, the variable cost ratio is 60%.",
       "options": [
         {
           "id": "A",
