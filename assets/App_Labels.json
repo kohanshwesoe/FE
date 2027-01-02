@@ -43,7 +43,7 @@
     "install": "Download & Install",
     "failed": "Could not download the update. Try again later.",
     "installedVersion": "You have v{version}.",
-    "downloadFailed": "Could not download the update. Try again later.",
+    "downloadFailed": "Could not download the update. Use VPN and try again.",
     "installFailed": "The update downloaded but could not be installed. Open the downloaded file manually.",
     "mobileDataTitle": "Download over mobile data?",
     "mobileDataMessage": "You are on mobile data. The update may use a lot of data.",
