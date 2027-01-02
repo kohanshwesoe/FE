@@ -1,8 +1,8 @@
 {
-  "version": "1.1.3",
-  "buildNumber": 14,
+  "version": "1.1.4",
+  "buildNumber": 15,
   "downloadUrl": "https://github.com/kohanshwesoe/FE/releases/latest/download/app-release.apk",
-  "changelog": "What's new: \nv1.1.3 \n• Table cells can now show math formula \nv1.1.2 \n• Math now displays properly everywhere",
+  "changelog": "What's new: \nv1.1.4 \n• Subscript and superscript in reader content \n• Resume where you left off in every chapter \nv1.1.3 \n• Table cells can now show math formula \nv1.1.2 \n• Math now displays properly everywhere",
   "mandatory": false,
   "minBuildNumber": 1
 }
