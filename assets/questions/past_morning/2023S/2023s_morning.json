@@ -1,7 +1,7 @@
 {
   "exam": "ITPEC FE Morning",
   "year": 2023,
-  "session": "Morning",
+  "session": "Spring",
   "questions": [
     {
       "id": 1,
@@ -95,7 +95,7 @@
     },
     {
       "id": 4,
-      "question": "Random(n) is a function that returns an integer of 0 or more and less than n with a uniform probability. When the series of procedures below is run on the integer type variables A, B, and C, what is the probability that the value of C will be 0? A = Random(10) B = Random(10) C = A−B 1 1 1 1",
+      "question": "Random(n) is a function that returns an integer of 0 or more and less than n with a uniform probability. When the series of procedures below is run on the integer type variables A, B, and C, what is the probability that the value of C will be 0?\n\nA = Random(10)\nB = Random(10)\nC = A−B",
       "options": [
         {
           "id": "A",
@@ -125,7 +125,7 @@
     },
     {
       "id": 5,
-      "question": "Which of the following matches the <variable-name> defined below in BNF? <number> :: = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 <letter> :: = A | B | C | D | E | F <letter-and-number> :: = <letter> | <number> | _ <variable-name> :: = <letter> | <variable-name><letter-and-number>",
+      "question": "Which of the following matches the <variable-name> defined below in BNF?\n\n<number> :: = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9\n<letter> :: = A | B | C | D | E | F\n<letter-and-number> :: = <letter> | <number> | _\n<variable-name> :: = <letter> | <variable-name><letter-and-number>",
       "options": [
         {
           "id": "A",
@@ -185,7 +185,7 @@
     },
     {
       "id": 7,
-      "question": "Which of the following is the pre-order traversal of the tree below? 9 3 10 1 6 14 4 7 13",
+      "question": "Which of the following is the pre-order traversal of the tree below?",
       "options": [
         {
           "id": "A",
@@ -215,7 +215,7 @@
     },
     {
       "id": 8,
-      "question": "The operations for a queue are defined as below. ENQ n: This operation appends data n to the queue. DEQ: This operation removes data from the queue. On an empty queue, the operations ENQ 1, ENQ 2, ENQ 3, DEQ, ENQ 4, ENQ 5, DEQ, ENQ 6, DEQ, DEQ are performed. After that, when DEQ is performed, what is the value that is removed?",
+      "question": "The operations for a queue are defined as below. \n\n ENQ n: This operation appends data n to the queue. \n DEQ: This operation removes data from the queue. \n\nOn an empty queue, the operations ENQ 1, ENQ 2, ENQ 3, DEQ, ENQ 4, ENQ 5, DEQ, ENQ 6, DEQ, DEQ are performed. After that, when DEQ is performed, what is the value that is removed?",
       "options": [
         {
           "id": "A",
@@ -826,7 +826,7 @@
     },
     {
       "id": 26,
-      "question": "Which of the following is the key of a relation schema \\(R = (M, N, O, P, S, T)\\), when R has the functional dependencies shown below? O→T; S→M; OS→P; M→N.",
+      "question": "Which of the following is the key of a relation schema \\(R = (M, N, O, P, S, T)\\), when R has the functional dependencies shown below? \n\nO→T; \nS→M; \nOS→P; \nM→N.",
       "options": [
         {
           "id": "A",
@@ -886,7 +886,7 @@
     },
     {
       "id": 28,
-      "question": "Which of the following is the appropriate interpretation of the conceptual data model shown in the diagram in UML? Belongs to Department Employee 1..* 0..*",
+      "question": "Which of the following is the appropriate interpretation of the conceptual data model shown in the diagram in UML?",
       "options": [
         {
           "id": "A",
@@ -1276,7 +1276,7 @@
     },
     {
       "id": 41,
-      "question": "An asset valued at $200,000 has an exposure factor of 20% and an annual rate of occurrence of 0.5 for the risk of malware infection. How much (in dollars) is the annual loss expectancy of the asset due to malware infection?",
+      "question": "An asset valued at \\$200,000 has an exposure factor of 20% and an annual rate of occurrence of 0.5 for the risk of malware infection. How much (in dollars) is the annual loss expectancy of the asset due to malware infection?",
       "options": [
         {
           "id": "A",
@@ -1370,125 +1370,105 @@
       "options": [
         {
           "id": "A",
-          "type": "text",
-          "text": "Option A table"
+          "type": "table",
+          "tableHeaders": [
+            "Source",
+            "Destination",
+            "Source port number",
+            "Destination port number"
+          ],
+          "tableRows": [
+            [
+              "PC",
+              "Web server",
+              "80",
+              "1024 or higher"
+            ],
+            [
+              "Web server",
+              "PC",
+              "80",
+              "1024 or higher"
+            ]
+          ]
         },
         {
           "id": "B",
-          "type": "text",
-          "text": "Option B table"
+          "type": "table",
+          "tableHeaders": [
+            "Source",
+            "Destination",
+            "Source port number",
+            "Destination port number"
+          ],
+          "tableRows": [
+            [
+              "PC",
+              "Web server",
+              "80",
+              "1024 or higher"
+            ],
+            [
+              "Web server",
+              "PC",
+              "1024 or higher",
+              "80"
+            ]
+          ]
         },
         {
           "id": "C",
-          "type": "text",
-          "text": "Option C table"
+          "type": "table",
+          "tableHeaders": [
+            "Source",
+            "Destination",
+            "Source port number",
+            "Destination port number"
+          ],
+          "tableRows": [
+            [
+              "PC",
+              "Web server",
+              "1024 or higher",
+              "80"
+            ],
+            [
+              "Web server",
+              "PC",
+              "80",
+              "1024 or higher"
+            ]
+          ]
         },
         {
           "id": "D",
-          "type": "text",
-          "text": "Option D table"
+          "type": "table",
+          "tableHeaders": [
+            "Source",
+            "Destination",
+            "Source port number",
+            "Destination port number"
+          ],
+          "tableRows": [
+            [
+              "PC",
+              "Web server",
+              "1024 or higher",
+              "80"
+            ],
+            [
+              "Web server",
+              "PC",
+              "1024 or higher",
+              "80"
+            ]
+          ]
         }
       ],
       "answer": "C",
       "explanation": null,
       "image": null,
       "content": [
-        {
-          "type": "table",
-          "caption": "Option A",
-          "headers": [
-            "Source",
-            "Destination",
-            "Source port number",
-            "Destination port number"
-          ],
-          "rows": [
-            [
-              "PC",
-              "Web server",
-              "80",
-              "1024 or higher"
-            ],
-            [
-              "Web server",
-              "PC",
-              "80",
-              "1024 or higher"
-            ]
-          ]
-        },
-        {
-          "type": "table",
-          "caption": "Option B",
-          "headers": [
-            "Source",
-            "Destination",
-            "Source port number",
-            "Destination port number"
-          ],
-          "rows": [
-            [
-              "PC",
-              "Web server",
-              "80",
-              "1024 or higher"
-            ],
-            [
-              "Web server",
-              "PC",
-              "1024 or higher",
-              "80"
-            ]
-          ]
-        },
-        {
-          "type": "table",
-          "caption": "Option C",
-          "headers": [
-            "Source",
-            "Destination",
-            "Source port number",
-            "Destination port number"
-          ],
-          "rows": [
-            [
-              "PC",
-              "Web server",
-              "1024 or higher",
-              "80"
-            ],
-            [
-              "Web server",
-              "PC",
-              "80",
-              "1024 or higher"
-            ]
-          ]
-        },
-        {
-          "type": "table",
-          "caption": "Option D",
-          "headers": [
-            "Source",
-            "Destination",
-            "Source port number",
-            "Destination port number"
-          ],
-          "rows": [
-            [
-              "PC",
-              "Web server",
-              "1024 or higher",
-              "80"
-            ],
-            [
-              "Web server",
-              "PC",
-              "1024 or higher",
-              "80"
-            ]
-          ]
-        }
       ]
     },
     {
@@ -1523,7 +1503,7 @@
     },
     {
       "id": 46,
-      "question": "The diagram below is an example of a DFD that is used in the structured analysis method. Which of the following is represented by a “” in the diagram below?",
+      "question": "The diagram below is an example of a DFD that is used in the structured analysis method. Which of the following is represented by a “○” in the diagram below?",
       "options": [
         {
           "id": "A",
@@ -1617,23 +1597,75 @@
       "options": [
         {
           "id": "A",
-          "type": "text",
-          "text": "A=False, B=True"
+          "type": "table",
+          "tableHeaders": [
+            "A",
+            "B"
+          ],
+          "tableRows": [
+            [
+              "False",
+              "True"
+            ]
+          ]
         },
         {
           "id": "B",
-          "type": "text",
-          "text": "A=False, B=True; A=True, B=False"
+          "type": "table",
+          "tableHeaders": [
+            "A",
+            "B"
+          ],
+          "tableRows": [
+            [
+              "False",
+              "True"
+            ],
+            [
+              "True",
+              "False"
+            ]
+          ]
         },
         {
           "id": "C",
-          "type": "text",
-          "text": "A=False, B=False; A=True, B=True"
+          "type": "table",
+          "tableHeaders": [
+            "A",
+            "B"
+          ],
+          "tableRows": [
+            [
+              "False",
+              "False"
+            ],
+            [
+              "True",
+              "True"
+            ]
+          ]
         },
         {
           "id": "D",
-          "type": "text",
-          "text": "A=False, B=True; A=True, B=False; A=True, B=True"
+          "type": "table",
+          "tableHeaders": [
+            "A",
+            "B"
+          ],
+          "tableRows": [
+            [
+              "False",
+              "True"
+            ],
+            [
+              "True",
+              "False"
+            ],
+            [
+              "True",
+              "True"
+            ]
+          ]
         }
       ],
       "answer": "C",
@@ -1733,7 +1765,7 @@
     },
     {
       "id": 53,
-      "question": "In project management, which of the following is the subject group that includes processes having Purpose 1 and those having Purpose 2? [Purposes] Purpose 1: To clarify the objectives, deliverables, requirements, and boundaries of the project Purpose 2: To maximize the positive impacts to the project and minimize the negative impacts, both of which occur as a result of changes in the objectives and deliverables of the project",
+      "question": "In project management, which of the following is the subject group that includes processes having Purpose 1 and those having Purpose 2?\n\n[Purposes]\nPurpose 1: To clarify the objectives, deliverables, requirements, and boundaries of the project\nPurpose 2: To maximize the positive impacts to the project and minimize the negative impacts, both of which occur as a result of changes in the objectives and deliverables of the project",
       "options": [
         {
           "id": "A",
@@ -1762,67 +1794,47 @@
       "content": []
     },
     {
-      "id": 54,
-      "question": "A project was planned to be completed in six months. After six months, the project is behind schedule. The actual cost of Activity A is $100,000. The planned value of Activity A is $80,000. Activity A is only 75% complete. What is the schedule performance index and cost performance index of the project? Schedule performance index Cost performance index",
-      "options": [
-        {
-          "id": "A",
-          "type": "text",
-          "text": "Schedule performance index: 0.6; Cost performance index: 0.75"
-        },
-        {
-          "id": "B",
-          "type": "text",
-          "text": "Schedule performance index: 0.75; Cost performance index: 0.6"
-        },
-        {
-          "id": "C",
-          "type": "text",
-          "text": "Schedule performance index: 0.75; Cost performance index: 1.25"
-        },
-        {
-          "id": "D",
-          "type": "text",
-          "text": "Schedule performance index: 1.25; Cost performance index: 0.75"
-        }
-      ],
-      "answer": "B",
-      "explanation": null,
-      "image": null,
-      "content": [
-        {
-          "type": "table",
-          "caption": "",
-          "headers": [
-            "",
-            "Schedule performance index",
-            "Cost performance index"
-          ],
-          "rows": [
-            [
-              "a)",
-              "0.6",
-              "0.75"
-            ],
-            [
-              "b)",
-              "0.75",
-              "0.6"
-            ],
-            [
-              "c)",
-              "0.75",
-              "1.25"
-            ],
-            [
-              "d)",
-              "1.25",
-              "0.75"
-            ]
-          ]
-        }
+  "id": 54,
+  "question": "  A project was planned to be completed in six months. After six months, the project is behind schedule. The actual cost of Activity A is \\$100,000. The planned value of Activity A is \\$80,000. Activity A is only 75% complete. What is the schedule performance index and cost performance index of the project?",
+  "options": [
+    {
+      "id": "A",
+      "type": "table",
+      "tableHeaders": ["", "Schedule performance index", "Cost performance index"],
+      "tableRows": [
+        ["a)", "0.6", "0.75"]
       ]
     },
+    {
+      "id": "B",
+      "type": "table",
+      "tableHeaders": ["", "Schedule performance index", "Cost performance index"],
+      "tableRows": [
+        ["b)", "0.75", "0.6"]
+      ]
+    },
+    {
+      "id": "C",
+      "type": "table",
+      "tableHeaders": ["", "Schedule performance index", "Cost performance index"],
+      "tableRows": [
+        ["c)", "0.75", "1.25"]
+      ]
+    },
+    {
+      "id": "D",
+      "type": "table",
+      "tableHeaders": ["", "Schedule performance index", "Cost performance index"],
+      "tableRows": [
+        ["d)", "1.25", "0.75"]
+      ]
+    }
+  ],
+  "answer": "B",
+  "explanation": null,
+  "image": null,
+  "content": []
+},
     {
       "id": 55,
       "question": "Which of the following is an appropriate explanation of the Function Point method for creating an estimate for software development?",
@@ -2128,7 +2140,7 @@
         },
         {
           "type": "text",
-          "text": "(1) The bidder with the highest comprehensive evaluation points obtained by summing up the price points and the technology points is the successful bidder. (2) The target price is 100,000 dollars. Any bids that exceed the target price are not evaluated. (3) The price points are calculated by the formula shown below. [1 − (Bidding price / Target price)] × 100"
+          "text": "(1) The bidder with the highest comprehensive evaluation points obtained by summing up the price points and the technology points is the successful bidder. \n(2) The target price is 100,000 dollars. Any bids that exceed the target price are not evaluated. \n(3) The price points are calculated by the formula shown below. [1 − (Bidding price / Target price)] × 100"
         },
         {
           "type": "text",
@@ -2630,7 +2642,7 @@
     },
     {
       "id": 79,
-      "question": "A company plans to provide a product with a fixed cost of $128,000, a variable cost per unit of $48, and a selling price per unit of $80. Which of the following is the point of sales (in dollars) to become break-even?",
+      "question": "A company plans to provide a product with a fixed cost of \\$128,000, a variable cost per unit of \\$48, and a selling price per unit of \\$80. Which of the following is the point of sales (in dollars) to become break-even?",
       "options": [
         {
           "id": "A",
