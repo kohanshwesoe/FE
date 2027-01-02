@@ -84,7 +84,7 @@
     "widgetConnectionError": "Android widget connection is unavailable.",
     "widgetError": "Widget error: {error}",
     "ok": "OK",
-    "updateHeading": "App Update",
+    "updateHeading": "App Update (Use VPN if can't download)",
     "checkUpdateButton": "Check for updates",
     "checkingUpdate": "Checking…",
     "upToDateWithVersion": "You're on the latest version (v{version}).",
