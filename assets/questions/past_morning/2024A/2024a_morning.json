@@ -1,7 +1,7 @@
 {
   "exam": "ITPEC FE Morning",
   "year": 2024,
-  "session": "Morning",
+  "session": "Autumn",
   "questions": [
     {
       "id": 1,
@@ -85,7 +85,7 @@
           "text": "40/3"
         }
       ],
-      "answer": "D",
+      "answer": "B",
       "explanation": null,
       "image": null,
       "content": []
@@ -125,32 +125,30 @@
       "question": "  The presence of an edge between nodes is represented by an adjacent matrix. When the adjacent matrix of an undirected graph is as below, which of the following is its graph representation? Here, the nodes correspond with the rows and columns of the adjacent matrix. If there is an edge between nodes, this is indicated with 1, and if there is no edge, this is indicated with 0.",
       "options": [
         {
-    "id": "A",
-    "type": "image",
-    "image": "images/q004_a.png"
-  },
-  {
-    "id": "B",
-    "type": "image",
-    "image": "images/q004_b.png"
-  },
-  {
-    "id": "C",
-    "type": "image",
-    "image": "images/q004_c.png"
-  },
-  {
-    "id": "D",
-    "type": "image",
-    "image": "images/q004_d.png"
-  }
+          "id": "A",
+          "type": "image",
+          "image": "images/q004_a.png"
+        },
+        {
+          "id": "B",
+          "type": "image",
+          "image": "images/q004_b.png"
+        },
+        {
+          "id": "C",
+          "type": "image",
+          "image": "images/q004_c.png"
+        },
+        {
+          "id": "D",
+          "type": "image",
+          "image": "images/q004_d.png"
+        }
       ],
       "answer": "C",
       "explanation": null,
       "image": "images/q004.png",
-      "content": [
-        
-      ]
+      "content": []
     },
     {
       "id": 5,
@@ -272,37 +270,36 @@
       "image": null,
       "content": [
         {
-  "type": "table",
-  "caption": "",
-  "headers": [
-    "Instruction type",
-    "Instruction execution time in μs",
-    "Appearance ratio"
-  ],
-  "rows": [
-    [
-      "Register to register operation",
-      "0.3",
-      "30%"
-    ],
-    [
-      "Register to memory operation",
-      "0.6",
-      "50%"
-    ],
-    [
-      "Conditional branch operation",
-      "0.1",
-      "20%"
-    ]
-  ]
-}
-
+          "type": "table",
+          "caption": "",
+          "headers": [
+            "Instruction type",
+            "Instruction execution time in μs",
+            "Appearance ratio"
+          ],
+          "rows": [
+            [
+              "Register to register operation",
+              "0.3",
+              "30%"
+            ],
+            [
+              "Register to memory operation",
+              "0.6",
+              "50%"
+            ],
+            [
+              "Conditional branch operation",
+              "0.1",
+              "20%"
+            ]
+          ]
+        }
       ]
     },
     {
       "id": 9,
-      "question": "  When the CPU needs data, it first accesses the cache memory. When the data is not available in the cache memory, the CPU accesses the main memory. If the miss ratio is 0.2 and the access times for cache memory and main memory are as shown below, what is the approximate average memory access time in ns for the CPU? Here, there are only cache memory and main memory for the CPU, the access time for main memory includes the time to confirm whether the data is available in cache memory, and the overhead time for the cache management can be ignored. Access destination Access time (ns) Cache Memory 75 Main Memory 1500",
+      "question": "  When the CPU needs data, it first accesses the cache memory. When the data is not available in the cache memory, the CPU accesses the main memory. If the miss ratio is 0.2 and the access times for cache memory and main memory are as shown below, what is the approximate average memory access time in ns for the CPU? Here, there are only cache memory and main memory for the CPU, the access time for main memory includes the time to confirm whether the data is available in cache memory, and the overhead time for the cache management can be ignored.",
       "options": [
         {
           "id": "A",
@@ -560,125 +557,122 @@
       "image": null,
       "content": [
         {
-  "type": "table",
-    "caption": "Process times (Unit: millisecond)",
-    "headers": [
-      "Process",
-      "Arrival time",
-      "Burst Time"
-    ],
-    "rows": [
-      [
-        "P1",
-        "0",
-        "6"
-      ],
-      [
-        "P2",
-        "2",
-        "4"
-      ],
-      [
-        "P3",
-        "4",
-        "9"
-      ],
-      [
-        "P4",
-        "5",
-        "7"
-      ]
-    ]
-  },
-  {
-    "type": "table",
-    "caption": "Scheduling options",
-    "headers": [
-      "",
-      "P1",
-      "P2",
-      "P3",
-      "P4"
-    ],
-    "rows": [
-      [
-        "a)",
-        "0",
-        "2",
-        "4",
-        "5"
-      ],
-      [
-        "b)",
-        "0",
-        "4",
-        "6",
-        "14"
-      ],
-      [
-        "c)",
-        "6",
-        "4",
-        "9",
-        "7"
-      ],
-      [
-        "d)",
-        "6",
-        "6",
-        "13",
-        "12"
-      ]
-    ]
-          
+          "type": "table",
+          "caption": "Process times (Unit: millisecond)",
+          "headers": [
+            "Process",
+            "Arrival time",
+            "Burst Time"
+          ],
+          "rows": [
+            [
+              "P1",
+              "0",
+              "6"
+            ],
+            [
+              "P2",
+              "2",
+              "4"
+            ],
+            [
+              "P3",
+              "4",
+              "9"
+            ],
+            [
+              "P4",
+              "5",
+              "7"
+            ]
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Scheduling options",
+          "headers": [
+            "",
+            "P1",
+            "P2",
+            "P3",
+            "P4"
+          ],
+          "rows": [
+            [
+              "a)",
+              "0",
+              "2",
+              "4",
+              "5"
+            ],
+            [
+              "b)",
+              "0",
+              "4",
+              "6",
+              "14"
+            ],
+            [
+              "c)",
+              "6",
+              "4",
+              "9",
+              "7"
+            ],
+            [
+              "d)",
+              "6",
+              "6",
+              "13",
+              "12"
+            ]
+          ]
         }
       ]
     },
-    
-{
-  "id": 16,
-  "question": "A graphical symbol for the 2-to-1 MUX (multiplexer) and its truth table are shown in the figures below. The MUX has two data inputs (I0, I1), one select-line (S) and one output (Z). If the select line is S=0, then the output Z is switched to input I0, whereas if the select line is S=1, then the output Z is switched to input I1.",
-  "options": [
     {
-      "id": "A",
-      "type": "image",
-      "image": "images/q016_a.png"
+      "id": 16,
+      "question": "A graphical symbol for the 2-to-1 MUX (multiplexer) and its truth table are shown in the figures below. The MUX has two data inputs (I0, I1), one select-line (S) and one output (Z). If the select line is S=0, then the output Z is switched to input I0, whereas if a select line is S=1, then the output Z is switched to input I1.",
+      "options": [
+        {
+          "id": "A",
+          "type": "image",
+          "image": "images/q016_a.png"
+        },
+        {
+          "id": "B",
+          "type": "image",
+          "image": "images/q016_b.png"
+        },
+        {
+          "id": "C",
+          "type": "image",
+          "image": "images/q016_c.png"
+        },
+        {
+          "id": "D",
+          "type": "image",
+          "image": "images/q016_d.png"
+        }
+      ],
+      "answer": "D",
+      "explanation": null,
+      "image": null,
+      "content": [
+        {
+          "type": "image",
+          "image": "images/q016_1.png"
+        },
+        {
+          "type": "text",
+          "text": "Which of the following is a logic gate that is equivalent to the circuit implemented with the 2-to-1 MUX below?"
+        },
+        {
+          "type": "image",
+          "image": "images/q016_2.png"
+        }
+      ]
     },
-    {
-      "id": "B",
-      "type": "image",
-      "image": "images/q016_b.png"
-    },
-    {
-      "id": "C",
-      "type": "image",
-      "image": "images/q016_c.png"
-    },
-    {
-      "id": "D",
-      "type": "image",
-      "image": "images/q016_d.png"
-    }
-  ],
-  "answer": "D",
-  "explanation": null,
-  "image": null,
-  "content": [
-    {
-      "type": "image",
-      "image": "images/q016_1.png"
-    },
-    {
-    "type": "text",
-    "text": "Which of the following is a logic gate tht is equivalent to the circuit implemented with the 2-to-1 MUX below?"
-    },
-    {
-      "type": "image",
-      "image": "images/q016_2.png"
-    }
-  ]
-},
-
     {
       "id": 17,
       "question": "  Audio signals are recorded using 8-bit samples at a sampling rate of 11,000 times per second. When a flash memory of 512 × 106 bytes is used, what is the maximum recording time of such data in minutes?",
@@ -744,78 +738,124 @@
       "question": "  Which of the following is an appropriate ER diagram after considering the conditions below? - An employee is associated with 1 program and a program is associated with at least one employee - A program belongs to 1 college and a college has one or many programs",
       "options": [
         {
-      "id": "A",
-      "type": "image",
-      "image": "images/q019_a.png"
+          "id": "A",
+          "type": "image",
+          "image": "images/q019_a.png"
+        },
+        {
+          "id": "B",
+          "type": "image",
+          "image": "images/q019_b.png"
+        },
+        {
+          "id": "C",
+          "type": "image",
+          "image": "images/q019_c.png"
+        },
+        {
+          "id": "D",
+          "type": "image",
+          "image": "images/q019_d.png"
+        }
+      ],
+      "answer": "B",
+      "explanation": null,
+      "image": null,
+      "content": []
     },
-    {
-      "id": "B",
-      "type": "image",
-      "image": "images/q019_b.png"
-    },
-    {
-      "id": "C",
-      "type": "image",
-      "image": "images/q019_c.png"
-    },
-    {
-      "id": "D",
-      "type": "image",
-      "image": "images/q019_d.png"
-    }
-  ],
-  "answer": "B",
-  "explanation": null,
-  "image": null,
-  "content": [  ]
-},
-     
     {
       "id": 20,
       "question": "  An employee works for a department, which can be located in multiple regions. Three tables EMP, DEPT, and DEPT_LOCS are created as shown below for recording the employee, department, and department location data, respectively. What is the output of the SQL shown below? SELECT EName, Salary FROM EMP WHERE DNO IN (( SELECT DNO FROM DEPT) MINUS (SELECT DNO FROM DEPT_LOCS WHERE Region=’L2’) ))",
-      
-"options": [
-  {
-    "id": "A",
-    "type": "table",
-    "headers": ["Ename", "Salary"],
-    "rows": [
-      ["NULL", "NULL"]
-    ]
-  },
-  {
-    "id": "B",
-    "type": "table",
-    "headers": ["Ename", "Salary"],
-    "rows": [
-      ["John Bate", "20000"],
-      ["Sadat Hossain", "50000"]
-    ]
-  },
-  {
-    "id": "C",
-    "type": "table",
-    "headers": ["Ename", "Salary"],
-    "rows": [
-      ["John Bate", "20000"],
-      ["Sadat Hossain", "50000"],
-      ["Katherine Li", "20000"],
-      ["Shuvashish Bose", "40000"]
-    ]
-  },
-  {
-    "id": "D",
-    "type": "table",
-    "headers": ["Ename", "Salary"],
-    "rows": [
-      ["John Bate", "20000"],
-      ["Mohammed Karim", "40000"],
-      ["Sadat Hossain", "50000"],
-      ["Katherine Li", "20000"],
-      ["Shuvashish Bose", "40000"]
-    ]
-  }
-],
+      "options": [
+        {
+          "id": "A",
+          "type": "table",
+          "headers": [
+            "Ename",
+            "Salary"
+          ],
+          "rows": [
+            [
+              "NULL",
+              "NULL"
+            ]
+          ]
+        },
+        {
+          "id": "B",
+          "type": "table",
+          "headers": [
+            "Ename",
+            "Salary"
+          ],
+          "rows": [
+            [
+              "John Bate",
+              "20000"
+            ],
+            [
+              "Sadat Hossain",
+              "50000"
+            ]
+          ]
+        },
+        {
+          "id": "C",
+          "type": "table",
+          "headers": [
+            "Ename",
+            "Salary"
+          ],
+          "rows": [
+            [
+              "John Bate",
+              "20000"
+            ],
+            [
+              "Sadat Hossain",
+              "50000"
+            ],
+            [
+              "Katherine Li",
+              "20000"
+            ],
+            [
+              "Shuvashish Bose",
+              "40000"
+            ]
+          ]
+        },
+        {
+          "id": "D",
+          "type": "table",
+          "headers": [
+            "Ename",
+            "Salary"
+          ],
+          "rows": [
+            [
+              "John Bate",
+              "20000"
+            ],
+            [
+              "Mohammed Karim",
+              "40000"
+            ],
+            [
+              "Sadat Hossain",
+              "50000"
+            ],
+            [
+              "Katherine Li",
+              "20000"
+            ],
+            [
+              "Shuvashish Bose",
+              "40000"
+            ]
+          ]
+        }
+      ],
       "answer": "B",
       "explanation": null,
       "image": null,
@@ -919,13 +959,13 @@
           ]
         },
         {
-    "type": "text",
-    "text": "What is the output of the SQL shown below?"
-         },
-         {
-    "type": "image",
-    "image": "images/q020.png"
-      }
+          "type": "text",
+          "text": "What is the output of the SQL shown below?"
+        },
+        {
+          "type": "image",
+          "image": "images/q020.png"
+        }
       ]
     },
     {
@@ -2067,8 +2107,8 @@
       "explanation": null,
       "image": null,
       "content": [
-          
-          {"type": "table",
+        {
+          "type": "table",
           "caption": "Raw material requirements",
           "headers": [
             "Raw material",
@@ -2095,7 +2135,7 @@
     },
     {
       "id": 59,
-      "question": "  When the selling price of a product is \\$50 and the fixed costs for production and sales are \\$100,000, which of the following is the number of units to be sold to achieve the desired profit of \\$50,000? Here, the variable cost ratio is 60%.",
+      "question": "  When the selling price of a product is $50 and the fixed costs for production and sales are \\$100,000, which of the following is the number of units to be sold to achieve the desired profit of \\$50,000? Here, the variable cost ratio is 60%.",
       "options": [
         {
           "id": "A",
