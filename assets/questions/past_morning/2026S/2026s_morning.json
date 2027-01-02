@@ -1,11 +1,11 @@
 {
   "exam": "ITPEC FE Morning",
   "year": 2026,
-  "session": "Morning",
+  "session": "Spring",
   "questions": [
     {
       "id": 1,
-      "question": "Which of the following is the prefix notation for the infix expression ( ( a − b ) / ( c + d ) ) ^ e . Here, the symbols “+,” “−,” “/,” and “^” represent addition, subtraction, division, and exponentiation operators, respectively.",
+      "question": "Which of the following is the prefix notation for the infix expression ( ( a − b ) / ( c + d ) ) \\^ e . Here, the symbols “+,” “−,” “/,” and “\\^” represent addition, subtraction, division, and exponentiation operators, respectively.",
       "options": [
         {
           "id": "A",
@@ -94,22 +94,38 @@
       "content": []
     },
     {
-  "id": 4,
-  "question": "  In regular expressions (regex), which of the following is the string that correctly matches the pattern ^\\d{2,4}-\\d+-\\d{3,4}\\$ ? Here, “\\d” represents a decimal digit 0-9, the “+” symbol indicates one or more repetitions, and the “$” symbol denotes the line's end.",
-  "options": [
-    { "id": "A", "type": "text", "text": "1234-567-8901" },
-    { "id": "B", "type": "text", "text": "12-34-567" },
-    { "id": "C", "type": "text", "text": "123-4567-8901" },
-    { "id": "D", "type": "text", "text": "12345-6-7890" }
-  ],
-  "answer": "C",
-  "explanation": null,
-  "image": null,
-  "content": []
-},
+      "id": 4,
+      "question": "   In regular expressions (regex), which of the following is the string that correctly matches the pattern ^\\d{2,4}-\\d+-\\d{3,4}\\$ ? Here, “\\d” represents a decimal digit 0-9, the “+” symbol indicates one or more repetitions, and the “$” symbol denotes the line's end.",
+      "options": [
+        {
+          "id": "A",
+          "type": "text",
+          "text": "123-456-12"
+        },
+        {
+          "id": "B",
+          "type": "text",
+          "text": "1-234-5678"
+        },
+        {
+          "id": "C",
+          "type": "text",
+          "text": "123-456-7890"
+        },
+        {
+          "id": "D",
+          "type": "text",
+          "text": "12345-678-910"
+        }
+      ],
+      "answer": "C",
+      "explanation": null,
+      "image": null,
+      "content": []
+    },
     {
       "id": 5,
-      "question": "Which of the following is the postfix notation for the expression a + ( b × c ) + ( d × e ) ?",
+      "question": "Which of the following is the postfix notation for the expression a+(b×c)+(d×e)?",
       "options": [
         {
           "id": "A",
@@ -616,7 +632,7 @@
     },
     {
       "id": 21,
-      "question": "There is a relation schema A = (P, Q, R, S, T, Y) with functional dependencies below: \n\nP→Q; \nQR → S; \nT→R; \nS→P. \n\nWhich of the following is the candidate keys of A?",
+      "question": "There is a relation schema A = (P, Q, R, S, T, Y) with functional dependencies below:\n• P → Q\n• QR → S\n• T → R\n• S → P\nWhich of the following is the candidate keys of A?",
       "options": [
         {
           "id": "A",
@@ -1006,7 +1022,7 @@
     },
     {
       "id": 34,
-      "question": "An SQL injection attack caused the SQL statement below to be executed. Which of the following does the SQL statement do? Here, the accounts table contains user account information in each row. \n\nSELECT * FROM accounts WHERE username='1' or '1'='1'; DROP TABLE accounts;",
+      "question": "An SQL injection attack caused the SQL statement below to be executed. Which of the following does the SQL statement do? Here, the accounts table contains user account information in each row.\n\nSELECT * FROM accounts WHERE username='1' or '1'='1'; DROP TABLE accounts;",
       "options": [
         {
           "id": "A",
@@ -1216,7 +1232,7 @@
     },
     {
       "id": 41,
-      "question": "In project management, which of the following is the subject group with Purpose 1 and Purpose 2? \n\nPurpose 1: To clarify the objectives, deliverables, requirements, and boundaries of the project. \nPurpose 2: To maximize positive impact and minimize negative impact to the project occurring as a result of the changes in project objectives and deliverables.",
+      "question": "In project management, which of the following is the subject group with Purpose 1 and Purpose 2?\n\nPurpose 1:\nTo clarify the objectives, deliverables, requirements, and boundaries of the project\n\nPurpose 2:\nTo maximize positive impact and minimize negative impact to the project occurring as a result of the changes in project objectives and deliverables",
       "options": [
         {
           "id": "A",
@@ -1456,7 +1472,7 @@
     },
     {
       "id": 49,
-      "question": "Company A (a software company) acquires Company B (a data analytics company). After the acquisition, the resulting company implements the following: Cross-sells Company A’s software tools to company B’s customers to boost revenue. Integrates Company B’s algorithms into Company A’s products to enhance functionality. Cuts redundant office leases to save $3 million annually. Which of the following is the phenomenon that creates greater value than the sum of what each company could have achieved independently?",
+      "question": "Company A (a software company) acquires Company B (a data analytics company). After the acquisition, the resulting company implements the following:\n\n• Cross-sells Company A’s software tools to company B’s customers to boost revenue.\n• Integrates Company B’s algorithms into Company A’s products to enhance functionality.\n• Cuts redundant office leases to save $3 million annually.\n\nWhich of the following is the phenomenon that creates greater value than the sum of what each company could have achieved independently?",
       "options": [
         {
           "id": "A",
@@ -1843,19 +1859,27 @@
               "17"
             ],
             [
-              "Fixed costs — General and administrative expense",
+              "Fixed costs",
+              ""
+            ],
+            [
+              "General and administrative expense",
               "130,000"
             ],
             [
-              "Fixed costs — Interest expense",
+              "Interest expense",
               "10,000"
             ],
             [
-              "Variable costs per unit — General and administrative expense",
+              "Variable costs per unit",
+              ""
+            ],
+            [
+              "General and administrative expense",
               "3"
             ],
             [
-              "Variable costs per unit — Selling expense",
+              "Selling expense",
               "4"
             ]
           ]
