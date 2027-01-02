@@ -1,7 +1,7 @@
 {
   "exam": "ITPEC FE Morning",
   "year": 2025,
-  "session": "Morning",
+  "session": "Spring",
   "questions": [
     {
       "id": 1,
@@ -95,7 +95,7 @@
     },
     {
       "id": 4,
-      "question": "  A vehicle travels along a circular path as shown in the figure below. Two sensors, L and R, whose revolution speeds are independently controlled, are attached to the left and right rear wheels. Sensors L and R are photo-reflective sensors, and their values change according to the ratio of black and white regions they pass over. If the ratio increases, the sensor value decreases, and if the ratio decreases, the sensor value increases. Which of the following is an appropriate control to ensure that the vehicle travels along the black outline of the circle? Here, if the values of the two sensors are equal, the motor revolution speeds return to the initial values.\n\nSee image for vehicle and sensor diagram. The choices specify Motor L and Motor R revolution-speed changes for Sensor L value > Sensor R value and Sensor L value < Sensor R value.",
+      "question": "  A vehicle travels along a circular path as shown in the figure below. Two sensors, L and R, whose revolution speeds are independently controlled, are attached to the left and right rear wheels. Sensors L and R are photo-reflective sensors, and their values change according to the ratio of black and white regions they pass over. If the ratio increases, the sensor value decreases, and if the ratio decreases, the sensor value increases. Which of the following is an appropriate control to ensure that the vehicle travels along the black outline of the circle? Here, if the values of the two sensors are equal, the motor revolution speeds return to the initial values.",
       "options": [
         {
           "id": "A",
@@ -215,27 +215,11 @@
       "answer": "D",
       "explanation": null,
       "image": "images/q005.png",
-      "content": [
-        {
-          "type": "table",
-          "caption": "Traversal combinations",
-          "headers": [
-            "Option",
-            "First traversal",
-            "Second traversal"
-          ],
-          "rows": [
-            ["A", "Breadth-First", "Post-order"],
-            ["B", "Breadth-First", "Pre-order"],
-            ["C", "In-order", "Post-order"],
-            ["D", "In-order", "Pre-order"]
-          ]
-        }
-      ]
+      "content": []
     },
     {
       "id": 6,
-      "question": "  In the graph shown below, which of the following is the output of a depth-first traversal starting from vertex A, and visiting all vertices in ascending character order? See graph in image.",
+      "question": "  In the graph shown below, which of the following is the output of a depth-first traversal starting from vertex A, and visiting all vertices in ascending character order?",
       "options": [
         {
           "id": "A",
@@ -300,17 +284,50 @@
             "Value"
           ],
           "rows": [
-            ["0", ""],
-            ["1", ""],
-            ["2", "79"],
-            ["3", "14"],
-            ["4", "35"],
-            ["5", "92"],
-            ["6", ""],
-            ["7", ""],
-            ["8", ""],
-            ["9", ""],
-            ["10", ""]
+            [
+              "0",
+              ""
+            ],
+            [
+              "1",
+              ""
+            ],
+            [
+              "2",
+              "79"
+            ],
+            [
+              "3",
+              "14"
+            ],
+            [
+              "4",
+              "35"
+            ],
+            [
+              "5",
+              "92"
+            ],
+            [
+              "6",
+              ""
+            ],
+            [
+              "7",
+              ""
+            ],
+            [
+              "8",
+              ""
+            ],
+            [
+              "9",
+              ""
+            ],
+            [
+              "10",
+              ""
+            ]
           ]
         }
       ]
@@ -489,7 +506,7 @@
     },
     {
       "id": 13,
-      "question": "  The relation between virtual address and physical address is shown below. Each virtual page and page frame starts at a multiple of 4096 and ends 4095 addresses higher. Virtual address space 4K-8K corresponds to 4096-8191 and 8K to 12K corresponds to 8192-12287. Which of the following is the physical address corresponding to the virtual address numbered 8300? See page-table and page-frame mapping diagram in image.",
+      "question": "  The relation between virtual address and physical address is shown below. Each virtual page and page frame starts at a multiple of 4096 and ends 4095 addresses higher. Virtual address space 4K-8K corresponds to 4096-8191 and 8K to 12K corresponds to 8192-12287. Which of the following is the physical address corresponding to the virtual address numbered 8300?",
       "options": [
         {
           "id": "A",
@@ -556,10 +573,30 @@
             "Priority"
           ],
           "rows": [
-            ["P1", "0", "8", "2"],
-            ["P2", "2", "1", "1"],
-            ["P3", "4", "2", "3"],
-            ["P4", "6", "3", "4"]
+            [
+              "P1",
+              "0",
+              "8",
+              "2"
+            ],
+            [
+              "P2",
+              "2",
+              "1",
+              "1"
+            ],
+            [
+              "P3",
+              "4",
+              "2",
+              "3"
+            ],
+            [
+              "P4",
+              "6",
+              "3",
+              "4"
+            ]
           ]
         }
       ]
@@ -666,8 +703,6 @@
           "rows": []
         }
       ]
-  
-  
     },
     {
       "id": 18,
@@ -731,7 +766,7 @@
     },
     {
       "id": 20,
-      "question": "  In the UML data model shown in the figure below, which of the following is a multiplicity that should be inserted in blanks I and II?\n\n[Conditions]\n(1) One or more employees belong to a department.\n(2) An employee belongs to any one department.\n(3) The history of the departments to which an employee has belonged is recorded as the assignment history. See UML model in image.",
+      "question": "  In the UML data model shown in the figure below, which of the following is a multiplicity that should be inserted in blanks I and II?\n\n[Conditions]\n(1) One or more employees belong to a department.\n(2) An employee belongs to any one department.\n(3) The history of the departments to which an employee has belonged is recorded as the assignment history.",
       "options": [
         {
           "id": "A",
@@ -1253,7 +1288,7 @@
     },
     {
       "id": 35,
-      "question": "  Which of the following is the UML class diagram that shows a generalization relation? See the four class diagrams in the image.",
+      "question": "  Which of the following is the UML class diagram that shows a generalization relation?",
       "options": [
         {
           "id": "A",
@@ -1313,7 +1348,7 @@
     },
     {
       "id": 37,
-      "question": "  Test cases for the part of a program shown in the flowchart below are created to achieve decision condition coverage (branch coverage). In order to make the test cases achieve multiple-condition coverage, which of the following is the appropriate set of test cases to be added? Here, the part enclosed by parentheses () represents a test case. The flowchart decision is A > 6 or B = 0.\n\nTest cases to achieve decision condition coverage (branch coverage): (A = 4, B = 1), (A = 5, B = 0). See flowchart in image.",
+      "question": "  Test cases for the part of a program shown in the flowchart below are created to achieve decision condition coverage (branch coverage). In order to make the test cases achieve multiple-condition coverage, which of the following is the appropriate set of test cases to be added? Here, the part enclosed by parentheses () represents a test case.\n\n• Test cases to achieve decision condition coverage (branch coverage)\n(A = 4, B = 1), (A = 5, B = 0)",
       "options": [
         {
           "id": "A",
@@ -1853,7 +1888,7 @@
     },
     {
       "id": 55,
-      "question": "  Which of the following corresponds to (5) in the example of a model of an affiliate program that is shown in the Internet advertising? Here, (1) to (5) indicate the order of operations in the model, and (1), (2), (4), and (5) each correspond to one of the options a) to d). See affiliate-program process diagram in image.",
+      "question": "  Which of the following corresponds to (5) in the example of a model of an affiliate program that is shown in the Internet advertising? Here, (1) to (5) indicate the order of operations in the model, and (1), (2), (4), and (5) each correspond to one of the options a) to d).",
       "options": [
         {
           "id": "A",
@@ -1943,7 +1978,7 @@
     },
     {
       "id": 58,
-      "question": "  The figure below shows part of a cause and effect diagram (also known as a fishbone diagram). Which of the following is the relationship between A and B? See diagram in image.",
+      "question": "  The figure below shows part of a cause and effect diagram (also known as a fishbone diagram). Which of the following is the relationship between A and B?",
       "options": [
         {
           "id": "A",
