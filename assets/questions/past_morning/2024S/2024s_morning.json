@@ -135,7 +135,7 @@
         {
           "id": "A",
           "type": "text",
-          "text": "2, 3, 4, 7, 8, 10, 13, 15,18"
+          "text": "2, 3, 4, 7, 8, 10, 13, 15, 18"
         },
         {
           "id": "B",
@@ -145,12 +145,12 @@
         {
           "id": "C",
           "type": "text",
-          "text": "10, 3, 2, 7, 4, 8, 13, 18,15"
+          "text": "10, 3, 2, 7, 4, 8, 13, 18, 15"
         },
         {
           "id": "D",
           "type": "text",
-          "text": "10, 3, 13, 2, 7, 110, 8, 10, 15"
+          "text": "10, 3, 13, 2, 7, 18, 4, 8, 15"
         }
       ],
       "answer": "B",
@@ -160,27 +160,27 @@
     },
     {
       "id": 6,
-      "question": "  The flowchart below shows an algorithm that determines the sum (i.e. “1 + 3 + 5 + … + (2N−1)”) of the first N odd integers from 1 through 2N−1 (where N ≥ 1) and inserts the result into variable x. Which of the following is an expression to be inserted in blank A?",
+      "question": "  The flowchart below shows an algorithm that determines the sum (i.e. “\\(1 +3+ 5+ … + (2N-1)\\)”) of the first N odd integers from 1 through 2N-1 (where N ≥ 1) and inserts the result into variable x. Which of the following is an expression to be inserted in blank A ?",
       "options": [
         {
           "id": "A",
           "type": "text",
-          "text": "i ≥ 2N – 1"
+          "text": "\\(i ≥ 2N – 1\\)"
         },
         {
           "id": "B",
           "type": "text",
-          "text": "i ≥ 2N + 1"
+          "text": "\\(i ≥ 2N + 1\\)"
         },
         {
           "id": "C",
           "type": "text",
-          "text": "x ≥ 2N – 1"
+          "text": "\\(x ≥ 2N – 1\\)"
         },
         {
           "id": "D",
           "type": "text",
-          "text": "x ≥ 2N + 1"
+          "text": "\\(x ≥ 2N + 1\\)"
         }
       ],
       "answer": "B",
@@ -195,22 +195,22 @@
         {
           "id": "A",
           "type": "text",
-          "text": "N(N-1) ÷ 2"
+          "text": "\\(N(N-1) ÷ 2\\)"
         },
         {
           "id": "B",
           "type": "text",
-          "text": "N² ÷ 2"
+          "text": "\\(N² ÷ 2\\)"
         },
         {
           "id": "C",
           "type": "text",
-          "text": "N(N-1)"
+          "text": "\\(N(N-1)\\)"
         },
         {
           "id": "D",
           "type": "text",
-          "text": "N²"
+          "text": "\\(N²\\)"
         }
       ],
       "answer": "A",
@@ -367,7 +367,7 @@
     },
     {
       "id": 12,
-      "question": "  There is a system where the operating status is continuously monitored. Which of the following is an appropriate sequence of work items in capacity planning that is conducted when a new task is applied to the system after several years of operation? [Work items in capacity planning] (i) Evaluate the proposed system configuration, assess its appropriateness, and conduct a review if necessary. (ii) Consider a proposal for the necessary system configuration based on the system characteristics, including factors such as the number of servers and whether parallel distributed processing is performed. (iii) Understand the performance information of the hardware or the environment inherent to the system based on the operating status of the system. (iv) Conduct a meeting with users to gather information about the new task, understand requirements such as the estimated number of processes, and determine the time required for processes.",
+      "question": "  There is a system where the operating status is continuously monitored. Which of the following is an appropriate sequence of work items in capacity planning that is conducted when a new task is applied to the system after several years of operation?\n\n[Work items in capacity planning]\n(i) Evaluate the proposed system configuration, assess its appropriateness, and conduct a review if necessary.\n(ii) Consider a proposal for the necessary system configuration based on the system characteristics, including factors such as the number of servers and whether parallel distributed processing is performed.\n(iii) Understand the performance information of the hardware or the environment inherent to the system based on the operating status of the system.\n(iv) Conduct a meeting with users to gather information about the new task, understand requirements such as the estimated number of processes, and determine the time required for processes.",
       "options": [
         {
           "id": "A",
@@ -427,32 +427,32 @@
     },
     {
       "id": 14,
-      "question": "  Data is continuously sent for T seconds from the sending task to the receiving task in the diagram below. When the volume of data sent in 1 second is S and the volume of data received in 1 second is R, which of the following is the appropriate relational expression indicating the buffer size L to prevent buffer overflow? Here, the sending task has a higher transfer speed than the receiving task, and there is a sufficient time interval until the start of the next transfer. Sending task Buffer size: L Receiving task S R",
+      "question": "  Data is continuously sent for T seconds from the sending task to the receiving task in the diagram below. When the volume of data sent in 1 second is S and the volume of data received in 1 second is R, which of the following is the appropriate relational expression indicating the buffer size L to prevent buffer overflow? Here, the sending task has a higher transfer speed than the receiving task, and there is a sufficient time interval until the start of the next transfer.",
       "options": [
         {
           "id": "A",
           "type": "text",
-          "text": "L < (R − S) × T"
+          "text": "\\(L < (R − S) × T\\)"
         },
         {
           "id": "B",
           "type": "text",
-          "text": "L < (S − R) × T"
+          "text": "\\(L < (S − R) × T\\)"
         },
         {
           "id": "C",
           "type": "text",
-          "text": "L ≥ (R − S) × T"
+          "text": "\\(L ≥ (R − S) × T\\)"
         },
         {
           "id": "D",
           "type": "text",
-          "text": "L ≥ (S − R) × T"
+          "text": "\\(L ≥ (S − R) × T\\)"
         }
       ],
       "answer": "D",
       "explanation": null,
-      "image": null,
+      "image": "images/q014.png",
       "content": []
     },
     {
@@ -487,27 +487,27 @@
     },
     {
       "id": 16,
-      "question": "  Which of the following is equivalent to the circuit below? x y f(x,y,z) z",
+      "question": "  Which of the following is equivalent to the circuit below?",
       "options": [
         {
           "id": "A",
-          "type": "text",
-          "text": "x y f(x,y,z) z"
+          "type": "image",
+          "image": "images/q016_a.png"
         },
         {
           "id": "B",
-          "type": "text",
-          "text": "x y f(x,y,z) z"
+          "type": "image",
+          "image": "images/q016_b.png"
         },
         {
           "id": "C",
-          "type": "text",
-          "text": "x y f(x,y,z) z"
+          "type": "image",
+          "image": "images/q016_c.png"
         },
         {
           "id": "D",
-          "type": "text",
-          "text": "x y f(x,y,z) z"
+          "type": "image",
+          "image": "images/q016_d.png"
         }
       ],
       "answer": "D",
@@ -577,7 +577,7 @@
     },
     {
       "id": 19,
-      "question": "  Which of the following is the appropriate interpretation of the E-R model shown below? Department Employee Dependent",
+      "question": "  Which of the following is the appropriate interpretation of the E-R model shown below?",
       "options": [
         {
           "id": "A",
@@ -607,7 +607,7 @@
     },
     {
       "id": 20,
-      "question": "  From the figure below, which of the following is an appropriate set of attributes for the “CatalogProduct” class table? Catalog CatalogProduct ProductItem CatalogID Price ProductID Season 1 0..* SpecialPrice 0..* 1 Vendor Year Gender Description Description EffectiveDate EndDate",
+      "question": "  From the figure below, which of the following is an appropriate set of attributes for the “CatalogProduct” class table?",
       "options": [
         {
           "id": "A",
@@ -654,7 +654,7 @@
     },
     {
       "id": 21,
-      "question": "  Which of the following is a clause that is inserted into blank A of the SQL statement below that calculates the average scores for each class and subject from the “MidtermTest” table and displays them in ascending order of class and subject? MidtermTest (Class, Subject, StudentNumber, Name, Score) [SQL statement] SELECT Class, Subject, AVG(Score) AS AverageScore FROM MidtermTest A",
+      "question": "  Which of the following is a clause that is inserted into blank A of the SQL statement below that calculates the average scores for each class and subject from the “MidtermTest” table and displays them in ascending order of class and subject?\n\nMidtermTest (Class, Subject, StudentNumber, Name, Score)\n\n[SQL statement]\nSELECT Class, Subject, AVG(Score) AS AverageScore\nFROM MidtermTest\nA",
       "options": [
         {
           "id": "A",
@@ -674,7 +674,7 @@
         {
           "id": "D",
           "type": "text",
-          "text": "ROUP BY Class, Subject, StudentNumber ORDER BY Class, Subject, AverageScore"
+          "text": "GROUP BY Class, Subject, StudentNumber ORDER BY Class, Subject, AverageScore"
         }
       ],
       "answer": "C",
@@ -774,7 +774,7 @@
     },
     {
       "id": 25,
-      "question": "  Which of the following is the name of a communication standard that is used in mobile phone networks and has the three characteristics described below? (1) All communications are processed with a packet switching scheme. (2) It is possible to use a communication scheme called MIMO that uses multiple antennas. (3) It has been standardized in the international standardization project 3GPP (3rd Generation Partnership Project).",
+      "question": "  Which of the following is the name of a communication standard that is used in mobile phone networks and has the three characteristics described below?\n(1) All communications are processed with a packet switching scheme.\n(2) It is possible to use a communication scheme called MIMO that uses multiple antennas.\n(3) It has been standardized in the international standardization project 3GPP (3rd Generation Partnership Project).",
       "options": [
         {
           "id": "A",
@@ -1014,7 +1014,7 @@
     },
     {
       "id": 33,
-      "question": "  In an OS where permissions for reading, writing, or executing a file can be independently set as attributes of the file, one bit is allocated for each of these three (3) permissions to determine whether they are allowed or not. When these three bits are configured using an octal value from 0 through 7, the trial results below are obtained. Which of the following is an appropriate trial result? [Trial results] (1) When 0 is set, reading, writing, and execution can no longer be performed. (2) When 3 is set, reading and writing can be performed, but execution cannot. (3) When 7 is set, reading, writing, and execution can be performed.",
+      "question": "  In an OS where permissions for reading, writing, or executing a file can be independently set as attributes of the file, one bit is allocated for each of these three (3) permissions to determine whether they are allowed or not. When these three bits are configured using an octal value from 0 through 7, the trial results below are obtained. Which of the following is an appropriate trial result?\n\n[Trial results]\n(1) When 0 is set, reading, writing, and execution can no longer be performed.\n(2) When 3 is set, reading and writing can be performed, but execution cannot.\n(3) When 7 is set, reading, writing, and execution can be performed.",
       "options": [
         {
           "id": "A",
@@ -1074,27 +1074,27 @@
     },
     {
       "id": 35,
-      "question": "  Which of the following represents the appropriate combination of a class and an object in Object Oriented Programming? Class Object",
+      "question": "  Which of the following represents the appropriate combination of a class and an object in Object Oriented Programming?",
       "options": [
         {
           "id": "A",
           "type": "text",
-          "text": "A class can be defined as a group of objects An object is an instance of a class. with similar behavior and attributes."
+          "text": "A class can be defined as a group of objects with similar behavior and attributes. / An object is an instance of a class."
         },
         {
           "id": "B",
           "type": "text",
-          "text": "A class can be defined as a group of objects An object is the blueprint of the class. with similar behavior and attributes."
+          "text": "A class can be defined as a group of objects with similar behavior and attributes. / An object is the blueprint of the class."
         },
         {
           "id": "C",
           "type": "text",
-          "text": "A class is an instance of objects. An object can be defined as a template that describes the behavior that the class of its type supports."
+          "text": "A class is an instance of objects. / An object can be defined as a template that describes the behavior that the class of its type supports."
         },
         {
           "id": "D",
           "type": "text",
-          "text": "A class stores the actual values of its An object has the definition and behavior attributes. of a class."
+          "text": "A class stores the actual values of its attributes. / An object has the definition and behavior of a class."
         }
       ],
       "answer": "A",
@@ -1136,7 +1136,7 @@
     },
     {
       "id": 36,
-      "question": "  Which of the following is the most appropriate description of polymorphism in object- oriented design?",
+      "question": "  Which of the following is the most appropriate description of polymorphism in object-oriented design?",
       "options": [
         {
           "id": "A",
@@ -1166,7 +1166,7 @@
     },
     {
       "id": 37,
-      "question": "  There is a program module that is executed only when the integer value of integer x is 25 ≤𝑥< 50. When testing this module using boundary value analysis, which of the following is an appropriate combination of values to be tested?",
+      "question": "  There is a program module that is executed only when the integer value of integer x is \\(25 ≤ x < 50\\). When testing this module using boundary value analysis, which of the following is an appropriate combination of values to be tested?",
       "options": [
         {
           "id": "A",
@@ -1261,22 +1261,22 @@
         {
           "id": "A",
           "type": "text",
-          "text": "Requirements Analysis  Design  Programming  Deployment  Testing  Maintenance"
+          "text": "Requirements Analysis → Design → Programming → Deployment → Testing → Maintenance"
         },
         {
           "id": "B",
           "type": "text",
-          "text": "Requirements Analysis  Design  Programming  Testing  Deployment  Maintenance"
+          "text": "Requirements Analysis → Design → Programming → Testing → Deployment → Maintenance"
         },
         {
           "id": "C",
           "type": "text",
-          "text": "Requirements Analysis  Design  Programming  Testing  Maintenance  Deployment"
+          "text": "Requirements Analysis → Design → Programming → Testing → Maintenance → Deployment"
         },
         {
           "id": "D",
           "type": "text",
-          "text": "Requirements Analysis  Programming  Testing  Design  Maintenance  Deployment"
+          "text": "Requirements Analysis → Programming → Testing → Design → Maintenance → Deployment"
         }
       ],
       "answer": "B",
@@ -1286,7 +1286,7 @@
     },
     {
       "id": 41,
-      "question": "  The activities and milestones of a project are shown in the arrow diagram below. Which of the following is an appropriate description of the project if the duration of activity B is increased by 5 days? B F A 5 20 10 E H 10 15 C G 10 D 15 25 Legends Activity name Number of days required Dummy activity",
+      "question": "  The activities and milestones of a project are shown in the arrow diagram below. Which of the following is an appropriate description of the project if the duration of activity B is increased by 5 days?",
       "options": [
         {
           "id": "A",
@@ -1316,7 +1316,7 @@
     },
     {
       "id": 42,
-      "question": "  What is the Cost Performance Index (CPI) of the project under the conditions listed below? Project Budget (BAC) 100,000 dollars Project Duration 4 months Elapsed Time 1 month Actual Cost (AC) 20,000 dollars Project Progress As planned",
+      "question": "  What is the Cost Performance Index (CPI) of the project under the conditions listed below?",
       "options": [
         {
           "id": "A",
@@ -1382,22 +1382,22 @@
         {
           "id": "A",
           "type": "text",
-          "text": "Service design  Continual service improvement  Service strategy  Service operation  Service transition"
+          "text": "Service design → Continual service improvement → Service strategy → Service operation → Service transition"
         },
         {
           "id": "B",
           "type": "text",
-          "text": "Service design  Service strategy  Service operation  Service transition  Continual service improvement"
+          "text": "Service design → Service strategy → Service operation → Service transition → Continual service improvement"
         },
         {
           "id": "C",
           "type": "text",
-          "text": "Service strategy  Service design  Service operation  Service transition  Continual service improvement"
+          "text": "Service strategy → Service design → Service operation → Service transition → Continual service improvement"
         },
         {
           "id": "D",
           "type": "text",
-          "text": "Service strategy  Service design  Service transition  Service operation  Continual service improvement"
+          "text": "Service strategy → Service design → Service transition → Service operation → Continual service improvement"
         }
       ],
       "answer": "D",
@@ -1707,7 +1707,7 @@
     },
     {
       "id": 54,
-      "question": "  A factory manufactures the three products that are shown in the table below. Which of the following is the maximum possible profit in dollars? Here, there is an upper limit to the monthly demand volume for each product. Also, the factory can only use up to 200 hours per month for the manufacturing process and cannot manufacture more than one products in parallel. Product X Product Y Product Z Profit per unit (dollars) 18 25 30 Manufacturing time required per unit 6 10 15 (minutes) Limit to monthly demand (units) 1,000 900 500",
+      "question": "  A factory manufactures the three products that are shown in the table below. Which of the following is the maximum possible profit in dollars? Here, there is an upper limit to the monthly demand volume for each product. Also, the factory can only use up to 200 hours per month for the manufacturing process and cannot manufacture more than one products in parallel.",
       "options": [
         {
           "id": "A",
@@ -1798,7 +1798,7 @@
     },
     {
       "id": 56,
-      "question": "  Which of the following is the maximum value of Z from the constraints that are shown below? x + y ≤4 x ≥ 0, y ≥ 0 Z= 3x + 4y",
+      "question": "  Which of the following is the maximum value of Z from the constraints that are shown below?\n$x + y ≤4$ $x ≥ 0, y ≥ 0$ $Z= 3x + 4y$",
       "options": [
         {
           "id": "A",
@@ -1828,7 +1828,7 @@
     },
     {
       "id": 57,
-      "question": "  When a company wants to earn a profit of $42,000, which of following is the number of units that the company must sell under the conditions shown in the table below? Unit: dollar Selling price per unit 17 Fixed costs General and administrative expense 130,000 Interest expense 10,000 Variable costs General and administrative expense 3 Selling expense 4",
+      "question": "  When a company wants to earn a profit of $42,000, which of the following is the number of units that the company must sell under the conditions shown in the table below?",
       "options": [
         {
           "id": "A",
@@ -1857,10 +1857,10 @@
       "content": [
         {
           "type": "table",
-          "caption": "Cost conditions",
+          "caption": "Unit: dollar",
           "headers": [
-            "Specification",
-            "Value"
+            "",
+            "Amount"
           ],
           "rows": [
             [
@@ -1868,19 +1868,19 @@
               "17"
             ],
             [
-              "Fixed costs – General and administrative expense",
+              "Fixed costs — General and administrative expense",
               "130,000"
             ],
             [
-              "Fixed costs – Interest expense",
+              "Fixed costs — Interest expense",
               "10,000"
             ],
             [
-              "Variable costs – General and administrative expense",
+              "Variable costs — General and administrative expense",
               "3"
             ],
             [
-              "Variable costs – Selling expense",
+              "Variable costs — Selling expense",
               "4"
             ]
           ]
@@ -1919,7 +1919,7 @@
     },
     {
       "id": 59,
-      "question": "  When a relation between the list price of a product and the demand for the product is defined as a linear equation, which of the following is the appropriate numerical value to be inserted into blank A below? (1) When the list price is set to $30, the demand is 0 units. (2) When the list price is set to $10, the demand is 60,000 units. (3) When the list price is set to $15, the demand is A units.",
+      "question": "  When a relation between the list price of a product and the demand for the product is defined as a linear equation, which of the following is the appropriate numerical value to be inserted into blank A below?\n\n(1) When the list price is set to \\$30, the demand is 0 units.\n(2) When the list price is set to \\$10, the demand is 60,000 units.\n(3) When the list price is set to \\$15, the demand is A units.",
       "options": [
         {
           "id": "A",
